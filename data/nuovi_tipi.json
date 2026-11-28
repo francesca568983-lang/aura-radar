@@ -85,9 +85,19 @@
  },
  {
   "gruppo": "docente universitario/AFAM",
-  "bandi": 40,
-  "posti": 45,
+  "bandi": 39,
+  "posti": 43,
   "esempi": [
+   {
+    "id": "d749ec8c118048ee880f1e2dfb7e211f",
+    "profilo": null,
+    "titolo": "BANDO PER IL RECLUTAMENTO A TEMPO DETERMINATO DI ACCOMPAGNATORI AL PIANOFORTE (ambito jazz/pop)",
+    "figura": "Accompagnatore al pianoforte, ambito jazz/pop",
+    "ente": "Conservatorio di Monopoli Nino Rota",
+    "posti": 1,
+    "scade": "2026-12-14",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d749ec8c118048ee880f1e2dfb7e211f"
+   },
    {
     "id": "7dccec8699b74f95bb78089e489b461e",
     "profilo": null,
@@ -127,16 +137,6 @@
     "posti": 1,
     "scade": "2026-12-20",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0b76f172452c49a39d5b6b89add70341"
-   },
-   {
-    "id": "a5b802f955a14199903fc4396e87b13d",
-    "profilo": null,
-    "titolo": "BANDO PER IL RECLUTAMENTO A TEMPO INDETERMINATO DI DOCENTI NEI CONSERVATORI DI MUSICA – DPR 83/2024 A.A. 2026/2027 AFAM020: Canto",
-    "figura": "DOCENTE DI PRIMA FASCIA",
-    "ente": "Conservatorio di Musica Giuseppe Verdi di Milano",
-    "posti": 1,
-    "scade": "2026-12-20",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a5b802f955a14199903fc4396e87b13d"
    }
   ]
  },

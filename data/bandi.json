@@ -1215,22 +1215,6 @@
 }
 },
 {
-"id": "5879addb96d94f068b3cc6a477a98451",
-"profilo": "tecnico-di-laboratorio-biomedico",
-"titolo": "concorso pubblico, per titoli ed esami, per la copertura di n. 5 posti nel profilo di Tecnico Sanitario di Laboratorio Biomedico - Area dei Professionisti della Salute e dei Funzionari con contratto di lavoro a tempo pieno ed indeterminato.",
-"figura": "Tecnico Sanitario di Laboratorio Biomedico - Area dei Professionisti della Salute e dei Funzionari",
-"ente": "Asst Fatebenefratelli Sacco",
-"posti": 5,
-"scade": "2026-11-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5879addb96d94f068b3cc6a477a98451",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Il superamento della prova scritta è subordinato al raggiungimento di una valutazione di sufficienza, espressa in termini numerici, di almeno 21/30"
-}
-}
-},
-{
 "id": "3e0cf3651f9e49dfbe780f89247ac64c",
 "profilo": "istruttore-tecnico",
 "titolo": "Concorso pubblico per titoli ed esami per il conferimento di n. 4 posti a tempo pieno e indeterminato di Istruttore Tecnico – Area degli Istruttori",
@@ -1452,17 +1436,6 @@
 "frase": "Conseguono l’ammissione alla prova orale i candidati che abbiano riportato nella prova scritta un punteggio di almeno 21/30"
 }
 }
-},
-{
-"id": "3a215e5a5053473195f9276d1cd9187b",
-"profilo": "dirigente-medico-parte-generale",
-"titolo": "CONCORSO PUBBLICO IN FORMA CONGIUNTA, PER TITOLI ED ESAMI, PER LA COPERTURA DI COMPLESSIVI N. 4 POSTI DI DIRIGENTE MEDICO DISCIPLINA DI MALATTIE DELL’APPARATO RESPIRATORIO",
-"figura": "DIRIGENZA MEDICA",
-"ente": "Azienda Ospedaliera",
-"posti": 4,
-"scade": "2026-11-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3a215e5a5053473195f9276d1cd9187b",
-"struttura_letta": {}
 },
 {
 "id": "4d4ddcb458574a44b3ab2b2b9eadd0d0",
@@ -2745,38 +2718,6 @@
 "struttura_letta": {}
 },
 {
-"id": "c34955c7660946f8982d25f256a9ffe7",
-"profilo": "operaio-specializzato-operatore-tecnico",
-"titolo": "AVVISO DI SELEZIONE PUBBLICA PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N°2 OPERAI FORESTALI CON LA QUALIFICA DI \"OPERAIO SPECIALIZZATO IV LIVELLO\" – C.C.N.L. “ADDETTI AI LAVORI DI SISTEMAZIONE IDRAULICO-FORESTALE ED IDRAULICO-AGRARIA” - IDONEI AI LAVORI FORESTALI, ALLE SISTEMAZIONI IDRAULICH",
-"figura": "Operaio Forestale IV livello",
-"ente": "Unione Dei Comuni Media Valle del Serchio",
-"posti": 2,
-"scade": "2026-11-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c34955c7660946f8982d25f256a9ffe7",
-"struttura_letta": {
-"minuti": {
-"valore": 30,
-"frase": "I Candidati dovranno indicare, in un tempo prestabilito, pari a 30 minuti, la risposta esatta fra quelle fornite, inerenti ai seguenti argomenti: a) Utilizzazioni forestali - Principi di Selvicoltura e di Botanica Forestale - Sistema"
-}
-}
-},
-{
-"id": "63ae165cd2a04ffab4cf85e27a93e2c9",
-"profilo": "funzionario-amministrativo-contabile",
-"titolo": "BANDO DI CONCORSO PUBBLICO IN FORMA ASSOCIATA, PER SOLI ESAMI, PER LA COPERTURA DI N. 2 POSTI DI \"FUNZIONARIO AMMINISTRATIVO-CONTABILE\" – AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE – A TEMPO PIENO E INDETERMINATO – N. 1 POSTO PRESSO IL COMUNE DI MONTEFIORE DELL'ASO E N. 1 POSTO PRESSO IL COMU",
-"figura": "Funzionario amministrativo contabile-ex cat D",
-"ente": "Comune di Montefiore dell'Aso",
-"posti": 2,
-"scade": "2026-11-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=63ae165cd2a04ffab4cf85e27a93e2c9",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Sono ammessi alla prova orale i candidati che conseguono nella prova scritta almeno 21/30"
-}
-}
-},
-{
 "id": "d8a53f6d05d345b2a922ba8a571ead87",
 "profilo": "assistente-sociale-enti-locali",
 "titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI DUE (2) POSTI DA ASSISTENTE SOCIALE (Area dei funzionari e dell’elevata qualificazione - CCNL Enti Locali) A TEMPO PIENO E INDETERMINATO PER L’INTERO AMBITO TERRITORIALE CONSORZIO– DISTRETTO FR/C DI SORA",
@@ -2789,81 +2730,6 @@
 "soglia30": {
 "valore": 21,
 "frase": "prova orale: 30 punti L’ammissione alla prova orale è comunque subordinata al conseguimento di almeno 21/30 nella prova scritta"
-}
-}
-},
-{
-"id": "1ff964555996484e809c2e24e14bfa23",
-"profilo": "infermiere",
-"titolo": "CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI 2 POSTI A TEMPO INDETERMINATO E PIENO DI \"INFERMIERE\"",
-"figura": "INFERMIERE",
-"ente": "Opera Pia Coianiz",
-"posti": 2,
-"scade": "2026-11-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1ff964555996484e809c2e24e14bfa23",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Le prove si intenderanno superate con un punteggio minimo di 21/30 ciascuna"
-}
-}
-},
-{
-"id": "92ec055eb4114faabdb36ccd32a41050",
-"profilo": "dirigente-medico-parte-generale",
-"titolo": "CONCORSO PUBBLICO N. 2 DIRIGENTI MEDICI – AREA MEDICA E DELLE SPECIALITA MEDICHE, DISCIPLINA PEDIATRIA DA ASSEGNARE ALLA UOC DI CLINICA PEDIATRICA ED ENDOCRINOLOGIA",
-"figura": "Dirigente Medico",
-"ente": "Istituto Giannina Gaslini",
-"posti": 2,
-"scade": "2026-11-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=92ec055eb4114faabdb36ccd32a41050",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "to di ciascuna delle previste prove scritte e pratiche è subordinato al raggiungimento di una valutazione di sufficienza espressa in termini numerici di almeno 21/30"
-}
-}
-},
-{
-"id": "48e2ad5dc5a94e48a5ea73120ecf5595",
-"profilo": "istruttore-amministrativo",
-"titolo": "Bando di concorso pubblico per soli esami per l’assunzione, a tempo indeterminato e pieno, di N.2 unità nel profilo di Istruttore Amministrativo (Area degli Istruttori) del vigente CCNL delle Funzioni Locali.",
-"figura": "Istruttore Amministrativo",
-"ente": "Comune di Avigliano",
-"posti": 2,
-"scade": "2026-11-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=48e2ad5dc5a94e48a5ea73120ecf5595",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Conseguono l'ammissione alla prova orale i candidati che abbiano riportato alla prova scritta una votazione di almeno 21/30"
-}
-}
-},
-{
-"id": "5d64835a7c014d29aaf4ac97e77ccf54",
-"profilo": "operaio-specializzato-operatore-tecnico",
-"titolo": "concorso pubblico, per titoli ed esami per la copertura di n. 2 posti nel profilo di Operatore Tecnico Specializzato Autista – Area degli Operatori con contratto di lavoro a tempo pieno ed indeterminato, da assegnare ai Servizi Economali Aziendali.",
-"figura": "Operatore Tecnico Specializzato Autista – Area degli Operatori",
-"ente": "Asst Fatebenefratelli Sacco",
-"posti": 2,
-"scade": "2026-11-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5d64835a7c014d29aaf4ac97e77ccf54",
-"struttura_letta": {}
-},
-{
-"id": "073b918e5e5343e3ab34e69e5f54d6f5",
-"profilo": "funzionario-amministrativo-contabile",
-"titolo": "CONCORSO PUBBLICO PER LA COPERTURA DI N. 2 POSTI A TEMPO PIENO E INDETERMINATO DI SPECIALISTA IN ATTIVITA' AMMINISTRATIVE E CONTABILI - AREA FUNZIONARI ED ELEVATE QUALIFICAZIONI - CON RISERVA DI UN POSTO PER I VOLONTARI DELLE FF.AA.",
-"figura": "Specialista in Attività Amministrative e Contabili",
-"ente": "Comune di Vigevano",
-"posti": 2,
-"scade": "2026-11-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=073b918e5e5343e3ab34e69e5f54d6f5",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "La preselezione è superata dai candidati che hanno ottenuto un punteggio non inferiore a 21/30 entro il numero massimo di unità stabilite dal bando (50), nonché i pari merito dell’ultima posizione utile"
 }
 }
 },
@@ -2887,6 +2753,28 @@
 "posti": 2,
 "scade": "2027-02-10",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0033271159a941f0929cf9a754b57dd9",
+"struttura_letta": {}
+},
+{
+"id": "fbf4b6c26b1f4c78bdabfb6ca1502fc1",
+"profilo": "operatore-esperto-ex-cat-b",
+"titolo": "AVVISO DI SELEZIONE PUBBLICA PER L’ASSUNZIONE DI N. 1 UNITA’ A TEMPO PIENO E INDETERMINATO NEL PROFILO PROFESSIONALE DI “OPERATORE ESPERTO TECNICO”, AREA DEGLI OPERATORI ESPERTI, U.O. MANUTENZIONI.",
+"figura": "Operatore Esperto Tecnico",
+"ente": "Comune di Montaione",
+"posti": 1,
+"scade": "2026-12-28",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fbf4b6c26b1f4c78bdabfb6ca1502fc1",
+"struttura_letta": {}
+},
+{
+"id": "68fef511d87f4ad58e4725f290b098a7",
+"profilo": "istruttore-di-vigilanza",
+"titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER L’ASSUNZIONE A TEMPO INDETERMINATO E PARZIALE (12 ORE SETTIMANALI – 33,33%) DI N. 1 (UNA) UNITÀ – AREA DEGLI ISTRUTTORI DEL CCNL COMPARTO FUNZIONI LOCALI – PROFILO PROFESSIONALE DI “ADDETTO VIGILANZA (AGENTE DI POLIZIA LOCALE) / ISTRUTTORE AMMINISTRATI",
+"figura": "istruttore di vigilanza/istruttore amministrativo",
+"ente": "Comune di Pietradefusi",
+"posti": 1,
+"scade": "2026-12-12",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=68fef511d87f4ad58e4725f290b098a7",
 "struttura_letta": {}
 },
 {
@@ -6774,17 +6662,6 @@
 "struttura_letta": {}
 },
 {
-"id": "240109c4fd3c49aeb6b4145b3a1fec67",
-"profilo": "istruttore-contabile",
-"titolo": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO DI FUNZIONARIO CONTABILE (AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE) A TEMPO PIENO E INDETERMINATO",
-"figura": "CONTABILE",
-"ente": "Comune di Barumini",
-"posti": 1,
-"scade": "2026-11-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=240109c4fd3c49aeb6b4145b3a1fec67",
-"struttura_letta": {}
-},
-{
 "id": "78366718aa2c4b5f86ced9b838886873",
 "profilo": "istruttore-amministrativo",
 "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N° 1 POSTO AL PROFILO PROFESSIONALE DI “SPECIALISTA PROGRAMMAZIONE E CONTROLLO DI GESTIONE” (EX ISTRUTTORE DIRETTIVO CONTABILE), AREA DEI FUNZIONARI E DELL’E.Q. (EX CAT. D), CCNL FUNZIONI LOCALI, A TEMPO INDETERMINATO ED A TEMPO PIENO, ",
@@ -9169,17 +9046,6 @@
 }
 },
 {
-"id": "cc184b156fe5454cad591c03a81c8e03",
-"profilo": "istruttore-tecnico",
-"titolo": "SELEZIONE PUBBLICA PER BANDO FORMAZIONE E LAVORO DURATA 12 MESI",
-"figura": "ISTRUTTORE TECNICO",
-"ente": "Unione dei Comuni Lombarda Alme' e Villa D'Alme'",
-"posti": 1,
-"scade": "2026-11-28",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=cc184b156fe5454cad591c03a81c8e03",
-"struttura_letta": {}
-},
-{
 "id": "08d56c4dbc24420fa7ef096f35287d68",
 "profilo": "funzionario-tecnico",
 "titolo": "CONCORSO PUBBLICO PER SOLI ESAMI PER L'ASSUNZIONE A TEMPO DETERMINATO PER 12 MESI (EVENTUALMENTE PROROGABILI) E PARZIALE (18 ORE SETTIMANALI) DI N. 1 FUNZIONARIO TECNICO AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE DEL VIGENTE CCNL FUNZIONI LOCALI PRESSO IL COMUNE DI LONGARONE (BL)",
@@ -9200,22 +9066,6 @@
 "scade": "2026-11-28",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=29f9c53521b34e0f85970c7ca2c16ce1",
 "struttura_letta": {}
-},
-{
-"id": "5a21c7f9b9cb4222b9600bdb43e142f4",
-"profilo": "istruttore-tecnico",
-"titolo": "BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 (UN) POSTO A TEMPO PIENO ED INDETERMINATO DI “ISTRUTTORE TECNICO” - CAT.C - POSIZIONE ECONOMICA C1 – PRESSO IL COMUNE DI FAGAGNA (UD).",
-"figura": "ISTRUTTORE TECNICO",
-"ente": "Comunita' Collinare Del Friuli",
-"posti": 1,
-"scade": "2026-11-28",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5a21c7f9b9cb4222b9600bdb43e142f4",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Ogni prova d’esame si intende superata se il candidato ottiene una votazione di almeno 21/30"
-}
-}
 },
 {
 "id": "228de1275104476ba77df58dcca95edf",
@@ -9304,65 +9154,6 @@
 }
 },
 {
-"id": "18ca58f9453044b79aad7938fc029cf8",
-"profilo": "istruttore-amministrativo-contabile",
-"titolo": "COMUNE DI VIGONZA (PD) – CONCORSO PUBBLICO PER SOLI ESAMI, PER LA COPERTURA DI N. 1 POSTO DI ISTRUTTORE AMMINISTRATIVO CONTABILE – AREA DEGLI ISTRUTTORI, C.C.N.L. PERSONALE NON DIRIGENTE COMPARTO FUNZIONI LOCALI 2022/2024 A TEMPO PIENO ED INDETERMINATO, RISERVATO AL PERSONALE APPARTENENTE ALLE CATEG",
-"figura": "Istruttore amministrativo contabile (posto RISERVATO al personale appartenente alle CATEGORIE PROTETTE, ai sensi dell'art. 1, legge 68/1999)",
-"ente": "Comune di Vigonza",
-"posti": 1,
-"scade": "2026-11-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=18ca58f9453044b79aad7938fc029cf8",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "La prova scritta, così come la prova orale, si considera superata qualora il concorrente abbia ottenuto una votazione di almeno 21/30"
-}
-}
-},
-{
-"id": "34b4cb2708604bc6b61f1a9ec182da36",
-"profilo": "collaboratore-amministrativo",
-"titolo": "Bando di concorso a tempo pieno e indeterminato n.1 Collaboratore amministrativo Area Operatori Esperti - Legge 68/1999. Codice 14-B-2026.",
-"figura": "collaboratore amministrativo",
-"ente": "Comune di Alghero",
-"posti": 1,
-"scade": "2026-11-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=34b4cb2708604bc6b61f1a9ec182da36",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "La prova scritta si intende superata se il candidato otterrà una votazione di almeno 21/30"
-}
-}
-},
-{
-"id": "f8f0250772144a2b909b82e941b067e9",
-"profilo": "operaio-specializzato-operatore-tecnico",
-"titolo": "Concorso pubblico per l'assunzione a tempo pieno e indeterminato n.1 Esperto tecnico - Autista.",
-"figura": "ESPERTO TECNICO – AUTISTA",
-"ente": "Comune di Alghero",
-"posti": 1,
-"scade": "2026-11-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f8f0250772144a2b909b82e941b067e9",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "La prova scritta si intende superata se il candidato otterrà una votazione di almeno 21/30"
-}
-}
-},
-{
-"id": "8bde30b6a9fd43f8aa6fa5036a87c24c",
-"profilo": "istruttore-amministrativo-contabile",
-"titolo": "BANDO DI DI CONCORSO PUBBLICO PER SOLI ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 1 UNITA' DI PERSONALE NELL'AREA DEGLI ISTRUTTORI, PROFILO PROFESSIONALE \"ISTRUTTORE AMMINISTRATIVO CONTABILE\" CCNL FUNZIONI LOCALI.",
-"figura": "Istruttore amministrativo-contabile",
-"ente": "Comune di Vecchiano",
-"posti": 1,
-"scade": "2026-11-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8bde30b6a9fd43f8aa6fa5036a87c24c",
-"struttura_letta": {}
-},
-{
 "id": "3eff59c764ba467a936e60a92bc64b42",
 "profilo": "funzionario-amministrativo-contabile",
 "titolo": "INDIZIONE DI CONCORSO PUBBLICO, PER SOLI ESAMI, FINALIZZATO ALLA COPERTURA DI N.1 POSTO NEL PROFILO PROFESSIONALE DI ISTRUTTORE DIRETTIVO AMMINISTRATIVO – CONTABILE (AREA DEI FUNZIONARI ED ELEVATE QUALIFICAZIONI), CON CONTRATTO DI LAVORO A TEMPO PIENO ED INDETERMINATO",
@@ -9375,22 +9166,6 @@
 "soglia30": {
 "valore": 21,
 "frase": "Conseguono l'ammissione al colloquio i candidati che abbiano riportato nella 1^ prova scritta e nella 2^ prova pratica una votazione di almeno 21/30"
-}
-}
-},
-{
-"id": "d8a712b9fa28463a9a189513238cfa68",
-"profilo": "dirigente-medico-parte-generale",
-"titolo": "concorso pubblico, per titoli ed esami, per la copertura di n. 1 posto di Dirigente Medico – disciplina Medicina Trasfusionale – Area della Medicina Diagnostica e dei Servizi, con contratto di lavoro a tempo pieno ed indeterminato.",
-"figura": "Dirigente Medico – disciplina Medicina Trasfusionale – Area della Medicina Diagnostica e dei Servizi",
-"ente": "Asst Fatebenefratelli Sacco",
-"posti": 1,
-"scade": "2026-11-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d8a712b9fa28463a9a189513238cfa68",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "scritta e della prova pratica è subordinato al raggiungimento, per ciascuna di esse, di una valutazione di sufficienza, espressa in termini numerici, di almeno 21/30"
 }
 }
 },
