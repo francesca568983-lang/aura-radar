@@ -255,63 +255,6 @@
   ]
  },
  {
-  "gruppo": "dirigente tecnico / altri dirigenti",
-  "bandi": 5,
-  "posti": 5,
-  "esempi": [
-   {
-    "id": "6bcf4dca546f40e9b8519fc81acd6806",
-    "profilo": null,
-    "titolo": "Bando di concorso pubblico per esami per la copertura a tempo indeterminato del posto di Dirigente del 2° Settore \"Lavori Pubblici\" - COMUNE DI CONEGLIANO (TV)",
-    "figura": "Dirigente",
-    "ente": "Comune di Conegliano",
-    "posti": 1,
-    "scade": "2026-12-28",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6bcf4dca546f40e9b8519fc81acd6806"
-   },
-   {
-    "id": "47d05c78f9ce478e83bc7c504308fe8e",
-    "profilo": null,
-    "titolo": "Comune di Bergamo - Concorso pubblico, per titoli ed esami, per n. 1 unità di personale con profilo professionale di \"Dirigente\" – Ambito dei Servizi Tecnici - Tempo pieno e indeterminato",
-    "figura": "Dirigente",
-    "ente": "Comune di Bergamo - SERVIZIO RISORSE UMANE",
-    "posti": 1,
-    "scade": "2026-12-14",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=47d05c78f9ce478e83bc7c504308fe8e"
-   },
-   {
-    "id": "14129131ec8d4bcb8e76a15e47892202",
-    "profilo": null,
-    "titolo": "Comune di Mentana - Concorso pubblico, per titoli ed esami, per due dirigenti a tempo pieno e indeterminato: Area 4 - Polizia locale (profilo A) e Area 5 - Sviluppo territoriale (profilo B)",
-    "figura": "Dirigente",
-    "ente": "Comune di Mentana",
-    "posti": 1,
-    "scade": "2026-12-02",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=14129131ec8d4bcb8e76a15e47892202"
-   },
-   {
-    "id": "a6f6730456354d5594665cdc155fa2d9",
-    "profilo": null,
-    "titolo": "Concorso pubblico, per la copertura di n. 1 posto a tempo pieno e indeterminato Dirigente del Settore 2° Sicurezza e Servizi Generali – Area Dirigenza CCNL Funzioni Locali 2022-2024.",
-    "figura": "DIRIGENTE - AREA DIRIGENZA CCNL FUNZIONI LOCALI 2022-2024",
-    "ente": "Comune di Alghero",
-    "posti": 1,
-    "scade": "2026-12-13",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a6f6730456354d5594665cdc155fa2d9"
-   },
-   {
-    "id": "ac4e2fbe04af408da804d43c1aba5c74",
-    "profilo": null,
-    "titolo": "COMUNE DI VALDAGNO - CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI DIRIGENTE (CCNL AREA FUNZIONI LOCALI) PER LA \"DIREZIONE ORGANIZZAZIONE E TRASFORMAZIONE DIGITALE\"",
-    "figura": "Dirigente",
-    "ente": "Comune di Valdagno",
-    "posti": 1,
-    "scade": "2026-11-28",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ac4e2fbe04af408da804d43c1aba5c74"
-   }
-  ]
- },
- {
   "gruppo": "tecnologo universitario / progetto di ricerca",
   "bandi": 5,
   "posti": 5,
@@ -365,6 +308,53 @@
     "posti": 1,
     "scade": "2026-12-03",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=43140ff44fc44fd594a20e141dfb32ea"
+   }
+  ]
+ },
+ {
+  "gruppo": "dirigente tecnico / altri dirigenti",
+  "bandi": 4,
+  "posti": 4,
+  "esempi": [
+   {
+    "id": "6bcf4dca546f40e9b8519fc81acd6806",
+    "profilo": null,
+    "titolo": "Bando di concorso pubblico per esami per la copertura a tempo indeterminato del posto di Dirigente del 2° Settore \"Lavori Pubblici\" - COMUNE DI CONEGLIANO (TV)",
+    "figura": "Dirigente",
+    "ente": "Comune di Conegliano",
+    "posti": 1,
+    "scade": "2026-12-28",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6bcf4dca546f40e9b8519fc81acd6806"
+   },
+   {
+    "id": "47d05c78f9ce478e83bc7c504308fe8e",
+    "profilo": null,
+    "titolo": "Comune di Bergamo - Concorso pubblico, per titoli ed esami, per n. 1 unità di personale con profilo professionale di \"Dirigente\" – Ambito dei Servizi Tecnici - Tempo pieno e indeterminato",
+    "figura": "Dirigente",
+    "ente": "Comune di Bergamo - SERVIZIO RISORSE UMANE",
+    "posti": 1,
+    "scade": "2026-12-14",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=47d05c78f9ce478e83bc7c504308fe8e"
+   },
+   {
+    "id": "14129131ec8d4bcb8e76a15e47892202",
+    "profilo": null,
+    "titolo": "Comune di Mentana - Concorso pubblico, per titoli ed esami, per due dirigenti a tempo pieno e indeterminato: Area 4 - Polizia locale (profilo A) e Area 5 - Sviluppo territoriale (profilo B)",
+    "figura": "Dirigente",
+    "ente": "Comune di Mentana",
+    "posti": 1,
+    "scade": "2026-12-02",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=14129131ec8d4bcb8e76a15e47892202"
+   },
+   {
+    "id": "a6f6730456354d5594665cdc155fa2d9",
+    "profilo": null,
+    "titolo": "Concorso pubblico, per la copertura di n. 1 posto a tempo pieno e indeterminato Dirigente del Settore 2° Sicurezza e Servizi Generali – Area Dirigenza CCNL Funzioni Locali 2022-2024.",
+    "figura": "DIRIGENTE - AREA DIRIGENZA CCNL FUNZIONI LOCALI 2022-2024",
+    "ente": "Comune di Alghero",
+    "posti": 1,
+    "scade": "2026-12-13",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a6f6730456354d5594665cdc155fa2d9"
    }
   ]
  },
