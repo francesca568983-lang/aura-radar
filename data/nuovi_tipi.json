@@ -1,9 +1,49 @@
 [
  {
   "gruppo": "ALTRO",
-  "bandi": 26,
-  "posti": 267,
+  "bandi": 29,
+  "posti": 350,
   "esempi": [
+   {
+    "id": "aea7ee5a98e4475c9d18126115883141",
+    "profilo": null,
+    "titolo": "COMUNE DI PESCASSEROLI (AQ) - SELEZIONE PER TITOLI ED ESAMI DI N. 2 AUSILIARI DEL TRAFFICO A TEMPO DETERMINATO",
+    "figura": "AUSILIARIO",
+    "ente": "Comune di Pescasseroli",
+    "posti": 2,
+    "scade": "2026-12-13",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=aea7ee5a98e4475c9d18126115883141"
+   },
+   {
+    "id": "83b70937bee9467ebceae937b1863e9f",
+    "profilo": null,
+    "titolo": "BANDO PER ESPERTI ESTERNI: FAGOTTISTA NELLA CLASSE DI MUSICA D’INSIEME PER STRUMENTI A FIATO",
+    "figura": "ESPERTO ESTERNO FAGOTTISTA",
+    "ente": "Conservatorio di Musica Giuseppe Verdi di Milano",
+    "posti": 1,
+    "scade": "2026-12-15",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=83b70937bee9467ebceae937b1863e9f"
+   },
+   {
+    "id": "ab9d4c81c8924e58aad084a4733dcbdf",
+    "profilo": null,
+    "titolo": "AUFP EI 2026",
+    "figura": "Ufficiali",
+    "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
+    "posti": 80,
+    "scade": "2026-12-29",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ab9d4c81c8924e58aad084a4733dcbdf"
+   },
+   {
+    "id": "138e449383fb4582bc7205eabcc2aadc",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 1 POSTO, PROFILO PROFESSIONALE DI FUNZIONARIO TECNICO - FARMACISTA, AREA DEI FUNZIONARI ED E.Q., DA ASSEGNARE AL III^ SETTORE – FARMACIE COMUNALI, CON RISERVA DI N. 1 POSTO AI VOLONTARI DELLE FORZE ARMATE.",
+    "figura": "FARMACISTA",
+    "ente": "Comune di Umbertide",
+    "posti": 1,
+    "scade": "2026-12-30",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=138e449383fb4582bc7205eabcc2aadc"
+   },
    {
     "id": "3eed4c89f1334204a45f9066d568d840",
     "profilo": null,
@@ -13,46 +53,6 @@
     "posti": 6,
     "scade": "2026-12-28",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3eed4c89f1334204a45f9066d568d840"
-   },
-   {
-    "id": "21c1a83858574b70b32cc9c53b26c2b4",
-    "profilo": null,
-    "titolo": "COMUNE DI VIMODRONE - BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI, PER L’ASSUNZIONE CON RAPPORTO DI LAVORO A TEMPO INDETERMINATO E A TEMPO PIENO DI N.2 UNITA’ DI AGENTE DI POLIZIA LOCALE AREA ISTRUTTORI (EX CAT C) CON 1 RISERVA A FAVORE DEGLI OPERATORI VOLONTARI CHE HANNO CONCLUSO IL SERVIZIO CIVILE U",
-    "figura": "agente",
-    "ente": "Comune di Vimodrone",
-    "posti": 2,
-    "scade": "2026-12-28",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=21c1a83858574b70b32cc9c53b26c2b4"
-   },
-   {
-    "id": "238b4f90a4d34763935b16edb38b9edb",
-    "profilo": null,
-    "titolo": "Politecnico di Milano - Avviso di selezione pubblica per n. 1 ACADEMIC & CONTINUING EDUCATION SERVICE OFFICER",
-    "figura": "ACADEMIC & CONTINUING EDUCATION",
-    "ente": "Politecnico di Milano",
-    "posti": 1,
-    "scade": "2026-12-23",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=238b4f90a4d34763935b16edb38b9edb"
-   },
-   {
-    "id": "5e171804e8df46c5954b6f8b15369d1d",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 1 POSTO, TEMPO PIENO E INDETERMINATO, DI FUNZIONARIO/A FARMACISTA",
-    "figura": "FARMACISTA",
-    "ente": "Comune di Opera",
-    "posti": 1,
-    "scade": "2026-12-22",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5e171804e8df46c5954b6f8b15369d1d"
-   },
-   {
-    "id": "7d61a9f2ca974532a546255994af3324",
-    "profilo": null,
-    "titolo": "Bando di concorso pubblico, per esami, per il reclutamento di n. 1 unità di personale a tempo indeterminato, da inquadrare nell’Area dei Funzionari – settore amministrativo-gestionale – per le esigenze dell’Ufficio Ragioneria della SISSA, posto prioritariamente riservato ai soggetti di cui all’art. ",
-    "figura": "Area dei Funzionari",
-    "ente": "Scuola Internazionale Superiore di Studi Avanzati",
-    "posti": 1,
-    "scade": "2026-12-21",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7d61a9f2ca974532a546255994af3324"
    }
   ]
  },
@@ -85,8 +85,8 @@
  },
  {
   "gruppo": "docente universitario/AFAM",
-  "bandi": 39,
-  "posti": 43,
+  "bandi": 36,
+  "posti": 39,
   "esempi": [
    {
     "id": "d749ec8c118048ee880f1e2dfb7e211f",
@@ -386,19 +386,19 @@
   ]
  },
  {
-  "gruppo": "responsabile / posizione organizzativa",
+  "gruppo": "funzionario scientifico-tecnologico",
   "bandi": 1,
   "posti": 1,
   "esempi": [
    {
-    "id": "bfe78b6d4c344cb18d56192dfebd92de",
+    "id": "d33a5bcbef1e4a7381042dcd6def5f75",
     "profilo": null,
-    "titolo": "AMBITO BRESCIA OVEST - AVVISO DI SELEZIONE PUBBLICA PER TITOLI ED ESAMI PER LA COPERTURA DI N. 1 POSTO DI RESPONSABILE AREA MINORI E FAMIGLIA - CAT. FUNZIONARIO ELEVATA QUALIFICAZIONE - A TEMPO PIENO E INDETERMINATO",
-    "figura": "Responsabile Area Minori e Famiglia",
-    "ente": "AZIENDA SPECIALE CONSORTILE OVEST SOLIDALE ",
+    "titolo": "Selezione Area dei Funzionari – Settore scientifico-tecnologico – Tempo determinato – Istituto di Management – Scuola Superiore Sant'Anna di Pisa",
+    "figura": "Funzionario scientifico-tecnologico",
+    "ente": "SCUOLA SUP. STUDI UNIV. E PERFEZIONAMENTO 'S.ANNA'",
     "posti": 1,
-    "scade": "2026-11-30",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bfe78b6d4c344cb18d56192dfebd92de"
+    "scade": "2027-01-14",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d33a5bcbef1e4a7381042dcd6def5f75"
    }
   ]
  }
