@@ -2,8 +2,28 @@
  {
   "gruppo": "ALTRO",
   "bandi": 29,
-  "posti": 350,
+  "posti": 399,
   "esempi": [
+   {
+    "id": "1af94057c535434a8494a0c74c45ae14",
+    "profilo": null,
+    "titolo": "Richiesta di documentazione comprovante il possesso dei titoli di preferenza - Concorso pubblico per il reclutamento di n. 130 unità da inquadrare nei ruoli della Presidenza del Consiglio dei ministri",
+    "figura": "Codice DTD2 – Documentazione titoli di preferenza",
+    "ente": "Presidenza del Consiglio dei Ministri",
+    "posti": 50,
+    "scade": "2026-12-04",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1af94057c535434a8494a0c74c45ae14"
+   },
+   {
+    "id": "bc5fe4e7b2a84e2b9b039fb8a6ab20c6",
+    "profilo": null,
+    "titolo": "BANDO DI CONCORSO PUBBLICO DI N. 4 LICENZE TAXI NEL COMUNE DI CARLOFORTE",
+    "figura": "Licenze per l'esercizio del servizio di autopubblica da piazza (taxi)",
+    "ente": "Comune di Carloforte",
+    "posti": 4,
+    "scade": "2027-01-10",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bc5fe4e7b2a84e2b9b039fb8a6ab20c6"
+   },
    {
     "id": "aea7ee5a98e4475c9d18126115883141",
     "profilo": null,
@@ -33,26 +53,6 @@
     "posti": 80,
     "scade": "2026-12-29",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ab9d4c81c8924e58aad084a4733dcbdf"
-   },
-   {
-    "id": "138e449383fb4582bc7205eabcc2aadc",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 1 POSTO, PROFILO PROFESSIONALE DI FUNZIONARIO TECNICO - FARMACISTA, AREA DEI FUNZIONARI ED E.Q., DA ASSEGNARE AL III^ SETTORE – FARMACIE COMUNALI, CON RISERVA DI N. 1 POSTO AI VOLONTARI DELLE FORZE ARMATE.",
-    "figura": "FARMACISTA",
-    "ente": "Comune di Umbertide",
-    "posti": 1,
-    "scade": "2026-12-30",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=138e449383fb4582bc7205eabcc2aadc"
-   },
-   {
-    "id": "3eed4c89f1334204a45f9066d568d840",
-    "profilo": null,
-    "titolo": "Ruolo speciale str. Sanitario AM 2026",
-    "figura": "UFFICIALI",
-    "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
-    "posti": 6,
-    "scade": "2026-12-28",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3eed4c89f1334204a45f9066d568d840"
    }
   ]
  },
@@ -84,9 +84,66 @@
   ]
  },
  {
+  "gruppo": "ricercatore / borsista / incarichi di ricerca",
+  "bandi": 25,
+  "posti": 57,
+  "esempi": [
+   {
+    "id": "9f3cd9ae269a412cabce95564da248c3",
+    "profilo": null,
+    "titolo": "BANDO CNR N. 367.644 RIC",
+    "figura": "Ricercatore III livello professionale",
+    "ente": "Consiglio Nazionale delle Ricerche - CNR",
+    "posti": 3,
+    "scade": "2026-12-30",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f3cd9ae269a412cabce95564da248c3"
+   },
+   {
+    "id": "37a0ceebe21b4e9f8508d52d8aef2c23",
+    "profilo": null,
+    "titolo": "BANDO CNR N. 367.645 RIC",
+    "figura": "Ricercatore III livello professionale",
+    "ente": "Consiglio Nazionale delle Ricerche - CNR",
+    "posti": 4,
+    "scade": "2026-12-30",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=37a0ceebe21b4e9f8508d52d8aef2c23"
+   },
+   {
+    "id": "8820e7d3f4d64f2ab42f5e67a37fbcdc",
+    "profilo": null,
+    "titolo": "BANDO CNR N. 367.646 RIC",
+    "figura": "Ricercatore III livello professionale",
+    "ente": "Consiglio Nazionale delle Ricerche - CNR",
+    "posti": 6,
+    "scade": "2026-12-30",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8820e7d3f4d64f2ab42f5e67a37fbcdc"
+   },
+   {
+    "id": "5f72a0fc8f5d48c1b7611a5977aa69bc",
+    "profilo": null,
+    "titolo": "BANDO CNR N. 367.647 RIC",
+    "figura": "Ricercatore III livello professionale",
+    "ente": "Consiglio Nazionale delle Ricerche - CNR",
+    "posti": 3,
+    "scade": "2026-12-30",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5f72a0fc8f5d48c1b7611a5977aa69bc"
+   },
+   {
+    "id": "b468aade966746e7b3ce74d2d179a2d1",
+    "profilo": null,
+    "titolo": "BANDO CNR N. 367.648 RIC",
+    "figura": "Ricercatore III livello professionale",
+    "ente": "Consiglio Nazionale delle Ricerche - CNR",
+    "posti": 3,
+    "scade": "2026-12-30",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b468aade966746e7b3ce74d2d179a2d1"
+   }
+  ]
+ },
+ {
   "gruppo": "docente universitario/AFAM",
-  "bandi": 36,
-  "posti": 39,
+  "bandi": 35,
+  "posti": 38,
   "esempi": [
    {
     "id": "d749ec8c118048ee880f1e2dfb7e211f",
@@ -137,63 +194,6 @@
     "posti": 1,
     "scade": "2026-12-20",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0b76f172452c49a39d5b6b89add70341"
-   }
-  ]
- },
- {
-  "gruppo": "ricercatore / borsista / incarichi di ricerca",
-  "bandi": 19,
-  "posti": 25,
-  "esempi": [
-   {
-    "id": "c2a8661b46ac4435abb9efe5b0e81ad6",
-    "profilo": null,
-    "titolo": "COMUNE DI BARDOLINO (VR) - CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE DI UNA UNITA’ APPARTENENTE ALL’AREA DEI FUNZIONARI E DELLA ELEVATA QUALIFICAZIONE CON RAPPORTO DI LAVORO A TEMPO PIENO E INDETERMINATO - DA ASSEGNARE ALL’AREA ECONOMICO-FINANZIARIA E CON POSSIBILITÀ DI ATTRIBUZIONE DI UN INCARIC",
-    "figura": "Funzionari e della Elevata Qualificazione da assegnare all’Area Economico-Finanziaria",
-    "ente": "Comune di Bardolino",
-    "posti": 1,
-    "scade": "2026-12-28",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c2a8661b46ac4435abb9efe5b0e81ad6"
-   },
-   {
-    "id": "c6f22eeb993a49a8b6d29707f404d597",
-    "profilo": null,
-    "titolo": "9/2026 - CONCORSO PUBBLICO PER TITOLI ED ESAMI, RISERVATO AL PERSONALE IN POSSESSO DEI REQUISITI DI CUI ALL’ART. 1 COMMA 312 DELLA LEGGE 30 DICEMBRE 2025 N. 199, PER L’ASSUNZIONE CON CONTRATTO DI LAVORO A TEMPO PIENO E INDETERMINATO DI N. 6 UNITÀ DI PERSONALE NEL PROFILO DI RICERCATORE – III LIVELLO",
-    "figura": "Ricercatore - III livello professionale",
-    "ente": "Stazione Zoologica",
-    "posti": 6,
-    "scade": "2026-12-09",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c6f22eeb993a49a8b6d29707f404d597"
-   },
-   {
-    "id": "43f682bc58cb4d4cb1840704097c4c75",
-    "profilo": null,
-    "titolo": "AGENTE DI POLIZIA LOCALE - AREA DEGLI ISTRUTTORI (EX CAT.C)",
-    "figura": "\"AGENTE DI POLIZIA LOCALE” - AREA DEGLI ISTRUTTORI (EX CAT. C) DA ASSEGNARE ALL’AREA POLIZIA LOCALE E PROTEZIONE CIVILE.",
-    "ente": "Comune di Cantu'",
-    "posti": 2,
-    "scade": "2026-12-24",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=43f682bc58cb4d4cb1840704097c4c75"
-   },
-   {
-    "id": "6710f07868c943d98e8b4e35717b6bcf",
-    "profilo": null,
-    "titolo": "Politecnico di Milano - Avviso di selezione pubblica per n. 1 Research Career Development Coordinator",
-    "figura": "Research Career Development Coordinator",
-    "ente": "Politecnico di Milano",
-    "posti": 1,
-    "scade": "2026-12-23",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6710f07868c943d98e8b4e35717b6bcf"
-   },
-   {
-    "id": "75d35ef05c984decbbd6cd0324dd0e71",
-    "profilo": null,
-    "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - CONCORSO PUBBLICO PER N. 1 INCARICO A TEMPO DETERMINATO RICERCATORE SANITARIO PER TRE ANNI, EVENTUALMENTE PROROGABILI, (BANDO FIS 3) PROGETTO “A MULTIMODAL TRANSLATIONAL APPROACH TO PREDICTIVE CODING DYSFUNCTIONS IN SCHIZOPHRENIA: MECHANISMS, BIOMARKERS, AND",
-    "figura": "Ricercatore Sanitario",
-    "ente": "IRCCS Ospedale Policlinico San Martino",
-    "posti": 1,
-    "scade": "2026-12-21",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=75d35ef05c984decbbd6cd0324dd0e71"
    }
   ]
  },
@@ -256,9 +256,19 @@
  },
  {
   "gruppo": "tecnologo universitario / progetto di ricerca",
-  "bandi": 5,
-  "posti": 5,
+  "bandi": 6,
+  "posti": 6,
   "esempi": [
+   {
+    "id": "babd070f561149f587c0a57436b3c952",
+    "profilo": null,
+    "titolo": "UNIFG Concorso per titoli ed esami n. 1 tecnologo di secondo livello rapporto subordinato a tempo determinato di 18 mesi, progetto “Innovation in Medicine for PersonAlized Care and Therapies (IMPACT)” prior. ris. ai volontari Servizio Civile (Cod 8/2026)",
+    "figura": "Tecnologo di secondo livello",
+    "ente": "Universita' degli Studi di Foggia",
+    "posti": 1,
+    "scade": "2026-12-16",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=babd070f561149f587c0a57436b3c952"
+   },
    {
     "id": "053be63806844ccfb98e94a411d559fb",
     "profilo": null,
@@ -298,24 +308,24 @@
     "posti": 1,
     "scade": "2026-12-02",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7a65f6ecd0004188b61547683fb4de10"
-   },
-   {
-    "id": "43140ff44fc44fd594a20e141dfb32ea",
-    "profilo": null,
-    "titolo": "SELEZIONE PER L'ASSUNZIONE DI N. 1 UNITA' DI TECNOLOGO DI SECONDO LIVELLO (CON INQUADRAMENTO STIPENDIALE DI CUI ALLA EX CATEGORIA D, POSIZIONE ECONOMICA D3), CON CONTRATTO DI LAVORO A TEMPO DETERMINATO (DURATA 18 MESI), CON ORARIO DI LAVORO A TEMPO PIENO – DIPARTIMENTO DI SCIENZE DELLA SANITA’ PUBBL",
-    "figura": "TECNOLOGO DI SECONDO LIVELLO, EX CATEGORIA D, POSIZIONE ECONOMICA D3",
-    "ente": "Universita' degli Studi di Torino",
-    "posti": 1,
-    "scade": "2026-12-03",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=43140ff44fc44fd594a20e141dfb32ea"
    }
   ]
  },
  {
   "gruppo": "dirigente tecnico / altri dirigenti",
-  "bandi": 4,
-  "posti": 4,
+  "bandi": 5,
+  "posti": 5,
   "esempi": [
+   {
+    "id": "7171c43d29014e8da35517355e03b2b8",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO PER ESAMI PER IL RECLUTAMENTO DI N. 1 UNITA’ DI PERSONALE DIRIGENZIALE A TEMPO INDETERMINATO E PIENO, DA ASSEGNARE AL SERVIZIO “BILANCIO”.",
+    "figura": "Dirigente",
+    "ente": "Provincia di Reggio Emilia",
+    "posti": 1,
+    "scade": "2026-12-31",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7171c43d29014e8da35517355e03b2b8"
+   },
    {
     "id": "6bcf4dca546f40e9b8519fc81acd6806",
     "profilo": null,
