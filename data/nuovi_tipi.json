@@ -1,8 +1,8 @@
 [
  {
   "gruppo": "ALTRO",
-  "bandi": 28,
-  "posti": 339,
+  "bandi": 27,
+  "posti": 338,
   "esempi": [
    {
     "id": "b0195f355c2d4f79be714ab75629ae82",
@@ -85,8 +85,8 @@
  },
  {
   "gruppo": "ricercatore / borsista / incarichi di ricerca",
-  "bandi": 25,
-  "posti": 57,
+  "bandi": 24,
+  "posti": 56,
   "esempi": [
    {
     "id": "9f3cd9ae269a412cabce95564da248c3",
@@ -142,8 +142,8 @@
  },
  {
   "gruppo": "docente universitario/AFAM",
-  "bandi": 32,
-  "posti": 34,
+  "bandi": 31,
+  "posti": 33,
   "esempi": [
    {
     "id": "d749ec8c118048ee880f1e2dfb7e211f",
@@ -255,6 +255,63 @@
   ]
  },
  {
+  "gruppo": "tecnologo universitario / progetto di ricerca",
+  "bandi": 5,
+  "posti": 5,
+  "esempi": [
+   {
+    "id": "b1ab3ac6044043e899ec374db6051795",
+    "profilo": null,
+    "titolo": "Università di Verona - Selezione pubblica, per esami, per il reclutamento di 1 tecnologo/a di secondo livello, G.S.D. 06/MEDS-26 – S.S.D. MED26/B Scienze delle professioni sanitarie tecniche diagnostiche, assistenziali e della prevenzione, presso il Dipartimento di Neuroscienze, Biomedicina e Movime",
+    "figura": "Tecnologo/a",
+    "ente": "Universita' degli Studi di Verona",
+    "posti": 1,
+    "scade": "2026-12-23",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b1ab3ac6044043e899ec374db6051795"
+   },
+   {
+    "id": "babd070f561149f587c0a57436b3c952",
+    "profilo": null,
+    "titolo": "UNIFG Concorso per titoli ed esami n. 1 tecnologo di secondo livello rapporto subordinato a tempo determinato di 18 mesi, progetto “Innovation in Medicine for PersonAlized Care and Therapies (IMPACT)” prior. ris. ai volontari Servizio Civile (Cod 8/2026)",
+    "figura": "Tecnologo di secondo livello",
+    "ente": "Universita' degli Studi di Foggia",
+    "posti": 1,
+    "scade": "2026-12-16",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=babd070f561149f587c0a57436b3c952"
+   },
+   {
+    "id": "053be63806844ccfb98e94a411d559fb",
+    "profilo": null,
+    "titolo": "UNIVERSITÀ DEGLI STUDI DI MILAN0 - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, A N. 1 UNITÀ DI TECNOLOGO DI SECONDO LIVELLO, CON RAPPORTO DI LAVORO SUBORDINATO A TEMPO DETERMINATO E PIENO PRESSO IL DIPARTIMENTO DI SCIENZE SOCIALI E POLITICHE(COD. 22717)",
+    "figura": "Tecnologo di secondo livello",
+    "ente": "Universita Degli Studi di Milano",
+    "posti": 1,
+    "scade": "2026-12-10",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=053be63806844ccfb98e94a411d559fb"
+   },
+   {
+    "id": "3997b5b28c424d9fb3430133566d395f",
+    "profilo": null,
+    "titolo": "D.D.G. n. 12776/2026-Procedura selettiva per titoli ed esami, n. 1 posto di Tecnologo a tempo pieno e determinato per la durata di 24 mesi, posizione economica EP1, da destinare al Dipartimenti di Scienze della Terra e del Mare (DiSTeM).",
+    "figura": "Tecnologo",
+    "ente": "Universita' degli Studi di Palermo",
+    "posti": 1,
+    "scade": "2026-12-09",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3997b5b28c424d9fb3430133566d395f"
+   },
+   {
+    "id": "b877f23b63fb4b54b97861a07c780bf6",
+    "profilo": null,
+    "titolo": "Selezione pubblica, per titoli ed esami, per n. 1 Tecnologo di I livello, con contratto di lavoro a tempo determinato e pieno, della durata di 18 mesi, da assegnare al Dipartimento di Biologia, nell’ambito degli accordi con la Regione Toscana relativi ai progetti “NATura Network Toscana” - NAT.NE.T ",
+    "figura": "Tecnologo",
+    "ente": "Universita' degli Studi di Firenze",
+    "posti": 1,
+    "scade": "2026-12-15",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b877f23b63fb4b54b97861a07c780bf6"
+   }
+  ]
+ },
+ {
   "gruppo": "dirigente tecnico / altri dirigenti",
   "bandi": 5,
   "posti": 5,
@@ -308,63 +365,6 @@
     "posti": 1,
     "scade": "2026-12-13",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a6f6730456354d5594665cdc155fa2d9"
-   }
-  ]
- },
- {
-  "gruppo": "tecnologo universitario / progetto di ricerca",
-  "bandi": 5,
-  "posti": 5,
-  "esempi": [
-   {
-    "id": "babd070f561149f587c0a57436b3c952",
-    "profilo": null,
-    "titolo": "UNIFG Concorso per titoli ed esami n. 1 tecnologo di secondo livello rapporto subordinato a tempo determinato di 18 mesi, progetto “Innovation in Medicine for PersonAlized Care and Therapies (IMPACT)” prior. ris. ai volontari Servizio Civile (Cod 8/2026)",
-    "figura": "Tecnologo di secondo livello",
-    "ente": "Universita' degli Studi di Foggia",
-    "posti": 1,
-    "scade": "2026-12-16",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=babd070f561149f587c0a57436b3c952"
-   },
-   {
-    "id": "053be63806844ccfb98e94a411d559fb",
-    "profilo": null,
-    "titolo": "UNIVERSITÀ DEGLI STUDI DI MILAN0 - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, A N. 1 UNITÀ DI TECNOLOGO DI SECONDO LIVELLO, CON RAPPORTO DI LAVORO SUBORDINATO A TEMPO DETERMINATO E PIENO PRESSO IL DIPARTIMENTO DI SCIENZE SOCIALI E POLITICHE(COD. 22717)",
-    "figura": "Tecnologo di secondo livello",
-    "ente": "Universita Degli Studi di Milano",
-    "posti": 1,
-    "scade": "2026-12-10",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=053be63806844ccfb98e94a411d559fb"
-   },
-   {
-    "id": "3997b5b28c424d9fb3430133566d395f",
-    "profilo": null,
-    "titolo": "D.D.G. n. 12776/2026-Procedura selettiva per titoli ed esami, n. 1 posto di Tecnologo a tempo pieno e determinato per la durata di 24 mesi, posizione economica EP1, da destinare al Dipartimenti di Scienze della Terra e del Mare (DiSTeM).",
-    "figura": "Tecnologo",
-    "ente": "Universita' degli Studi di Palermo",
-    "posti": 1,
-    "scade": "2026-12-09",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3997b5b28c424d9fb3430133566d395f"
-   },
-   {
-    "id": "b877f23b63fb4b54b97861a07c780bf6",
-    "profilo": null,
-    "titolo": "Selezione pubblica, per titoli ed esami, per n. 1 Tecnologo di I livello, con contratto di lavoro a tempo determinato e pieno, della durata di 18 mesi, da assegnare al Dipartimento di Biologia, nell’ambito degli accordi con la Regione Toscana relativi ai progetti “NATura Network Toscana” - NAT.NE.T ",
-    "figura": "Tecnologo",
-    "ente": "Universita' degli Studi di Firenze",
-    "posti": 1,
-    "scade": "2026-12-15",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b877f23b63fb4b54b97861a07c780bf6"
-   },
-   {
-    "id": "43140ff44fc44fd594a20e141dfb32ea",
-    "profilo": null,
-    "titolo": "SELEZIONE PER L'ASSUNZIONE DI N. 1 UNITA' DI TECNOLOGO DI SECONDO LIVELLO (CON INQUADRAMENTO STIPENDIALE DI CUI ALLA EX CATEGORIA D, POSIZIONE ECONOMICA D3), CON CONTRATTO DI LAVORO A TEMPO DETERMINATO (DURATA 18 MESI), CON ORARIO DI LAVORO A TEMPO PIENO – DIPARTIMENTO DI SCIENZE DELLA SANITA’ PUBBL",
-    "figura": "TECNOLOGO DI SECONDO LIVELLO, EX CATEGORIA D, POSIZIONE ECONOMICA D3",
-    "ente": "Universita' degli Studi di Torino",
-    "posti": 1,
-    "scade": "2026-12-03",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=43140ff44fc44fd594a20e141dfb32ea"
    }
   ]
  },
