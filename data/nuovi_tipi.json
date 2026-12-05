@@ -1,8 +1,8 @@
 [
  {
   "gruppo": "ALTRO",
-  "bandi": 27,
-  "posti": 338,
+  "bandi": 24,
+  "posti": 286,
   "esempi": [
    {
     "id": "b0195f355c2d4f79be714ab75629ae82",
@@ -13,16 +13,6 @@
     "posti": 1,
     "scade": "2026-12-22",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b0195f355c2d4f79be714ab75629ae82"
-   },
-   {
-    "id": "1af94057c535434a8494a0c74c45ae14",
-    "profilo": null,
-    "titolo": "Richiesta di documentazione comprovante il possesso dei titoli di preferenza - Concorso pubblico per il reclutamento di n. 130 unità da inquadrare nei ruoli della Presidenza del Consiglio dei ministri",
-    "figura": "Codice DTD2 – Documentazione titoli di preferenza",
-    "ente": "Presidenza del Consiglio dei Ministri",
-    "posti": 50,
-    "scade": "2026-12-04",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1af94057c535434a8494a0c74c45ae14"
    },
    {
     "id": "bc5fe4e7b2a84e2b9b039fb8a6ab20c6",
@@ -53,6 +43,16 @@
     "posti": 1,
     "scade": "2026-12-15",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=83b70937bee9467ebceae937b1863e9f"
+   },
+   {
+    "id": "ab9d4c81c8924e58aad084a4733dcbdf",
+    "profilo": null,
+    "titolo": "AUFP EI 2026",
+    "figura": "Ufficiali",
+    "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
+    "posti": 80,
+    "scade": "2026-12-29",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ab9d4c81c8924e58aad084a4733dcbdf"
    }
   ]
  },
@@ -85,9 +85,29 @@
  },
  {
   "gruppo": "ricercatore / borsista / incarichi di ricerca",
-  "bandi": 24,
-  "posti": 56,
+  "bandi": 26,
+  "posti": 58,
   "esempi": [
+   {
+    "id": "dd9e65c116e54a8eb80435e6676f194a",
+    "profilo": null,
+    "titolo": "BANDO DI CONCORSO, PER TITOLI ED ESAMI, PER L’ASSUNZIONE A TEMPO DETERMINATO DI N. 1 (UNA) UNITÀ DI PERSONALE NEL PROFILO PROFESSIONALE DI RICERCATORE – III LIVELLO RETRIBUTIVO PRESSO L’ISTITUTO NAZIONALE DI GEOFISICA E VULCANOLOGIA (INGV), DA DESTINARE ALLA SEZIONE ROMA 2, SEDE DI ROMA – CODICE BAN",
+    "figura": "RICERCATORE – III LIVELLO RETRIBUTIVO",
+    "ente": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
+    "posti": 1,
+    "scade": "2027-01-04",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=dd9e65c116e54a8eb80435e6676f194a"
+   },
+   {
+    "id": "f195476b1d1b4c16bc6c9e81dfc8fc00",
+    "profilo": null,
+    "titolo": "BANDO DI CONCORSO, PER TITOLI ED ESAMI, PER L’ASSUNZIONE A TEMPO DETERMINATO DI N. 1 (UNA) UNITÀ DI PERSONALE NEL PROFILO PROFESSIONALE DI RICERCATORE – III LIVELLO RETRIBUTIVO PRESSO L’ISTITUTO NAZIONALE DI GEOFISICA E VULCANOLOGIA DA DESTINARE ALLA SEZIONE DI CATANIA - OSSERVATORIO ETNEO - CODICE ",
+    "figura": "RICERCATORE – III LIVELLO RETRIBUTIVO",
+    "ente": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
+    "posti": 1,
+    "scade": "2027-01-04",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f195476b1d1b4c16bc6c9e81dfc8fc00"
+   },
    {
     "id": "9f3cd9ae269a412cabce95564da248c3",
     "profilo": null,
@@ -117,33 +137,13 @@
     "posti": 6,
     "scade": "2026-12-30",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8820e7d3f4d64f2ab42f5e67a37fbcdc"
-   },
-   {
-    "id": "5f72a0fc8f5d48c1b7611a5977aa69bc",
-    "profilo": null,
-    "titolo": "BANDO CNR N. 367.647 RIC",
-    "figura": "Ricercatore III livello professionale",
-    "ente": "Consiglio Nazionale delle Ricerche - CNR",
-    "posti": 3,
-    "scade": "2026-12-30",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5f72a0fc8f5d48c1b7611a5977aa69bc"
-   },
-   {
-    "id": "b468aade966746e7b3ce74d2d179a2d1",
-    "profilo": null,
-    "titolo": "BANDO CNR N. 367.648 RIC",
-    "figura": "Ricercatore III livello professionale",
-    "ente": "Consiglio Nazionale delle Ricerche - CNR",
-    "posti": 3,
-    "scade": "2026-12-30",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b468aade966746e7b3ce74d2d179a2d1"
    }
   ]
  },
  {
   "gruppo": "docente universitario/AFAM",
-  "bandi": 31,
-  "posti": 33,
+  "bandi": 30,
+  "posti": 32,
   "esempi": [
    {
     "id": "d749ec8c118048ee880f1e2dfb7e211f",
@@ -199,8 +199,8 @@
  },
  {
   "gruppo": "dirigente sanitario / psicologo / altre professioni sanitarie dirigenziali",
-  "bandi": 6,
-  "posti": 15,
+  "bandi": 5,
+  "posti": 14,
   "esempi": [
    {
     "id": "27600b98ee6f48ec8b74bd47a410de95",
@@ -243,14 +243,71 @@
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4f7ae77864a24f4486a2d4b8350de88d"
    },
    {
-    "id": "fed7f33bd6ce448dbf54d5ebc4041c53",
+    "id": "03ffdcbfc3fb4db19bb691a3a9246aeb",
     "profilo": null,
-    "titolo": "CONCORSO PUBBLICO PER TITOLI ED ESAMI PER LA COPERTURA A TEMPO INDETERMINATO DI N. 1 POSTO DI DIRIGENTE FISICO PER LA DISCIPLINA DI FISICA SANITARIA DA ASSEGNARE ALLA S.C. FISICA SANITARIA",
-    "figura": "dirigente fisico",
-    "ente": "Azienda Socio Sanitaria Territoriale Grande Ospedale Metropolitano Niguarda",
+    "titolo": "Revoca concorso pubblico per n. 6 posti di Dirigente Psicologo",
+    "figura": "Dirigente Psicologo",
+    "ente": "Azienda Sanitaria Provinciale Ragusa",
+    "posti": 6,
+    "scade": "2027-08-05",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=03ffdcbfc3fb4db19bb691a3a9246aeb"
+   }
+  ]
+ },
+ {
+  "gruppo": "dirigente tecnico / altri dirigenti",
+  "bandi": 6,
+  "posti": 6,
+  "esempi": [
+   {
+    "id": "00099512be994e9c8f3a29b6501a8f9d",
+    "profilo": null,
+    "titolo": "Selezione pubblica per titoli ed esami per l'assunzione a tempo pieno e indeterminato di n.1 unità di personale dell'area delle Elevate Qualificazioni - Direttore di Ragioneria",
+    "figura": "Direttore di Ragioneria (EQ)",
+    "ente": "Politecnico delle Arti di Bergamo \"Gaetano Donizetti - Giacomo Carrara\"",
     "posti": 1,
-    "scade": "2026-12-04",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fed7f33bd6ce448dbf54d5ebc4041c53"
+    "scade": "2027-01-04",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=00099512be994e9c8f3a29b6501a8f9d"
+   },
+   {
+    "id": "261acc92b3dd41c69aec94dbd21d4408",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE AMMINISTRATIVO, A TEMPO INDETERMINATO – CCNL AREA DELLE FUNZIONI LOCALI.",
+    "figura": "Dirigente",
+    "ente": "Unione Montana Comelico",
+    "posti": 1,
+    "scade": "2026-12-17",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=261acc92b3dd41c69aec94dbd21d4408"
+   },
+   {
+    "id": "7171c43d29014e8da35517355e03b2b8",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO PER ESAMI PER IL RECLUTAMENTO DI N. 1 UNITA’ DI PERSONALE DIRIGENZIALE A TEMPO INDETERMINATO E PIENO, DA ASSEGNARE AL SERVIZIO “BILANCIO”.",
+    "figura": "Dirigente",
+    "ente": "Provincia di Reggio Emilia",
+    "posti": 1,
+    "scade": "2026-12-31",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7171c43d29014e8da35517355e03b2b8"
+   },
+   {
+    "id": "6bcf4dca546f40e9b8519fc81acd6806",
+    "profilo": null,
+    "titolo": "Bando di concorso pubblico per esami per la copertura a tempo indeterminato del posto di Dirigente del 2° Settore \"Lavori Pubblici\" - COMUNE DI CONEGLIANO (TV)",
+    "figura": "Dirigente",
+    "ente": "Comune di Conegliano",
+    "posti": 1,
+    "scade": "2026-12-28",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6bcf4dca546f40e9b8519fc81acd6806"
+   },
+   {
+    "id": "47d05c78f9ce478e83bc7c504308fe8e",
+    "profilo": null,
+    "titolo": "Comune di Bergamo - Concorso pubblico, per titoli ed esami, per n. 1 unità di personale con profilo professionale di \"Dirigente\" – Ambito dei Servizi Tecnici - Tempo pieno e indeterminato",
+    "figura": "Dirigente",
+    "ente": "Comune di Bergamo - SERVIZIO RISORSE UMANE",
+    "posti": 1,
+    "scade": "2026-12-14",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=47d05c78f9ce478e83bc7c504308fe8e"
    }
   ]
  },
@@ -312,66 +369,26 @@
   ]
  },
  {
-  "gruppo": "dirigente tecnico / altri dirigenti",
-  "bandi": 5,
-  "posti": 5,
+  "gruppo": "cuoco / conducente / animatore",
+  "bandi": 1,
+  "posti": 3,
   "esempi": [
    {
-    "id": "261acc92b3dd41c69aec94dbd21d4408",
+    "id": "421db7f29dee4722854d3c5b54ce7a7f",
     "profilo": null,
-    "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE AMMINISTRATIVO, A TEMPO INDETERMINATO – CCNL AREA DELLE FUNZIONI LOCALI.",
-    "figura": "Dirigente",
-    "ente": "Unione Montana Comelico",
-    "posti": 1,
-    "scade": "2026-12-17",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=261acc92b3dd41c69aec94dbd21d4408"
-   },
-   {
-    "id": "7171c43d29014e8da35517355e03b2b8",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO PER ESAMI PER IL RECLUTAMENTO DI N. 1 UNITA’ DI PERSONALE DIRIGENZIALE A TEMPO INDETERMINATO E PIENO, DA ASSEGNARE AL SERVIZIO “BILANCIO”.",
-    "figura": "Dirigente",
-    "ente": "Provincia di Reggio Emilia",
-    "posti": 1,
-    "scade": "2026-12-31",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7171c43d29014e8da35517355e03b2b8"
-   },
-   {
-    "id": "6bcf4dca546f40e9b8519fc81acd6806",
-    "profilo": null,
-    "titolo": "Bando di concorso pubblico per esami per la copertura a tempo indeterminato del posto di Dirigente del 2° Settore \"Lavori Pubblici\" - COMUNE DI CONEGLIANO (TV)",
-    "figura": "Dirigente",
-    "ente": "Comune di Conegliano",
-    "posti": 1,
-    "scade": "2026-12-28",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6bcf4dca546f40e9b8519fc81acd6806"
-   },
-   {
-    "id": "47d05c78f9ce478e83bc7c504308fe8e",
-    "profilo": null,
-    "titolo": "Comune di Bergamo - Concorso pubblico, per titoli ed esami, per n. 1 unità di personale con profilo professionale di \"Dirigente\" – Ambito dei Servizi Tecnici - Tempo pieno e indeterminato",
-    "figura": "Dirigente",
-    "ente": "Comune di Bergamo - SERVIZIO RISORSE UMANE",
-    "posti": 1,
-    "scade": "2026-12-14",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=47d05c78f9ce478e83bc7c504308fe8e"
-   },
-   {
-    "id": "a6f6730456354d5594665cdc155fa2d9",
-    "profilo": null,
-    "titolo": "Concorso pubblico, per la copertura di n. 1 posto a tempo pieno e indeterminato Dirigente del Settore 2° Sicurezza e Servizi Generali – Area Dirigenza CCNL Funzioni Locali 2022-2024.",
-    "figura": "DIRIGENTE - AREA DIRIGENZA CCNL FUNZIONI LOCALI 2022-2024",
-    "ente": "Comune di Alghero",
-    "posti": 1,
-    "scade": "2026-12-13",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a6f6730456354d5594665cdc155fa2d9"
+    "titolo": "BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 3 CUOCHI - AREA DEGLI OPERATORI ESPERTI",
+    "figura": "CUOCO - AREA OPERATORI ESPERTI",
+    "ente": "EnEA - Ente Educazione Assistenza",
+    "posti": 3,
+    "scade": "2027-01-04",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=421db7f29dee4722854d3c5b54ce7a7f"
    }
   ]
  },
  {
   "gruppo": "docente (altro)",
-  "bandi": 3,
-  "posti": 4,
+  "bandi": 2,
+  "posti": 3,
   "esempi": [
    {
     "id": "baccab1bf3264981b397c0313fb96ce2",
@@ -392,16 +409,6 @@
     "posti": 2,
     "scade": "2026-12-09",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8dd616977ff24406ba6db82b763e8118"
-   },
-   {
-    "id": "69e6965bcf8c400da21a0724fef1d0db",
-    "profilo": null,
-    "titolo": "BANDO CONCORSO A TEMPO INDETERMINATO PER TITOLI ED ESAMI - AFAM040 MUSICOLOGIA E STORIA DELLA MUSICA",
-    "figura": "Docente a Tempo Indeterminato",
-    "ente": "ISTITUTO STATALE SUPERIORE DI STUDI MUSICALI E COREUTICI \"GAETANO BRAGA\"",
-    "posti": 1,
-    "scade": "2026-12-04",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=69e6965bcf8c400da21a0724fef1d0db"
    }
   ]
  },
