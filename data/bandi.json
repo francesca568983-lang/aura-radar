@@ -919,22 +919,6 @@
 "struttura_letta": {}
 },
 {
-"id": "068a4ba9d6554bbe9ac71d5f3b822094",
-"profilo": "ministero-della-difesa-assistenti",
-"titolo": "Modifica parziale e riapertura del Concorso pubblico per il reclutamento di complessive 1.100 unità di personale a tempo pieno da inquadrare nell'Area degli assistenti del Ministero della difesa",
-"figura": "Assistente sanitario",
-"ente": "Ministero della Difesa",
-"posti": 9,
-"scade": "2026-12-05",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=068a4ba9d6554bbe9ac71d5f3b822094",
-"struttura_letta": {
-"quesiti": {
-"valore": 12,
-"frase": "12 quesiti comuni ai codici di concorso di cui al precedente articolo 1, comma 1, del presente bando volti a verificare la conoscenza afferente alle seguenti materie: - E"
-}
-}
-},
-{
 "id": "5035ab1125254db2b2aa0bce5b890632",
 "profilo": "funzionario-amministrativo",
 "titolo": "Procedura selettiva pubblica per la copertura di n. 14 posti dell’Area “Funzionari ed Elevata Qualificazione” C.C.N.L. Funzioni Locali – ambito di ruolo “Fondi nazionali/europei/internazionali”.",
@@ -1379,33 +1363,6 @@
 "struttura_letta": {}
 },
 {
-"id": "df368055fd4e4ba99c15e1b654ba002b",
-"profilo": "operaio-specializzato-operatore-tecnico",
-"titolo": "Pubblico concorso, per titoli ed esami, per l’assunzione, a tempo indeterminato, di n. 4 unità di personale con il profilo di Collaboratore tecnico enti di ricerca in prova – VI livello professionale dell’Istituto Superiore di Sanità presso gli Uffici delle Direzioni Centrali",
-"figura": "Collaboratore tecnico enti di ricerca",
-"ente": "Istituto Superiore di Sanita' - ISS",
-"posti": 4,
-"scade": "2026-12-05",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=df368055fd4e4ba99c15e1b654ba002b",
-"struttura_letta": {}
-},
-{
-"id": "597b593b02b84bf896aa5e63065bb204",
-"profilo": "infermiere",
-"titolo": "CONCORSO PUBBLICO PER ESAMI PER IL CONFERIMENTO DI N. 4 POSTI A TEMPO PIENO E INDETERMINATO NEL PROFILO PROFESSIONALE DI “INFERMIERE” - AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE - CCNL FUNZIONI LOCALI CON RISERVA DI N. 1 POSTO IN FAVORE DEI MILITARI VOLONTARI DELLE FF.AA. AI SENSI DELL’ART. 1.01",
-"figura": "INFERMIERE",
-"ente": "Istituzioni Pubbliche di Assistenza Veneziane",
-"posti": 4,
-"scade": "2026-12-05",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=597b593b02b84bf896aa5e63065bb204",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Il superamento delle prove scritta teorico-pratica e orale è subordinato al raggiungimento di una valutazione espressa in termini numerici di almeno 21/30 per ciascuna prova"
-}
-}
-},
-{
 "id": "4d4ddcb458574a44b3ab2b2b9eadd0d0",
 "profilo": "agente-di-polizia-locale",
 "titolo": "Concorso pubblico per esami per l'assunzione a tempo pieno e indeterminato di n. 4 unità nell'area degli Istruttori con profilo professionale di Agente di Polizia Locale.",
@@ -1624,17 +1581,6 @@
 "frase": "per la prova orale: Il superamento della prova orale è subordinato al raggiungimento di una valutazione di sufficienza, espressa in termini numerici, di almeno 21/30"
 }
 }
-},
-{
-"id": "ceb622e4efa74624b3983f8d5bcf3f91",
-"profilo": "assistente-amministrativo",
-"titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 3 POSTI A TEMPO PIENO E INDETERMINATO DI ISTRUTTORE AMMINISTRATIVO CAT. C, POSIZIONE ECONOMICA C.1 PRESSO AREA LAVORI PUBBLICI-SERVIZI AL TERRITORIO E PRESSO L’AREA SERVIZI FINANZIARI DEL COMUNE DI CORDENONS.",
-"figura": "Istruttore/Assistente Amministrativo cat.C",
-"ente": "Comune di Cordenons",
-"posti": 3,
-"scade": "2026-12-05",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ceb622e4efa74624b3983f8d5bcf3f91",
-"struttura_letta": {}
 },
 {
 "id": "8f8263b6879a49c68ff9578e3e45fedf",
@@ -8193,22 +8139,6 @@
 "struttura_letta": {}
 },
 {
-"id": "38f1907ccb304720a9f84e67fe3e7922",
-"profilo": "istruttore-tecnico",
-"titolo": "COMUNE DI CORNAREDO -BANDO DI CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N.1 ISTRUTTORE TECNICO “AREA DEGLI ISTRUTTORI” PRESSO L'AREA TECNICA OPERE PUBBLICHE",
-"figura": "Istruttore Tecnico - Area Degli Istruttori -",
-"ente": "Comune di Cornaredo",
-"posti": 1,
-"scade": "2026-12-05",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=38f1907ccb304720a9f84e67fe3e7922",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "); La prova scritta si intende superata con un punteggio di almeno 21/30"
-}
-}
-},
-{
 "id": "14473310474444c2ad76b9f6f7dd4d54",
 "profilo": "istruttore-tecnico",
 "titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI UN POSTO A TEMPO PIENO E INDETERMINATO DI ISTRUTTORE TECNICO CAT. C, POSIZIONE ECONOMICA C.1, PRESSO L’AREA GESTIONE DEL TERRITORIO.",
@@ -8338,49 +8268,6 @@
 "struttura_letta": {}
 },
 {
-"id": "2dbbb72a404044bd9c9e5f4b6ef54281",
-"profilo": "istruttore-direttivo-contabile",
-"titolo": "BANDO DI CONCORSO PUBBLICO PER N. 1 POSTO DELL'AREA PROFESSIONALE DEI FUNZIONARI, A TEMPO INDETERMINATO E PIENO, CON PROFILO PROFESSIONALE DI “ISTRUTTORE DIRETTIVO AMMINISTRATIVO CONTABILE” DESTINATO ALL'AREA RISORSE FINANZIARIE",
-"figura": "istruttore direttivo amministrativo contabile",
-"ente": "Comune di Jesi",
-"posti": 1,
-"scade": "2026-12-05",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2dbbb72a404044bd9c9e5f4b6ef54281",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "La prova scritta si intenderà superata se il candidato otterrà una votazione di almeno 21/30"
-}
-}
-},
-{
-"id": "7b4c9d97bb384826b6b90f7d4a27513b",
-"profilo": "istruttore-tecnico-geometra",
-"titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA, A TEMPO INDETERMINATO E PART TIME 50%, DI N. 1 (UNO) UNITA’ DI PERSONALE APPARTENENTE ALL’AREA DEGLI ISTRUTTORI (EX CAT. C) – PROFILO PROFESSIONALE ISTRUTTORE TECNICO - GEOMETRA",
-"figura": "GEOMETRA",
-"ente": "Comune di Baragiano",
-"posti": 1,
-"scade": "2026-12-05",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7b4c9d97bb384826b6b90f7d4a27513b",
-"struttura_letta": {}
-},
-{
-"id": "0c93a746a96d46bea51cff166e835123",
-"profilo": "operatore-esperto-ex-cat-b",
-"titolo": "BANDO DI CONCORSO PUBBLICO PER TITOLI ED ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI “OPERATORE ESPERTO SETTORE FINANZIARIO – UFFICIO TRIBUTI”",
-"figura": "OPERATORE ESPERTO UFFICIO TRIBUTI",
-"ente": "Comune di Tagliacozzo",
-"posti": 1,
-"scade": "2026-12-05",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0c93a746a96d46bea51cff166e835123",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Alla prova scritta sono ammessi i candidati che abbiano riportato una valutazione non inferiore a 21/30 alla prova preselettiva"
-}
-}
-},
-{
 "id": "bcc6d99c656b4abebcdaa52ff7dde4f0",
 "profilo": "istruttore-tecnico",
 "titolo": "COMUNE DI SANREMO - BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO PARZIALE E INDETERMINATO DI N. 1 POSTO IN PROFILO DI “AGRONOMO” – AREA FUNZIONARI ED EQ",
@@ -8390,74 +8277,6 @@
 "scade": "2026-12-20",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bcc6d99c656b4abebcdaa52ff7dde4f0",
 "struttura_letta": {}
-},
-{
-"id": "964aad0fb6ba4f7aae370fb2ef41abc2",
-"profilo": "dirigente-tecnico-enti-locali",
-"titolo": "REGIONE PIEMONTE - CONCORSO PER N.1 POSTO DI QUALIFICA DIRIGENZIALE - BANDO N. 228",
-"figura": "DIRIGENTE AREA TECNICA",
-"ente": "Regione Piemonte",
-"posti": 1,
-"scade": "2026-12-05",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=964aad0fb6ba4f7aae370fb2ef41abc2",
-"struttura_letta": {
-"penalita": {
-"valore": 0.07,
-"frase": "La prova preselettiva sarà valutata assegnando il seguente punteggio: • punti 1 per ogni risposta esatta, • punti -0,33 per ogni risposta errata, • punti -0,07 per ogni risposta omessa"
-},
-"soglia30": {
-"valore": 21,
-"frase": "La prima prova si intenderà superata se il candidato otterrà una votazione di almeno 21/30"
-}
-}
-},
-{
-"id": "3b59e18366214d66a2511c1ae5e0774f",
-"profilo": "funzionario-amministrativo",
-"titolo": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI FUNZIONARIO DI VIGILANZA",
-"figura": "FUNZIONARIO DI VIGILANZA",
-"ente": "Comune di Limido Comasco",
-"posti": 1,
-"scade": "2026-12-05",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3b59e18366214d66a2511c1ae5e0774f",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Saranno ammessi a partecipare alla prova scritta tutti i candidati che avranno ottenuto un punteggio pari o superiore a 21/30, a cui si aggiungeranno gli eventuali candidati esonerati dalla prova preselettiva"
-}
-}
-},
-{
-"id": "31c297fff5ae48f29e2c0bfeecf66609",
-"profilo": "operaio-specializzato-operatore-tecnico",
-"titolo": "Concorso pubblico, per titoli ed esami, per n. 1 posto a tempo pieno e indeterminato di Collaboratore Tecnico Professionale - APSF.",
-"figura": "Collaboratore Tecnico Professionale - APSF",
-"ente": "Azienda di Servizi alla Persona Golgi - Redaelli",
-"posti": 1,
-"scade": "2026-12-05",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=31c297fff5ae48f29e2c0bfeecf66609",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "6 Le prove scritta e pratica s'intenderanno superate se il candidato riporterà una votazione di almeno 21/30 nella prova scritta e di almeno 14/20 nella prova pratica"
-}
-}
-},
-{
-"id": "df470a4d66d14a9780b55f312b6262c7",
-"profilo": "istruttore-tecnico-geometra",
-"titolo": "PROCEDURA SELETTIVA PUBBLICA, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO ED A TEMPO PIENO DI UN POSTO DI ISTRUTTORE TECNICO GEOMETRA",
-"figura": "Istruttore Tecnico Geometra",
-"ente": "Comune di Nepi",
-"posti": 1,
-"scade": "2026-12-05",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=df470a4d66d14a9780b55f312b6262c7",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Le singole prove di esame si considereranno superate dai/dalle concorrenti che avranno ottenuto una votazione di almeno 21/30"
-}
-}
 },
 {
 "id": "84c9ab4a6b684e68b453dc7e6964ba3c",
