@@ -85,8 +85,8 @@
  },
  {
   "gruppo": "ricercatore / borsista / incarichi di ricerca",
-  "bandi": 23,
-  "posti": 55,
+  "bandi": 22,
+  "posti": 54,
   "esempi": [
    {
     "id": "dd9e65c116e54a8eb80435e6676f194a",
@@ -255,6 +255,43 @@
   ]
  },
  {
+  "gruppo": "cuoco / conducente / animatore",
+  "bandi": 3,
+  "posti": 6,
+  "esempi": [
+   {
+    "id": "28a4f76f8bfc49209b31302e7666aad8",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 2 POSTI DI “ANIMATORE” (AREA DEGLI ISTRUTTORI CCNL FUNZIONI LOCALI)",
+    "figura": "ANIMATORE",
+    "ente": "Asp Reggio Emilia Citta' delle Persone",
+    "posti": 2,
+    "scade": "2027-01-07",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=28a4f76f8bfc49209b31302e7666aad8"
+   },
+   {
+    "id": "358d265fa70d4aed99458eb2bbe55367",
+    "profilo": null,
+    "titolo": "COMUNE DI ROSIGNANO MARITTIMO: CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO DI N. 1 CUOCO, AREA DEGLI OPERATORI ESPERTI",
+    "figura": "cuoco",
+    "ente": "Comune di Rosignano Marittimo",
+    "posti": 1,
+    "scade": "2026-12-19",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=358d265fa70d4aed99458eb2bbe55367"
+   },
+   {
+    "id": "421db7f29dee4722854d3c5b54ce7a7f",
+    "profilo": null,
+    "titolo": "BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 3 CUOCHI - AREA DEGLI OPERATORI ESPERTI",
+    "figura": "CUOCO - AREA OPERATORI ESPERTI",
+    "ente": "EnEA - Ente Educazione Assistenza",
+    "posti": 3,
+    "scade": "2027-01-04",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=421db7f29dee4722854d3c5b54ce7a7f"
+   }
+  ]
+ },
+ {
   "gruppo": "dirigente tecnico / altri dirigenti",
   "bandi": 6,
   "posti": 6,
@@ -365,23 +402,6 @@
     "posti": 1,
     "scade": "2026-12-15",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b877f23b63fb4b54b97861a07c780bf6"
-   }
-  ]
- },
- {
-  "gruppo": "cuoco / conducente / animatore",
-  "bandi": 1,
-  "posti": 3,
-  "esempi": [
-   {
-    "id": "421db7f29dee4722854d3c5b54ce7a7f",
-    "profilo": null,
-    "titolo": "BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 3 CUOCHI - AREA DEGLI OPERATORI ESPERTI",
-    "figura": "CUOCO - AREA OPERATORI ESPERTI",
-    "ente": "EnEA - Ente Educazione Assistenza",
-    "posti": 3,
-    "scade": "2027-01-04",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=421db7f29dee4722854d3c5b54ce7a7f"
    }
   ]
  },
