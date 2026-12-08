@@ -1,9 +1,46 @@
 [
  {
-  "gruppo": "ALTRO",
-  "bandi": 24,
-  "posti": 286,
+  "gruppo": "docente di religione (IRC)",
+  "bandi": 2,
+  "posti": 207,
   "esempi": [
+   {
+    "id": "4cdee6ac25c54aae8936439e0d0dd736",
+    "profilo": null,
+    "titolo": "D.M. 103/2024 concorso ordinario IRC infanzia e primaria",
+    "figura": "docente IRC",
+    "ente": "Ministero dell'Istruzione - Ufficio Scolastico Regionale per l'Emilia Romagna",
+    "posti": 108,
+    "scade": "2027-06-25",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4cdee6ac25c54aae8936439e0d0dd736"
+   },
+   {
+    "id": "3db7107e48054b93bf1c58669f2d67d6",
+    "profilo": null,
+    "titolo": "D.M. 104/2024 concorso ordinario IRC secondaria di I e II grado",
+    "figura": "docente IRC",
+    "ente": "Ministero dell'Istruzione - Ufficio Scolastico Regionale per l'Emilia Romagna",
+    "posti": 99,
+    "scade": "2027-06-25",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3db7107e48054b93bf1c58669f2d67d6"
+   }
+  ]
+ },
+ {
+  "gruppo": "ALTRO",
+  "bandi": 22,
+  "posti": 143,
+  "esempi": [
+   {
+    "id": "b16bfea1510f462b85c55b19971ba9d3",
+    "profilo": null,
+    "titolo": "Concorso per n° 1 posto di istruttore vigili urbani",
+    "figura": "Vigile Urbano",
+    "ente": "Comune di Camposano",
+    "posti": 1,
+    "scade": "2027-10-06",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b16bfea1510f462b85c55b19971ba9d3"
+   },
    {
     "id": "b0195f355c2d4f79be714ab75629ae82",
     "profilo": null,
@@ -43,43 +80,6 @@
     "posti": 1,
     "scade": "2026-12-15",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=83b70937bee9467ebceae937b1863e9f"
-   },
-   {
-    "id": "ab9d4c81c8924e58aad084a4733dcbdf",
-    "profilo": null,
-    "titolo": "AUFP EI 2026",
-    "figura": "Ufficiali",
-    "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
-    "posti": 80,
-    "scade": "2026-12-29",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ab9d4c81c8924e58aad084a4733dcbdf"
-   }
-  ]
- },
- {
-  "gruppo": "docente di religione (IRC)",
-  "bandi": 2,
-  "posti": 207,
-  "esempi": [
-   {
-    "id": "4cdee6ac25c54aae8936439e0d0dd736",
-    "profilo": null,
-    "titolo": "D.M. 103/2024 concorso ordinario IRC infanzia e primaria",
-    "figura": "docente IRC",
-    "ente": "Ministero dell'Istruzione - Ufficio Scolastico Regionale per l'Emilia Romagna",
-    "posti": 108,
-    "scade": "2027-06-25",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4cdee6ac25c54aae8936439e0d0dd736"
-   },
-   {
-    "id": "3db7107e48054b93bf1c58669f2d67d6",
-    "profilo": null,
-    "titolo": "D.M. 104/2024 concorso ordinario IRC secondaria di I e II grado",
-    "figura": "docente IRC",
-    "ente": "Ministero dell'Istruzione - Ufficio Scolastico Regionale per l'Emilia Romagna",
-    "posti": 99,
-    "scade": "2027-06-25",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3db7107e48054b93bf1c58669f2d67d6"
    }
   ]
  },
@@ -199,8 +199,8 @@
  },
  {
   "gruppo": "dirigente sanitario / psicologo / altre professioni sanitarie dirigenziali",
-  "bandi": 5,
-  "posti": 14,
+  "bandi": 4,
+  "posti": 13,
   "esempi": [
    {
     "id": "27600b98ee6f48ec8b74bd47a410de95",
@@ -231,16 +231,6 @@
     "posti": 1,
     "scade": "2026-12-28",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0705bd20034c40a0bb296bb0cfadf813"
-   },
-   {
-    "id": "4f7ae77864a24f4486a2d4b8350de88d",
-    "profilo": null,
-    "titolo": "PROCEDURA SELETTIVA AI FINI DI STABILIZZAZIONE AI SENSI DELL'ART. 1 C. 268, LETT. B) DELLA L. 234/2021 E S.M.I., PER LA COPERTURA DI N.1 POSTO A TEMPO INDETERMINATO DI DIRIGENTE PSICOLOGO",
-    "figura": "N. 1 POSTO A TEMPO INDETERMINATO DI DIRIGENTE PSICOLOGO",
-    "ente": "Azienda Socio Sanitaria Territoriale di Pavia",
-    "posti": 1,
-    "scade": "2026-12-07",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4f7ae77864a24f4486a2d4b8350de88d"
    },
    {
     "id": "03ffdcbfc3fb4db19bb691a3a9246aeb",
