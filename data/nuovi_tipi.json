@@ -28,8 +28,8 @@
  },
  {
   "gruppo": "ALTRO",
-  "bandi": 22,
-  "posti": 143,
+  "bandi": 21,
+  "posti": 139,
   "esempi": [
    {
     "id": "b16bfea1510f462b85c55b19971ba9d3",
@@ -38,7 +38,7 @@
     "figura": "Vigile Urbano",
     "ente": "Comune di Camposano",
     "posti": 1,
-    "scade": "2027-10-06",
+    "scade": "2027-01-06",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b16bfea1510f462b85c55b19971ba9d3"
    },
    {
@@ -85,8 +85,8 @@
  },
  {
   "gruppo": "ricercatore / borsista / incarichi di ricerca",
-  "bandi": 22,
-  "posti": 54,
+  "bandi": 21,
+  "posti": 53,
   "esempi": [
    {
     "id": "dd9e65c116e54a8eb80435e6676f194a",
@@ -340,8 +340,8 @@
  },
  {
   "gruppo": "tecnologo universitario / progetto di ricerca",
-  "bandi": 5,
-  "posti": 5,
+  "bandi": 4,
+  "posti": 4,
   "esempi": [
    {
     "id": "b1ab3ac6044043e899ec374db6051795",
@@ -374,16 +374,6 @@
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=053be63806844ccfb98e94a411d559fb"
    },
    {
-    "id": "3997b5b28c424d9fb3430133566d395f",
-    "profilo": null,
-    "titolo": "D.D.G. n. 12776/2026-Procedura selettiva per titoli ed esami, n. 1 posto di Tecnologo a tempo pieno e determinato per la durata di 24 mesi, posizione economica EP1, da destinare al Dipartimenti di Scienze della Terra e del Mare (DiSTeM).",
-    "figura": "Tecnologo",
-    "ente": "Universita' degli Studi di Palermo",
-    "posti": 1,
-    "scade": "2026-12-09",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3997b5b28c424d9fb3430133566d395f"
-   },
-   {
     "id": "b877f23b63fb4b54b97861a07c780bf6",
     "profilo": null,
     "titolo": "Selezione pubblica, per titoli ed esami, per n. 1 Tecnologo di I livello, con contratto di lavoro a tempo determinato e pieno, della durata di 18 mesi, da assegnare al Dipartimento di Biologia, nell’ambito degli accordi con la Regione Toscana relativi ai progetti “NATura Network Toscana” - NAT.NE.T ",
@@ -397,8 +387,8 @@
  },
  {
   "gruppo": "docente (altro)",
-  "bandi": 2,
-  "posti": 3,
+  "bandi": 1,
+  "posti": 1,
   "esempi": [
    {
     "id": "baccab1bf3264981b397c0313fb96ce2",
@@ -409,16 +399,6 @@
     "posti": 1,
     "scade": "2027-01-02",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=baccab1bf3264981b397c0313fb96ce2"
-   },
-   {
-    "id": "8dd616977ff24406ba6db82b763e8118",
-    "profilo": null,
-    "titolo": "COMUNE DI MILANO - ISF BB02 INGLESE C. 2026 – SELEZIONE PUBBLICA, PER ESAMI, PER LA COPERTURA DI N. 2 POSTI A TEMPO PIENO E INDETERMINATO DEL PROFILO PROFESSIONALE DI ISTRUTTORE DEI SERVIZI FORMATIVI– AREA DEGLI ISTRUTTORI – AMBITO DI ATTIVITA’: INSEGNANTE TECNICO PRATICO - CLASSE DI INSEGNAMENTO BB",
-    "figura": "ISTRUTTORE DEI SERVIZI FORMATIVI– AREA DEGLI ISTRUTTORI – AMBITO DI ATTIVITA’: INSEGNANTE TECNICO PRATICO - CLASSE DI INSEGNAMENTO BB02 – CONVERSAZIONE IN LINGUA STRANIERA - INGLESE",
-    "ente": "Comune di Milano",
-    "posti": 2,
-    "scade": "2026-12-09",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8dd616977ff24406ba6db82b763e8118"
    }
   ]
  },
