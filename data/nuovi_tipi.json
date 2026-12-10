@@ -32,6 +32,16 @@
   "posti": 139,
   "esempi": [
    {
+    "id": "a9f89f7f9b9d43ce953399d1afc031fb",
+    "profilo": null,
+    "titolo": "AVVISO DI SELEZIONE PUBBLICA, PER ESAMI E COLLOQUIO, PER L'ASSUNZIONE A TEMPO DETERMINATO (ANNI 1) E A TEMPO PIENO DI N. 1 UNITÀ CON PROFILO PROFESSIONALE DI \"AUSILIARIO DEL TRAFFICO\" – AREA DEGLI OPERATORI ESPERTI (EX CAT. B, POS. ECON. B1)",
+    "figura": "AUSILIARIO DEL TRAFFICO",
+    "ente": "Comune di Poggio Mirteto",
+    "posti": 1,
+    "scade": "2026-12-25",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a9f89f7f9b9d43ce953399d1afc031fb"
+   },
+   {
     "id": "b16bfea1510f462b85c55b19971ba9d3",
     "profilo": null,
     "titolo": "Concorso per n° 1 posto di istruttore vigili urbani",
@@ -70,16 +80,6 @@
     "posti": 2,
     "scade": "2026-12-13",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=aea7ee5a98e4475c9d18126115883141"
-   },
-   {
-    "id": "83b70937bee9467ebceae937b1863e9f",
-    "profilo": null,
-    "titolo": "BANDO PER ESPERTI ESTERNI: FAGOTTISTA NELLA CLASSE DI MUSICA D’INSIEME PER STRUMENTI A FIATO",
-    "figura": "ESPERTO ESTERNO FAGOTTISTA",
-    "ente": "Conservatorio di Musica Giuseppe Verdi di Milano",
-    "posti": 1,
-    "scade": "2026-12-15",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=83b70937bee9467ebceae937b1863e9f"
    }
   ]
  },
@@ -246,9 +246,19 @@
  },
  {
   "gruppo": "cuoco / conducente / animatore",
-  "bandi": 3,
-  "posti": 6,
+  "bandi": 4,
+  "posti": 8,
   "esempi": [
+   {
+    "id": "e2fc2345c5bb45ba827bbc29ddb3cb96",
+    "profilo": null,
+    "titolo": "COMUNE DI ATRI",
+    "figura": "OPERATORE ESPERTO profilo professionale Cuoco",
+    "ente": "Comune di Atri",
+    "posti": 2,
+    "scade": "2027-01-09",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e2fc2345c5bb45ba827bbc29ddb3cb96"
+   },
    {
     "id": "28a4f76f8bfc49209b31302e7666aad8",
     "profilo": null,
@@ -340,8 +350,8 @@
  },
  {
   "gruppo": "tecnologo universitario / progetto di ricerca",
-  "bandi": 4,
-  "posti": 4,
+  "bandi": 3,
+  "posti": 3,
   "esempi": [
    {
     "id": "b1ab3ac6044043e899ec374db6051795",
@@ -362,16 +372,6 @@
     "posti": 1,
     "scade": "2026-12-16",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=babd070f561149f587c0a57436b3c952"
-   },
-   {
-    "id": "053be63806844ccfb98e94a411d559fb",
-    "profilo": null,
-    "titolo": "UNIVERSITÀ DEGLI STUDI DI MILAN0 - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, A N. 1 UNITÀ DI TECNOLOGO DI SECONDO LIVELLO, CON RAPPORTO DI LAVORO SUBORDINATO A TEMPO DETERMINATO E PIENO PRESSO IL DIPARTIMENTO DI SCIENZE SOCIALI E POLITICHE(COD. 22717)",
-    "figura": "Tecnologo di secondo livello",
-    "ente": "Universita Degli Studi di Milano",
-    "posti": 1,
-    "scade": "2026-12-10",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=053be63806844ccfb98e94a411d559fb"
    },
    {
     "id": "b877f23b63fb4b54b97861a07c780bf6",
