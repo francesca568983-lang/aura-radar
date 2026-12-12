@@ -81,6 +81,22 @@
 "struttura_letta": {}
 },
 {
+"id": "b5953ac3479c45a9ad054e0a679691d5",
+"profilo": "infermiere",
+"titolo": "Pubblico concorso unificato, per titoli ed esami, per la copertura a tempo indeterminato di n. 403 posti di Infermiere Area Professionisti della Salute e Funzionari da destinare alle Aziende del SSR Sardegna - di cui n. 151 posti destinati al potenziamento delle sedi disagiate e delle unità operativ",
+"figura": "Infermiere",
+"ente": "AZIENDA REGIONALE DELLA SALUTE REGIONE SARDEGNA",
+"posti": 403,
+"scade": "2027-01-10",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b5953ac3479c45a9ad054e0a679691d5",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "fino ad un massimo di punti 10 B) 70 PUNTI PER LE PROVED’ESAME: I punteggi per le prove d’esame sono così ripartiti: PROVE PUNTI (min/max) per la prova scritta 21/30 per la prova pratica 14/20 per la prova orale 14/20 Le prove d’esame cui la Commissione sottoporrà i candidati, ai sensi degli artt"
+}
+}
+},
+{
 "id": "f73b4da4cde24b7298fac4bc5fcc68b6",
 "profilo": "docenti-infanzia-e-primaria",
 "titolo": "D.D.G. 2938/2025 -Concorso infanzia/primaria – Posti per la scuola dell'infanzia - AAAA",
@@ -332,6 +348,22 @@
 "scade": "2027-02-16",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ff2825a2bd634911bc706e5121a13b8c",
 "struttura_letta": {}
+},
+{
+"id": "22eacd883f994cf8a82286b80ae5baf5",
+"profilo": "tecnico-sanitario-di-radiologia-medica",
+"titolo": "Pubblico Concorso unificato, per titoli ed esami, per la copertura a tempo indeterminato di n. 51 posti di Tecnico Sanitario di Radiologia Medica – Area Professionisti della Salute e Funzionari, di cui n. 35 posti destinati al potenziamento delle sedi disagiate e delle unità operative carenti, nell'",
+"figura": "Tecnico Sanitario di Radiologia Medica",
+"ente": "AZIENDA REGIONALE DELLA SALUTE REGIONE SARDEGNA",
+"posti": 51,
+"scade": "2027-01-10",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=22eacd883f994cf8a82286b80ae5baf5",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "fino ad un massimo di punti 10 B) 70 PUNTI PER LE PROVED’ESAME: I punteggi per le prove d’esame sono così ripartiti: PROVE PUNTI (min/max) per la prova scritta 21/30 per la prova pratica 14/20 per la prova orale 14/20 Le prove d’esame cui la Commissione sottoporrà i candidati, ai sensi degli artt"
+}
+}
 },
 {
 "id": "48b728efb6f7489b8d7dc0445c51d027",
@@ -801,6 +833,22 @@
 }
 },
 {
+"id": "d87a7e6918af40c8b0a2c8071e35d04a",
+"profilo": "dirigente-medico-parte-generale",
+"titolo": "AZIENDA OSPEDALIERA DI PERUGIA - PUBBLICO CONCORSO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO DI N. 10 POSTI PER DIRIGENTE MEDICO NELLA DISCIPLINA DI OFTALMOLOGIA (AREA CHIRURGICA E DELLE SPECIALITÀ CHIRURGICHE) DESTINATI AL FABBISOGNO COMPLESSIVO DELLE AZIENDE DEL SERVIZIO SANITAR",
+"figura": "DIRIGENTE MEDICO NELLA DISCIPLINA DI OFTALMOLOGIA",
+"ente": "Azienda Ospedaliera di Perugia",
+"posti": 10,
+"scade": "2027-01-11",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d87a7e6918af40c8b0a2c8071e35d04a",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "superamento della prova scritta e della prova pratica è subordinato al raggiungimento di una valutazione di sufficienza espressa in termini numerici di almeno 21/30"
+}
+}
+},
+{
 "id": "6fc2bb4fbe614de2be83c625f5742db7",
 "profilo": "dirigente-medico-parte-generale",
 "titolo": "Concorso pubblico, per titoli ed esami, per l'assunzione a tempo indeterminato e pieno di n. 10 Dirigenti Medici della disciplina di Anestesia e Rianimazione",
@@ -1100,6 +1148,17 @@
 "posti": 5,
 "scade": "2026-12-12",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=31e6471651eb46bab449aa46c7773f43",
+"struttura_letta": {}
+},
+{
+"id": "2ad94f8de904421a911ce38b92b1c235",
+"profilo": "dirigente-medico-parte-generale",
+"titolo": "AZIENDA OSPEDALIERA DI PERUGIA - PUBBLICO CONCORSO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO DI N. 4 POSTI PER DIRIGENTE MEDICO NELLA DISCIPLINA DI DIREZIONE MEDICA DI PRESIDIO OSPEDALIERO (AREA DI SANITA’ PUBBLICA) DESTINATI AL FABBISOGNO COMPLESSIVO DELLE AZIENDE DEL SERVIZIO SA",
+"figura": "DIRIGENTE MEDICO NELLA DISCIPLINA DI DIREZIONE MEDICA DI PRESIDIO OSPEDALIERO",
+"ente": "Azienda Ospedaliera di Perugia",
+"posti": 4,
+"scade": "2027-01-11",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2ad94f8de904421a911ce38b92b1c235",
 "struttura_letta": {}
 },
 {
@@ -2132,22 +2191,6 @@
 "struttura_letta": {}
 },
 {
-"id": "7f726782d5e041c6ac62e4342cb12e00",
-"profilo": "dirigente-medico-parte-generale",
-"titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, EX DPR N. 483/97, PER LA COPERTURA DI N. 2 POSTI DI DIRIGENTE MEDICO – DISCIPLINA ORTOPEDIA E TRAUMATOLOGIA",
-"figura": "dirigente medico ortopedia e traumatologia",
-"ente": "Azienda Ospedaliera Santobono Pausilipon",
-"posti": 2,
-"scade": "2026-12-11",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7f726782d5e041c6ac62e4342cb12e00",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "nto di ciascuna delle previste prove scritta e pratica è subordinato al raggiungimento di una valutazione di sufficienza espressa in termini numerici di almeno 21/30"
-}
-}
-},
-{
 "id": "e20cc3a6350b4e0182d82c3e53451778",
 "profilo": "infermiere",
 "titolo": "CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 02 POSTO DI INFERMIERE A TEMPO PIENO ED INDETERMINATO (Area dei Funzionari ed Elevata Qualificazione) – C.C.N.L. Comparto Funzioni Locali",
@@ -2211,6 +2254,49 @@
 "scade": "2027-02-10",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0033271159a941f0929cf9a754b57dd9",
 "struttura_letta": {}
+},
+{
+"id": "d16d91753d2c4c7ba7011c0d5b5f889d",
+"profilo": "operaio-specializzato-operatore-tecnico",
+"titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO ED A TEMPO PIENO (36 ORE SETTIMANALI) DI N. 1 POSTO DI \"COLLABORATORE TECNICO MANUTENTIVO - OPERAIO PROFESSIONALE - CONDUTTORE MACCHINE OPERATRICI COMPLESSE\" – AREA DEGLI OPERATORI ESPERTI (EX CAT. B3) C.C.N.L. COMPAR",
+"figura": "operaio professionale",
+"ente": "Comune di Ferrazzano",
+"posti": 1,
+"scade": "2026-12-31",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d16d91753d2c4c7ba7011c0d5b5f889d",
+"struttura_letta": {}
+},
+{
+"id": "9217777ba5ab400485c8ffadca01dd00",
+"profilo": "istruttore-amministrativo",
+"titolo": "Bando di concorso pubblico, per titoli ed esami, per la copertura, a tempo pieno indeterminato, di un posto di Istruttore Ammnistrativo - Area Istruttori - da assegnare all’Area Amministrativa – Servizi Demografici.",
+"figura": "Istruttore Amministrativo",
+"ente": "Comune di Villanova Monteleone",
+"posti": 1,
+"scade": "2027-01-11",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9217777ba5ab400485c8ffadca01dd00",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "Ogni prova d’esame si intende superata solo se verrà valutata dalla Commissione giudicatrice con un punteggio minimo di 21/30, pertanto: • conseguono l’ammissione alla prova orale i candidati che abbiano riportato nella prova scritta una votazione di almeno 21/30"
+}
+}
+},
+{
+"id": "3d5797daab0a4a7290eb48c6423ee0d4",
+"profilo": "operaio-specializzato-operatore-tecnico",
+"titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO CON IL PROFILO PROFESSIONALE DI “CONDUTTORE DI MACCHINE OPERATRICI COMPLESSE – AUTISTA DI SCUOLABUS” – AREA DEGLI OPERATORI ESPERTI DEL COMPARTO FUNZIONI LOCALI",
+"figura": "CONDUTTORE DI MACCHINE OPERATRICI COMPLESSE – AUTISTA DI SCUOLABUS” – AREA DEGLI OPERATORI ESPERTI DEL COMPARTO FUNZIONI LOCALI",
+"ente": "Comune di Gualdo",
+"posti": 1,
+"scade": "2027-01-11",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3d5797daab0a4a7290eb48c6423ee0d4",
+"struttura_letta": {
+"soglia30": {
+"valore": 18,
+"frase": "Saranno ammessi alle successive prove concorsuali i primi dieci candidati classificati, purché abbiano conseguito una votazione non inferiore a 18/30, nonché tutti i candidati che abbiano conseguito un punteggio pari a quello dell’ultimo candidato utilmente classificato"
+}
+}
 },
 {
 "id": "f292c42048404e568db87f99b6060d4a",
@@ -4794,17 +4880,6 @@
 }
 },
 {
-"id": "888b9769c5a1466c98cd46a5415472c4",
-"profilo": "operaio-specializzato-operatore-tecnico",
-"titolo": "CONCORSO PER ASSUNZIONE A TEMPO PARZIALE DI N. 18 ORE ED INDETERMINATO DI N. 1 \"COLLABORATORE OPERAIO NECROFORO\"",
-"figura": "COLLABORATORE OPERAIO NECROFORO",
-"ente": "Comune di Castelguglielmo",
-"posti": 1,
-"scade": "2026-12-11",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=888b9769c5a1466c98cd46a5415472c4",
-"struttura_letta": {}
-},
-{
 "id": "f4816f58ecdd4c7cad1dc6603e745a16",
 "profilo": "istruttore-contabile",
 "titolo": "COMUNE DI LA VALLETTA BRIANZA - CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 1 POSTO DI \"ISTRUTTORE CONTABILE\" DA ASSEGNARE AL SERVIZIO TRIBUTI",
@@ -4835,17 +4910,6 @@
 "posti": 1,
 "scade": "2026-12-28",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c12eb5a9810a42d0aac7cd895f7e2b17",
-"struttura_letta": {}
-},
-{
-"id": "4a4cc84cb1174af7b129a4e3d67920ee",
-"profilo": "operaio-specializzato-operatore-tecnico",
-"titolo": "COLLABORATORE TECNICO ADDETTO ALLA MANUTENZIONE E PULIZIA STABILI - AREA DEGLI OPERATORI ESPERTI (EX CAT. B)- TEMPO PIENO ED INDETERMINATO",
-"figura": "COLLABORATORE TECNICO ADDETTO ALLA MANUTEZIONE E PULIZIA STABILI",
-"ente": "Comune di Castelguglielmo",
-"posti": 1,
-"scade": "2026-12-11",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4a4cc84cb1174af7b129a4e3d67920ee",
 "struttura_letta": {}
 },
 {
@@ -7336,22 +7400,6 @@
 }
 },
 {
-"id": "0aeafab1fca5419cae5e1e27095d734b",
-"profilo": "infermiere",
-"titolo": "BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 3 (TRE) POSTI A TEMPO INDETERMINATO ED A TEMPO PIENO PER IL PROFILO PROFESSIONALE DI “INFERMIERE” (AREA DEI FUNZIONARI ED E.Q. - CCNL FUNZIONI LOCALI).",
-"figura": "Infermiere",
-"ente": "Ipab Suor Diodata Bertolo di Sandrigo",
-"posti": 1,
-"scade": "2026-12-11",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0aeafab1fca5419cae5e1e27095d734b",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "la preselezione, sono ammessi a partecipare alla successiva prova scritta i candidati risultati idonei (ovvero coloro che conseguiranno il punteggio minimo di 21/30 nella prova preselettiva) alla prova medesima, nel numero massimo dei primi 30 in ordine decrescente di merito, nonché tutti i candidati che hanno ottenuto lo"
-}
-}
-},
-{
 "id": "0797316f4b604fa39d029110e9132573",
 "profilo": "funzionario-tecnico",
 "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER L’ASSUNZIONE A TEMPO INDETERMINATO E PARZIALE (18 ORE-50%) DI N. 1 UNITA’ PROFILO PROFESSIONALE FUNZIONARIO TECNICO-AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE DA ASSEGNARE ALL’AREA TECNICA MANUTENTIVA",
@@ -7368,28 +7416,6 @@
 }
 },
 {
-"id": "6015824fcb1d4390bd071183833472cd",
-"profilo": "enti-di-ricerca-tecnologi-e-collaboratori",
-"titolo": "Bando di concorso pubblico per titoli ed esami a n. 1 posto nel profilo di Tecnologo III livello del CCNL Istruzione e Ricerca, con contratto di lavoro a tempo pieno e determinato della durata di 12 mesi (e comunque non oltre la scadenza del progetto fissata al 24 aprile 2028), con sede di lavoro pr",
-"figura": "TECNOLOGO III LIVELLO",
-"ente": "Istituto Superiore per la Protezione e la Ricerca Ambientale",
-"posti": 1,
-"scade": "2026-12-12",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6015824fcb1d4390bd071183833472cd",
-"struttura_letta": {}
-},
-{
-"id": "a6dca79fcb774179ba441ebaa4f47ef8",
-"profilo": "agente-di-polizia-locale",
-"titolo": "CONCORSO PER ASSUNZIONE 12 MESI AGENTE POLIZIA LOCALE IN SCANZOROSCIATE MEDIANTE CONTRATTO FORMAZIONE LAVORO",
-"figura": "AGENTE DI POLIZIA LOCALE",
-"ente": "Comune di Scanzorosciate",
-"posti": 1,
-"scade": "2026-12-12",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a6dca79fcb774179ba441ebaa4f47ef8",
-"struttura_letta": {}
-},
-{
 "id": "78366718aa2c4b5f86ced9b838886873",
 "profilo": "istruttore-amministrativo",
 "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N° 1 POSTO AL PROFILO PROFESSIONALE DI “SPECIALISTA PROGRAMMAZIONE E CONTROLLO DI GESTIONE” (EX ISTRUTTORE DIRETTIVO CONTABILE), AREA DEI FUNZIONARI E DELL’E.Q. (EX CAT. D), CCNL FUNZIONI LOCALI, A TEMPO INDETERMINATO ED A TEMPO PIENO, ",
@@ -7404,17 +7430,6 @@
 "frase": "La prova scritta si intende superata – con conseguente ammissione alla prova orale – per i candidati che conseguano una valutazione pari ad almeno 21/30"
 }
 }
-},
-{
-"id": "9720143d663a4aa4b02c81fc46b2dd37",
-"profilo": "istruttore-amministrativo-contabile",
-"titolo": "Selezione pubblica per titoli ed esami per la copertura, con rapporto di lavoro a tempo pieno ed indeterminato, di n. 1 posto con profilo professionale di Istruttore Amministrativo Contabile, Area degli Istruttori (ex cat. C), da assegnare al Servizio personale-contabile dell’Unione Comuni Modenesi ",
-"figura": "Istruttore Amministrativo Contabile, Area Istruttori (ex cat. C), CCNL Funzioni Locali",
-"ente": "Unione Comuni Modenesi Area Nord",
-"posti": 1,
-"scade": "2026-12-12",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9720143d663a4aa4b02c81fc46b2dd37",
-"struttura_letta": {}
 },
 {
 "id": "6633411f25684bc7acfc0a2ae647f159",
@@ -7436,17 +7451,6 @@
 "posti": 1,
 "scade": "2026-12-12",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d928d8e3661c4e78a95b668dde03244c",
-"struttura_letta": {}
-},
-{
-"id": "e34b2075d1d44ebf820b75fdee4a4e63",
-"profilo": "funzionario-amministrativo",
-"titolo": "Bando di selezione per l’assunzione con contratto di lavoro a tempo indeterminato di tipo Full-time di n. 1 laureato/a da inquadrare nell’ambito dell’Area Contabilità - Bilancio con il profilo professionale di “Specialista Amministrativo” parametro retributivo 193 ex CCNL Autoferrotranvieri 2000",
-"figura": "Specialista Amministrativo",
-"ente": "KYMA MOBILITA' S.P.A",
-"posti": 1,
-"scade": "2026-12-12",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e34b2075d1d44ebf820b75fdee4a4e63",
 "struttura_letta": {}
 },
 {
@@ -7512,17 +7516,6 @@
 "posti": 1,
 "scade": "2026-12-14",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ea634b0fefad4f7fa63edb64f3de5719",
-"struttura_letta": {}
-},
-{
-"id": "f1e3f99d7447478bb99487d8a5751ba9",
-"profilo": "operaio-specializzato-operatore-tecnico",
-"titolo": "Concorso pubblico per titoli ed esami per la copertura a tempo indeterminato e a tempo pieno di n. 1 posto di operatore tecnico specializzato - area degli operatori - per l'attività di elettricista per turni sulle 24 ore da assegnare alla S.C. Gestione Tecnico Patrimoniale.",
-"figura": "operatore tecnico specializzato - elettricista",
-"ente": "Azienda Socio Sanitaria Territoriale Grande Ospedale Metropolitano Niguarda",
-"posti": 1,
-"scade": "2026-12-11",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f1e3f99d7447478bb99487d8a5751ba9",
 "struttura_letta": {}
 },
 {
