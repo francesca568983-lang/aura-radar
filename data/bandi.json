@@ -1011,6 +1011,28 @@
 }
 },
 {
+"id": "87b5270b26514612b43da96a017f201c",
+"profilo": "personale-tecnico-amministrativo-universita",
+"titolo": "Concorso pubblico, per esami, per la selezione di n. 5 unità di personale da inquadrare nell’Area dei collaboratori, Settore amministrativo, con rapporto di lavoro subordinato a tempo pieno e indeterminato per le esigenze dell'Amministrazione centrale e dei dipartimenti dell’Università degli Studi d",
+"figura": "collaboratore, settore amministrativo, con rapporto di lavoro subordinato a tempo pieno e indeterminato",
+"ente": "UNIVERSITA' DEGLI STUDI DELL'AQUILA",
+"posti": 5,
+"scade": "2027-01-12",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=87b5270b26514612b43da96a017f201c",
+"struttura_letta": {}
+},
+{
+"id": "dca9bf2b61e74f8aba174ae442445a3d",
+"profilo": "personale-tecnico-amministrativo-universita",
+"titolo": "Concorso pubblico, per esami, per la selezione di n. 5 unità di personale da inquadrare nell’Area dei funzionari, Settore amministrativo-gestionale, con rapporto di lavoro subordinato a tempo pieno e indeterminato per le esigenze dell'Amministrazione centrale e dei dipartimenti dell’Università degli",
+"figura": "funzionario, settore amministrativo-gestionale",
+"ente": "UNIVERSITA' DEGLI STUDI DELL'AQUILA",
+"posti": 5,
+"scade": "2027-01-12",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=dca9bf2b61e74f8aba174ae442445a3d",
+"struttura_letta": {}
+},
+{
 "id": "aa455255c69948c18df0580c8d186aa8",
 "profilo": "funzionario-amministrativo",
 "titolo": "SCELTA COMUNE VINCITORI - Concorso pubblico su base territoriale, per esami, per il reclutamento di n. 23 funzionari con competenze giuridiche (cod. GIU-03, GIU-04)",
@@ -1137,17 +1159,6 @@
 "posti": 5,
 "scade": "2026-12-14",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5edde3b358284e568feb11c543c2bd46",
-"struttura_letta": {}
-},
-{
-"id": "31e6471651eb46bab449aa46c7773f43",
-"profilo": "oss-operatore-socio-sanitario",
-"titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO E A TEMPO PIENO DI N. 5 POSTI DI Operatore Socio Sanitario - AREA DEGLI OPERATORI COMPARTO SANITA’",
-"figura": "Operatore Socio Sanitario",
-"ente": "Azienda Sanitaria Provinciale di Agrigento",
-"posti": 5,
-"scade": "2026-12-12",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=31e6471651eb46bab449aa46c7773f43",
 "struttura_letta": {}
 },
 {
@@ -1408,17 +1419,6 @@
 "frase": "La prova si intende superata con una votazione di almeno 21/30"
 }
 }
-},
-{
-"id": "edc10a6c1c8b46bd80a6ce7cd57878ee",
-"profilo": "infermiere",
-"titolo": "SELEZIONE PUBBLICA, PER SOLI ESAMI, PER LA COPERTURA DI N. 3 POSTI A TEMPO PIENO E INDETERMINATO DI INFERMIERE, AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE - CCNL FUNZIONI LOCALI, DA ASSEGNARE PRESSO L’AREA ANZIANI DI ASP CITTA' DI BOLOGNA, CON RISERVA DI N. 1 POSTO A FAVORE DEI VOLONTARI DELL",
-"figura": "Infermiere",
-"ente": "ASP Citta' di Bologna",
-"posti": 3,
-"scade": "2026-12-12",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=edc10a6c1c8b46bd80a6ce7cd57878ee",
-"struttura_letta": {}
 },
 {
 "id": "52ddf6cff9a14b93b56fecd6bde8117a",
@@ -2180,17 +2180,6 @@
 "struttura_letta": {}
 },
 {
-"id": "aceb9f556c2146d48972c7209fc2a5a2",
-"profilo": "istruttore-amministrativo",
-"titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N. 2 POSTI DI “ISTRUTTORE AI SERVIZI AMMINISTRATIVI” AREA DEGLI ISTRUTTORI , A TEMPO PIENO E INDETERMINATO, da assegnare a diversi Settori della Provincia di Como con riserva prioritaria di n. 1 posto ai sensi dell’art. 18, comma 4, del",
-"figura": "ISTRUTTORE AI SERVIZI AMMINISTRATIVI",
-"ente": "Provincia di Como",
-"posti": 2,
-"scade": "2026-12-13",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=aceb9f556c2146d48972c7209fc2a5a2",
-"struttura_letta": {}
-},
-{
 "id": "e20cc3a6350b4e0182d82c3e53451778",
 "profilo": "infermiere",
 "titolo": "CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 02 POSTO DI INFERMIERE A TEMPO PIENO ED INDETERMINATO (Area dei Funzionari ed Elevata Qualificazione) – C.C.N.L. Comparto Funzioni Locali",
@@ -2254,6 +2243,22 @@
 "scade": "2027-02-10",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0033271159a941f0929cf9a754b57dd9",
 "struttura_letta": {}
+},
+{
+"id": "9f4aecb1b4304187b35e588d0bfa1b27",
+"profilo": "istruttore-amministrativo",
+"titolo": "COMUNE DI DALMINE- CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E DETERMINATO, PER LA DURATA DI 33 MESI, DI ISTRUTTORE AMMINISTRATIVO SERVIZI DEMOGRAFICI",
+"figura": "Istruttore amministrativo",
+"ente": "Comune di Dalmine",
+"posti": 1,
+"scade": "2026-12-28",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f4aecb1b4304187b35e588d0bfa1b27",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "La prova preselettiva si intende superata con un punteggio di almeno 21/30"
+}
+}
 },
 {
 "id": "d16d91753d2c4c7ba7011c0d5b5f889d",
@@ -3581,17 +3586,6 @@
 "struttura_letta": {}
 },
 {
-"id": "614d5d30062c4558a0c76aeb409708ed",
-"profilo": "operaio-specializzato-operatore-tecnico",
-"titolo": "CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI UN POSTO, A TEMPO PARZIALE (20 ORE SETTIMANALI) ED INDETERMINATO, DI COLLABORATORE TECNICO MANUTENTIVO PRESSO IL COMUNE DI CALCINATO, RISERVATO A SOGGETTI APPARTENENTI ALLE CATEGORIE PROTETTE DI CUI ALL’ART. 1 DELLA LEGGE 12 MARZO 1999, N. 68, E",
-"figura": "Collaboratore tecnico-manutentivo",
-"ente": "Comune di Calcinato",
-"posti": 1,
-"scade": "2026-12-13",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=614d5d30062c4558a0c76aeb409708ed",
-"struttura_letta": {}
-},
-{
 "id": "0a8a1a20f8c2401bb0bc948f82d10d7c",
 "profilo": "agente-di-polizia-locale",
 "titolo": "COMUNE DI VOLVERA - Concorso pubblico, per esami, per la copertura di n. 1 posto a tempo pieno e indeterminato di Agente di Polizia Locale",
@@ -4495,17 +4489,6 @@
 "posti": 1,
 "scade": "2026-12-28",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fbf4b6c26b1f4c78bdabfb6ca1502fc1",
-"struttura_letta": {}
-},
-{
-"id": "68fef511d87f4ad58e4725f290b098a7",
-"profilo": "istruttore-di-vigilanza",
-"titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER L’ASSUNZIONE A TEMPO INDETERMINATO E PARZIALE (12 ORE SETTIMANALI – 33,33%) DI N. 1 (UNA) UNITÀ – AREA DEGLI ISTRUTTORI DEL CCNL COMPARTO FUNZIONI LOCALI – PROFILO PROFESSIONALE DI “ADDETTO VIGILANZA (AGENTE DI POLIZIA LOCALE) / ISTRUTTORE AMMINISTRATI",
-"figura": "istruttore di vigilanza/istruttore amministrativo",
-"ente": "Comune di Pietradefusi",
-"posti": 1,
-"scade": "2026-12-12",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=68fef511d87f4ad58e4725f290b098a7",
 "struttura_letta": {}
 },
 {
@@ -7271,38 +7254,6 @@
 "struttura_letta": {}
 },
 {
-"id": "3eb1c6c98cca49e7bd21c940fe1594eb",
-"profilo": "istruttore-amministrativo",
-"titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N. 1 (UN) POSTO A TEMPO INDETERMINATO NEL PROFILO DI ISTRUTTORE AMMINISTRATIVO, A TEMPO PARZIALE (18 ORE), APPARTENENTE ALL’AREA PROFESSIONALE DEGLI ISTRUTTORI DEL CCNL FUNZIONI LOCALI",
-"figura": "Istruttore amministrativo",
-"ente": "Comune di San Costantino Albanese",
-"posti": 1,
-"scade": "2026-12-12",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3eb1c6c98cca49e7bd21c940fe1594eb",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "La prova scritta sarà valutata in trentesimi e si intenderà superata con il conseguimento di una votazione non inferiore a 21/30"
-}
-}
-},
-{
-"id": "c90e05d8e7774493b370bf74503e6424",
-"profilo": "istruttore-di-vigilanza",
-"titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N. 1 (UN) POSTO A TEMPO INDETERMINATO NEL PROFILO DI ISTRUTTORE DI VIGILANZA, A TEMPO PARZIALE (18 ORE), APPARTENENTE ALL’AREA PROFESSIONALE DEGLI ISTRUTTORI DEL CCNL FUNZIONI LOCALI",
-"figura": "Istruttore di vigilanza",
-"ente": "Comune di San Costantino Albanese",
-"posti": 1,
-"scade": "2026-12-12",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c90e05d8e7774493b370bf74503e6424",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "La prova scritta sarà valutata in trentesimi e si intenderà superata con il conseguimento di una votazione non inferiore a 21/30"
-}
-}
-},
-{
 "id": "7cab89d5a04f4de082d4fe77dbc8bf83",
 "profilo": "personale-tecnico-amministrativo-universita",
 "titolo": "Concorso pubblico, per esami, per la copertura di n. 1 posto dell’Area dei Collaboratori, settore tecnico, scientifico, tecnologico, informatico e dei servizi generali, con contratto di lavoro subordinato a tempo indeterminato e pieno, per le esigenze dell’Ufficio I.C.T. dell’Università degli studi ",
@@ -7400,38 +7351,6 @@
 }
 },
 {
-"id": "0797316f4b604fa39d029110e9132573",
-"profilo": "funzionario-tecnico",
-"titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER L’ASSUNZIONE A TEMPO INDETERMINATO E PARZIALE (18 ORE-50%) DI N. 1 UNITA’ PROFILO PROFESSIONALE FUNZIONARIO TECNICO-AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE DA ASSEGNARE ALL’AREA TECNICA MANUTENTIVA",
-"figura": "FUNZIONARIO TECNICO-AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE",
-"ente": "Comune di Meleti",
-"posti": 1,
-"scade": "2026-12-12",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0797316f4b604fa39d029110e9132573",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "preselezione il punteggio più alto, oltre a quelli classificati ex aequo all’ultima posizione utile prevista (purché abbiano conseguito un punteggio minimo di 21/30) nonché coloro che hanno titolo al beneficio di cui all’art"
-}
-}
-},
-{
-"id": "78366718aa2c4b5f86ced9b838886873",
-"profilo": "istruttore-amministrativo",
-"titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N° 1 POSTO AL PROFILO PROFESSIONALE DI “SPECIALISTA PROGRAMMAZIONE E CONTROLLO DI GESTIONE” (EX ISTRUTTORE DIRETTIVO CONTABILE), AREA DEI FUNZIONARI E DELL’E.Q. (EX CAT. D), CCNL FUNZIONI LOCALI, A TEMPO INDETERMINATO ED A TEMPO PIENO, ",
-"figura": "Specialista Programmazione e Controllo di Gestione",
-"ente": "Azienda Pubblica di Servizi alla Persona Giorgio Gasparini",
-"posti": 1,
-"scade": "2026-12-12",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=78366718aa2c4b5f86ced9b838886873",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "La prova scritta si intende superata – con conseguente ammissione alla prova orale – per i candidati che conseguano una valutazione pari ad almeno 21/30"
-}
-}
-},
-{
 "id": "6633411f25684bc7acfc0a2ae647f159",
 "profilo": "funzionario-amministrativo-contabile",
 "titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI, PER LA COPERTURA DI N. 1 POSTO DI FUNZIONARIO AMMINISTRATIVO CONTABILE – AREA DEI FUNZIONARI E DELLE ELEVATE QUALIFICAZIONI CCNL 2025-2027 COMPARTO FUNZIONI LOCALI (EX CAT. D) – A ORARIO PIENO E A TEMPO INDETERMINATO.",
@@ -7440,28 +7359,6 @@
 "posti": 1,
 "scade": "2026-12-31",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6633411f25684bc7acfc0a2ae647f159",
-"struttura_letta": {}
-},
-{
-"id": "d928d8e3661c4e78a95b668dde03244c",
-"profilo": "istruttore-tecnico",
-"titolo": "BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PART-TIME AL 50% DI N. 1 POSTO DI ISTRUTTORE TECNICO – AREA DEGLI ISTRUTTORI",
-"figura": "ISTRUTTORE TECNICO - AREA DEGLI ISTRUTTORI",
-"ente": "Comune di Illasi",
-"posti": 1,
-"scade": "2026-12-12",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d928d8e3661c4e78a95b668dde03244c",
-"struttura_letta": {}
-},
-{
-"id": "fb9e5d138ea248d48ea1032c4bef8fee",
-"profilo": "funzionario-amministrativo-contabile",
-"titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI FUNZIONARIO AMMINISTRATIVO CONTABILE, AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE, PRIORITARIAMENTE RISERVATO Al MILITARI VOLONTARI CONGEDATI Al SENSI DEGLI ARTT. N.1014 E N.678 DEL D.LGS. N.66",
-"figura": "FUNZIONARIO AMMINISTRATIVO CONTABILE, AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE",
-"ente": "Comune di Sillano Giuncugnano",
-"posti": 1,
-"scade": "2026-12-12",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fb9e5d138ea248d48ea1032c4bef8fee",
 "struttura_letta": {}
 },
 {
@@ -7629,38 +7526,6 @@
 "soglia30": {
 "valore": 21,
 "frase": "La prova scritta si intende superata con il conseguimento del punteggio minimo di 21/30"
-}
-}
-},
-{
-"id": "bc90f77d9a26471b92056894980e1ab0",
-"profilo": "personale-tecnico-amministrativo-universita",
-"titolo": "UNITE-Concorso pubblico, per titoli ed esami, per il reclutamento di n. 1 unità di personale afferente all’Area dei Collaboratori, Settore Amministrativo, a tempo determinato, della durata di 36 mesi",
-"figura": "COLLABORATORE",
-"ente": "Universita' degli Studi di Teramo",
-"posti": 1,
-"scade": "2026-12-12",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bc90f77d9a26471b92056894980e1ab0",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "La prova scritta e la prova orale si intendono superate solo se il candidato riporti un voto pari o superiore a 21/30 per ciascuna"
-}
-}
-},
-{
-"id": "1d16f7af13734f079d9963c97a03a16c",
-"profilo": "personale-tecnico-amministrativo-universita",
-"titolo": "UNITE-Concorso pubblico, per titoli ed esami, per il reclutamento di n. 1 unità di personale afferente all’Area dei Funzionari, Settore Amministrativo-Gestionale, a tempo determinato, della durata di 36 mesi",
-"figura": "FUNZIONARIO",
-"ente": "Universita' degli Studi di Teramo",
-"posti": 1,
-"scade": "2026-12-12",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1d16f7af13734f079d9963c97a03a16c",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "La prova scritta e la prova orale si intendono superate solo se il candidato riporti un voto pari o superiore a 21/30 per ciascuna"
 }
 }
 },
