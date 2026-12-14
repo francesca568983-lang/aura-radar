@@ -737,6 +737,22 @@
 "struttura_letta": {}
 },
 {
+"id": "9fae75b23d07472e96ee7058d94ef895",
+"profilo": "vigili-del-fuoco-vigile-permanente",
+"titolo": "Ministero dell'Interno - Dipartimento dei Vigili del fuoco del soccorso pubblico e della difesa civile - Concorso pubblico, per esami, a 15 posti nella qualifica di ispettore antincendi del Corpo nazionale dei vigili del fuoco.",
+"figura": "Ispettore antincendi del Corpo Nazionale dei Vigili del fuoco",
+"ente": "Ministero dell'Interno - Dipartimento dei Vigili del Fuoco - DCAFFGEN Area I - Concorsi d'accesso",
+"posti": 15,
+"scade": "2027-01-13",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9fae75b23d07472e96ee7058d94ef895",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": ", DEL SOCCORSO PUBBLICO E DELLA DIFESA CIVILE Sono ammessi alla prova orale i candidati che abbiano riportato nella prova scritta una votazione non inferiore a 21/30 (ventuno/trentesimi)"
+}
+}
+},
+{
 "id": "db5986409f2e434b9f95bdd5b39395cc",
 "profilo": "enti-di-ricerca-tecnologi-e-collaboratori",
 "titolo": "BANDO CNR N. 367.651 RIC",
@@ -1135,22 +1151,6 @@
 }
 },
 {
-"id": "1bb8adeadfab46f6832cc3404f54f05e",
-"profilo": "funzionario-tecnico",
-"titolo": "PROVINCIA DI VARESE - BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI COMPLESSIVI N. 5 POSTI DA FUNZIONARIO TECNICO APPARTENENTE ALL’AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE, CON CONTRATTO A TEMPO PIENO E INDETERMINATO, DA ASSEGNARE ALL’AREA TECNICA.",
-"figura": "FUNZIONARIO TECNICO",
-"ente": "Provincia di Varese",
-"posti": 5,
-"scade": "2026-12-13",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1bb8adeadfab46f6832cc3404f54f05e",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Vengono ammessi alla prova orale i candidati che abbiano conseguito nella prova scritta una votazione di almeno 21/30"
-}
-}
-},
-{
 "id": "5edde3b358284e568feb11c543c2bd46",
 "profilo": "dirigente-medico-parte-generale",
 "titolo": "Concorso Pubblico, per titoli ed esami, per l'assunzione a tempo indeterminato e pieno di n. 5 Dirigenti Medici della disciplina di Medicina d'Emergenza - Urgenza",
@@ -1389,22 +1389,6 @@
 }
 },
 {
-"id": "bd7342d7781046e0a002a1b346ef097f",
-"profilo": "fisioterapista",
-"titolo": "CENTRO SERVIZI SOCIALI VILLA SERENA di VALDAGNO (VI) - BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 3 POSTI DI FISIOTERAPISTA",
-"figura": "Fisioterapista",
-"ente": "Centro Servizi Sociali Villa Serena",
-"posti": 3,
-"scade": "2026-12-13",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bd7342d7781046e0a002a1b346ef097f",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Saranno ammessi al concorso i candidati che avranno raggiunto il punteggio minimo di 21/30 nella preselezione"
-}
-}
-},
-{
 "id": "3b95c994116f402aba5d6a917e5ae97e",
 "profilo": "funzionario-informatico",
 "titolo": "Funzionario informatico digitale a tempo pieno e indeterminato",
@@ -1417,6 +1401,49 @@
 "soglia30": {
 "valore": 21,
 "frase": "La prova si intende superata con una votazione di almeno 21/30"
+}
+}
+},
+{
+"id": "e8ef0a9304014a0da815a23b7018f29c",
+"profilo": "funzionario-amministrativo",
+"titolo": "AVVISO PUBBLICO DI SELEZIONE PER ESAMI PER LA STABILIZZAZIONE PER N. 2 UNITA', RISERVATA AL PERSONALE IMPIEGATO PRESSO IL COMUNE I CAPOTERRA NEI PROGETTI DI CUI ALL' ART. 29, COMMA 36 DELLA L. R. N. 5/2015 E SS. MM. II. AI SENSI DELL' ART. 11 DELLA L. R. 11/2021",
+"figura": "Operatore Esperto Amministrativo",
+"ente": "Comune di Capoterra",
+"posti": 2,
+"scade": "2026-12-24",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e8ef0a9304014a0da815a23b7018f29c",
+"struttura_letta": {}
+},
+{
+"id": "7d7947fe5a324d248891e256b63a51b6",
+"profilo": "istruttore-amministrativo",
+"titolo": "COMUNITA' MONTANA ALBURNI - N. 2 POSTI “ISTRUTTORI AMMINISTRATIVI” A TEMPO INDETERMINATO E PARZIALE (18 ORE SETTIMANALI).",
+"figura": "Istruttore Amministrativo",
+"ente": "Comunita Montana Alburni",
+"posti": 2,
+"scade": "2027-01-13",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7d7947fe5a324d248891e256b63a51b6",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "Sono ammessi alla prova orale i candidati che abbiano conseguito un punteggio non inferiore a 21/30 (ventuno trentesimi)"
+}
+}
+},
+{
+"id": "a92f4d6be473438ea58b0ea5b6a6a3b9",
+"profilo": "dirigente-medico-parte-generale",
+"titolo": "Concorso per n. 2 posti di Dirigente Medico disciplina Cardiologia",
+"figura": "DIRIGENTE MEDICO CARDIOLOGIA",
+"ente": "Azienda Sanitaria Locale AL di Alessandria",
+"posti": 2,
+"scade": "2027-01-11",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a92f4d6be473438ea58b0ea5b6a6a3b9",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "superamento della prova scritta e della prova pratica, è subordinato al raggiungimento di una valutazione di sufficienza espressa in termini numerici di almeno 21/30"
 }
 }
 },
@@ -1879,17 +1906,6 @@
 }
 },
 {
-"id": "0da0f87cbee446d29b161f7a7bbf251d",
-"profilo": "personale-tecnico-amministrativo-universita",
-"titolo": "CONCORSO PUBBL. PER ESAMI,PER N. 2 FUNZIONARI-SETT. AMM.-GEST.LE, DI CUI 1 PRIOR. RIS. FF.AA.-TEMPO PIENO E INDET.,PER ESIG. UO CENTRI MONITOR. E RENDICONT.NE,AREA RICERCA E VALORIZZAZIONE-UNIV. PARMA",
-"figura": "Funzionari di ambito amministrativo",
-"ente": "Universita' degli Studi di Parma",
-"posti": 2,
-"scade": "2026-12-14",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0da0f87cbee446d29b161f7a7bbf251d",
-"struttura_letta": {}
-},
-{
 "id": "032a40b121c34183960d3b19ae8e9884",
 "profilo": "personale-tecnico-amministrativo-universita",
 "titolo": "Concorso pubblico, per titoli ed esami, per il reclutamento di n. 2 unità di personale tecnico amministrativo dell’Area dei Funzionari – settore tecnico-informatico - a tempo indeterminato, con orario di lavoro a tempo pieno, per le esigenze del Servizio per la Salute e la Sicurezza nei luoghi di la",
@@ -2169,33 +2185,6 @@
 }
 },
 {
-"id": "c2d3d72e42e54629b57ae1975f0e4fb3",
-"profilo": "assistente-sociale-enti-locali",
-"titolo": "Comune di Pollena Trocchia - Bando di concorso pubblico per titoli ed esami per la copertura di n.2 posti a tempo indeterminato e full time di Assistente Sociale, Area Funzionari e dell’elevata qualificazione (ex cat. D), da assegnare al I° Settore Amministrativo Socio Culturale – Ufficio Servizi So",
-"figura": "ASSISTENTE SOCIALE",
-"ente": "Comune di Pollena Trocchia",
-"posti": 2,
-"scade": "2026-12-13",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c2d3d72e42e54629b57ae1975f0e4fb3",
-"struttura_letta": {}
-},
-{
-"id": "e20cc3a6350b4e0182d82c3e53451778",
-"profilo": "infermiere",
-"titolo": "CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 02 POSTO DI INFERMIERE A TEMPO PIENO ED INDETERMINATO (Area dei Funzionari ed Elevata Qualificazione) – C.C.N.L. Comparto Funzioni Locali",
-"figura": "Infermiere",
-"ente": "Istituto Bon Bozzolla - I.P.A.B.",
-"posti": 2,
-"scade": "2026-12-13",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e20cc3a6350b4e0182d82c3e53451778",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Saranno ammessi alla prova teorico-pratica i candidati che avranno riportato nella prova scritta una votazione di almeno 21/30; saranno ammessi alla prova orale i candidati che avranno riportato nella prova teorico-pratica una votazione di almeno 21/30"
-}
-}
-},
-{
 "id": "e26ac201784d470b819d2a9344d05949",
 "profilo": "oss-operatore-socio-sanitario",
 "titolo": "IPAB TASSONI- BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 2 POSTI IN RUOLO DI OPERATORE SOCIO SANITARIO A TEMPO INDETERMINATO E PIENO O PART-TIME EQUILVALENTE (AREA DEGLI OPERATORI ESPERTI - CCNL FUNZIONI LOCALI 28/10/2026)",
@@ -2243,6 +2232,441 @@
 "scade": "2027-02-10",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0033271159a941f0929cf9a754b57dd9",
 "struttura_letta": {}
+},
+{
+"id": "f51b6ac9c2ad439fb5f3cbe93b981964",
+"profilo": "funzionario-tecnico",
+"titolo": "COMUNE DI CASALOLDO - CONCORSO PER SOLI ESAMI, PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO NEL PROFILO PROFESSIONALE DI “FUNZIONARIO TECNICO” – AREA FUNZIONARI ED ELEVATA QUALIFICAZIONE (ex cat. D) DA ASSEGNARE ALL’AREA TECNICA",
+"figura": "Funzionario Tecnico di Elevata Qualificazione",
+"ente": "Comune di Casaloldo",
+"posti": 1,
+"scade": "2027-01-15",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f51b6ac9c2ad439fb5f3cbe93b981964",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "Per il conseguimento dell’idoneità in ciascuna prova di esame, i candidati devono riportare una votazione minima di 21/30"
+}
+}
+},
+{
+"id": "f7ae2183fc154e31ac037eb95bdae550",
+"profilo": "istruttore-contabile",
+"titolo": "COMUNE DI ALTAVILLA VICENTINA - CONCORSO PER SOLI ESAMI PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 1 POSTO DI ISTRUTTORE CONTABILE - AREA DEGLI ISTRUTTORI – DA ASSEGNARE AL SERVIZIO RAGIONERIA/TRIBUTI con riserva di n. 1 posto ai volontari delle Forze Armate.",
+"figura": "istruttore contabile",
+"ente": "Comune di Altavilla Vicentina",
+"posti": 1,
+"scade": "2027-01-13",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f7ae2183fc154e31ac037eb95bdae550",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "Le prove d'esame si intendono superate se il candidato ottiene una votazione di almeno 21/30"
+}
+}
+},
+{
+"id": "789b1bc89f8e4ea190fd272f15dfc782",
+"profilo": "funzionario-tecnico",
+"titolo": "COMUNE DI SAMASSI - SELEZIONE PUBBLICA, PER ESAMI, PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO NEL PROFILO PROFESSIONALE DI FUNZIONARIO TECNICO",
+"figura": "FUNZIONARIO TECNICO",
+"ente": "Comune di Samassi",
+"posti": 1,
+"scade": "2027-01-11",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=789b1bc89f8e4ea190fd272f15dfc782",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "11 – Prove d'esame e valutazione PROVA SCRITTA (Max 30 punti - Superamento con almeno 21/30): Comune di Samassi Via Municipio, 1 – 09030 Samassi C"
+}
+}
+},
+{
+"id": "a6413ab59b094f02b1530441e6b9055e",
+"profilo": "funzionario-amministrativo",
+"titolo": "Concorso pubblico, per titoli ed esami, per l’assunzione a tempo pieno ed indeterminato di n. 1 unita’ - profilo Funzionario Amministrativo, Area dei Funzionari e delle E. Q., con valorizzazione dell’esperienza professionale maturata presso il Comune di Briatico con contratto di lavoro flessibile, a",
+"figura": "Funzionario Amministrativo - Area Funzionari ed Elevate Qualificazioni",
+"ente": "Comune di Briatico",
+"posti": 1,
+"scade": "2026-12-29",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a6413ab59b094f02b1530441e6b9055e",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "La prova si intende superata se il candidato riporta una votazione minima non inferiore a 21/30"
+}
+}
+},
+{
+"id": "480dfec74139448486d11c72c7d0cfd9",
+"profilo": "dirigente-medico-parte-generale",
+"titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE MEDICO – AREA MEDICA E DELLE SPECIALITA’ MEDICHE – A RAPPORTO ESCLUSIVO, DISCIPLINA DI ONCOLOGIA O DISCIPLINA EQUIPOLLENTE, OPERATIVAMENTE DA ASSEGNARE ALLE SS.CC. DI ONCOLOGIA DELL'AZIENDA",
+"figura": "DIRIGENTE MEDICO - DISCIPLINA DI ONCOLOGIA",
+"ente": "Azienda Socio Sanitaria Territoriale Melegnano e della Martesana",
+"posti": 1,
+"scade": "2027-01-10",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=480dfec74139448486d11c72c7d0cfd9",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "delle prove scritta e pratica è subordinato al raggiungimento di una valutazione di sufficienza, per ogni singola prova, espressa in termini numerici di almeno 21/30"
+}
+}
+},
+{
+"id": "dfbc17442b844be49fadb9c296a90467",
+"profilo": "collaboratore-amministrativo",
+"titolo": "Concorso per titoli ed esami per un posto per il profilo professionale di Collaboratore di Amministrazione di VII livello professionale con contratto di lavoro a tempo determinato - cod. TD/CA/C7/29388",
+"figura": "Collaboratore di Amministrazione di VII livello professionale",
+"ente": "Istituto Nazionale di Fisica Nucleare",
+"posti": 1,
+"scade": "2026-12-29",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=dfbc17442b844be49fadb9c296a90467",
+"struttura_letta": {}
+},
+{
+"id": "2f07234eb7b048b89748ca3d06e6a3f4",
+"profilo": "collaboratore-amministrativo",
+"titolo": "Concorso per titoli ed esami per un posto per il profilo professionale di Collaboratore di Amministrazione di VII livello professionale con contratto di lavoro a tempo determinato - cod. TD/FI/C7/29389",
+"figura": "Collaboratore di Amministrazione di VII livello professionale",
+"ente": "Istituto Nazionale di Fisica Nucleare",
+"posti": 1,
+"scade": "2027-01-13",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2f07234eb7b048b89748ca3d06e6a3f4",
+"struttura_letta": {}
+},
+{
+"id": "e927bc107d9746b99734e392a06a42c9",
+"profilo": "operaio-specializzato-operatore-tecnico",
+"titolo": "Concorso per titoli ed esami per un posto per il profilo professionale di Collaboratore Tecnico E.R. di VI livello professionale con contratto di lavoro a tempo indeterminato, riservato alle categorie disabili di cui all’articolo 1 della Legge n. 68 del 1999 iscritte negli elenchi di cui all’articol",
+"figura": "Collaboratore Tecnico E.R. di VI Livello professionale",
+"ente": "Istituto Nazionale di Fisica Nucleare",
+"posti": 1,
+"scade": "2027-01-13",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e927bc107d9746b99734e392a06a42c9",
+"struttura_letta": {}
+},
+{
+"id": "56ad1fe87a7d4dd4be62e99762256beb",
+"profilo": "enti-di-ricerca-tecnologi-e-collaboratori",
+"titolo": "Concorso per titoli ed esami per un posto per il profilo professionale di Tecnologo di III livello professionale con contratto di lavoro a tempo indeterminato - Cod. TI/LNF/T3/29379",
+"figura": "Tecnologo di III livello professionale",
+"ente": "Istituto Nazionale di Fisica Nucleare",
+"posti": 1,
+"scade": "2026-12-24",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=56ad1fe87a7d4dd4be62e99762256beb",
+"struttura_letta": {}
+},
+{
+"id": "3ae3f46cf7ab440a84adfa6c3f3168a1",
+"profilo": "dirigente-medico-parte-generale",
+"titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA DI N. N. 1 POSTO DI DIRIGENTE MEDICO – AREA MEDICA E DELLE SPECIALITA’ MEDICHE – A RAPPORTO ESCLUSIVO, DISCIPLINA DI MEDICINA INTERNA O DISCIPLINA EQUIPOLLENTE, OPERATIVAMENTE DA ASSEGNARE ALLE SS.CC. DI MEDICINA INTERNA DELL'AZIENDA.",
+"figura": "DIRIGENTE MEDICO - DISCIPLINA DI MEDICINA INTERNA",
+"ente": "Azienda Socio Sanitaria Territoriale Melegnano e della Martesana",
+"posti": 1,
+"scade": "2027-01-10",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3ae3f46cf7ab440a84adfa6c3f3168a1",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "delle prove scritta e pratica è subordinato al raggiungimento di una valutazione di sufficienza, per ogni singola prova, espressa in termini numerici di almeno 21/30"
+}
+}
+},
+{
+"id": "af242673bf9c4836915d32cd5123460b",
+"profilo": "dirigente-medico-parte-generale",
+"titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA DI N. N. 1 POSTO DI DIRIGENTE MEDICO – AREA MEDICA E DELLE SPECIALITA’ MEDICHE – A RAPPORTO ESCLUSIVO, DISCIPLINA DI DERMATOLOGIA E VENEROLOGIA O DISCIPLINA EQUIPOLLENTE, OPERATIVAMENTE DA ASSEGNARE AGLI AMBULATORI DEL DIPARTIMENTO MEDICO.",
+"figura": "DIRIGENTE MEDICO - DISCIPLINA DI DERMATOLOGIA",
+"ente": "Azienda Socio Sanitaria Territoriale Melegnano e della Martesana",
+"posti": 1,
+"scade": "2027-01-10",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=af242673bf9c4836915d32cd5123460b",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "delle prove scritta e pratica è subordinato al raggiungimento di una valutazione di sufficienza, per ogni singola prova, espressa in termini numerici di almeno 21/30"
+}
+}
+},
+{
+"id": "e2cfbdd3dbe2428ca28161354df87fcb",
+"profilo": "funzionario-amministrativo",
+"titolo": "AVVISO PUBBLICO DI SELEZIONE PER LA STABILIZZAZIONE AI SENSI DELL'ART. 3 COMMA 5, D. L. 44/2023, CONVERTITO CON MODIFICAZIONI DALLA L. 74/2023, A TEMPO PIENO ED INDETERMINATO DI N. 1 OPERATORE ESPERTO AMMINISTRATIVO (EX CAT. B1) - AREA DEGLI OPERATORI ESPERTI, RISERVATA AI LAVORATORI COINVOLTI NEL P",
+"figura": "Operatore Esperto Amministrativo",
+"ente": "Comune di Capoterra",
+"posti": 1,
+"scade": "2026-12-24",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e2cfbdd3dbe2428ca28161354df87fcb",
+"struttura_letta": {}
+},
+{
+"id": "13133e9bfc6645b89cc3787dab5f372c",
+"profilo": "funzionario-tecnico",
+"titolo": "COMUNE DI SAN GIULIANO TERME - CONCORSO PUBBLICO PER ESAMI PER L’ ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N° 1 UNITA' NEL PROFILO PROFESSIONALE “TECNICO AMBIENTALE”, CON COMPETENZE IN AMBITO GEOLOGICO AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (E.Q.) - C.C.N.L. “FUNZIONI LOCALI”",
+"figura": "Funzionario tecnico ambientale",
+"ente": "Comune di San Giuliano Terme",
+"posti": 1,
+"scade": "2027-01-12",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=13133e9bfc6645b89cc3787dab5f372c",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "Saranno ammessi alla prova orale i candidati che conseguono nella prova scritta la votazione di almeno 21/30"
+}
+}
+},
+{
+"id": "5a11c7dbbb1d4cfca6753853b6896916",
+"profilo": "agente-di-polizia-locale",
+"titolo": "COMUNE DI FERENTINO CONCORSO PUBBLICO AGENTE DI POLIZIA LOCALE (EX CAT C)",
+"figura": "AGENTE DI POLIZIA LOCALE",
+"ente": "Comune di Ferentino",
+"posti": 1,
+"scade": "2027-01-13",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5a11c7dbbb1d4cfca6753853b6896916",
+"struttura_letta": {}
+},
+{
+"id": "17de9feda8044ccf8a6dabd8d8a0b4ad",
+"profilo": "dirigente-tecnico-enti-locali",
+"titolo": "BANDO DI CONCORSO PER IL RECLUTAMENTO DI N. 1 DIRIGENTE TECNICO A TEMPO PIENO E INDETERMINATO PER IL SETTORE PIANIFICAZIONE E SVILUPPO DEL TERRITORIO",
+"figura": "DIRIGENTE TECNICO",
+"ente": "Comune di Lecce",
+"posti": 1,
+"scade": "2027-01-29",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=17de9feda8044ccf8a6dabd8d8a0b4ad",
+"struttura_letta": {
+"quesiti": {
+"valore": 50,
+"frase": "50 quesiti a risposta chiusa su scelta multipla e verterà sulle materie d’esame previste dal presente bando per le prove scritta e orale e avrà ad oggetto, anche, quesiti"
+},
+"minuti": {
+"valore": 60,
+"frase": "L'eventuale prova preselettiva consisterà in un test da risolvere in 60 minuti e composto da n"
+},
+"soglia30": {
+"valore": 21,
+"frase": "Ciascuna delle due prove scritte avrà una durata massima di 5 ore e si riterrà superata dai candidati che abbiano riportato una votazione di almeno 21/30 a ciascuna di esse"
+}
+},
+"prova": {
+"quesiti": 50,
+"minuti": 60,
+"opzioni": 4,
+"penalita": 0,
+"fonte": "bando",
+"soglia": 35
+}
+},
+{
+"id": "ac2c47b6f9b44fca8598283849bd75fb",
+"profilo": "istruttore-tecnico",
+"titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO ED INDETERMINATO DI “ISTRUTTORE SERVIZI TECNICI” – AREA DEGLI ISTRUTTORI CCNL FUNZIONI LOCALI DA ASSEGNARE ALL’AREA EDILIZIA PRIVATA URBANISTICA E VIGILANZA URBANA",
+"figura": "Istruttore servizi tecnici",
+"ente": "Comune di Gaiarine",
+"posti": 1,
+"scade": "2027-01-10",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ac2c47b6f9b44fca8598283849bd75fb",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "e: • Prova scritta: 30 • Prova orale: 30 La votazione minima di esame per il superamento della singola prova, e quindi per l’inserimento in gradua- toria, è di 21/30"
+}
+}
+},
+{
+"id": "64d4a6c41e264d228925e3814bfb135f",
+"profilo": "istruttore-amministrativo",
+"titolo": "BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 1 POSTO DI ISTRUTTORE DI POLIZIA LOCALE, AREA ISTRUTTORI, PRESSO IL COMUNE DI NOVAFELTRIA",
+"figura": "ISTRUTTORE DI POLIZIA LOCALE",
+"ente": "Unione di Comuni Valmarecchia",
+"posti": 1,
+"scade": "2027-01-05",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=64d4a6c41e264d228925e3814bfb135f",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "La prova scritta si intende superata con una votazione di almeno 21/30"
+}
+}
+},
+{
+"id": "7f88ca43e93045fb887633d90fe54423",
+"profilo": "funzionario-contabile",
+"titolo": "COMUNE DI CUGLIERI. BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N° 1 POSTO DI FUNZIONARIO CONTABILE, AREA DEI FUNZIONARI / EQ - CCNL COMPARTO FUNZIONI LOCALI.",
+"figura": "Funzionario Contabile",
+"ente": "Comune di Cuglieri",
+"posti": 1,
+"scade": "2027-01-04",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7f88ca43e93045fb887633d90fe54423",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "Conseguono l’ammissione alla prova orale i candidati che abbiano riportato nella prova scritta una votazione di almeno 21/30 (ventuno trentesimi)"
+}
+}
+},
+{
+"id": "3099f461560c4129869d182fe5f955e6",
+"profilo": "istruttore-tecnico",
+"titolo": "Comune di Pula - Avviso pubblico di selezione, per esami, per la copertura a tempo pieno e indeterminato di n. 1 posto di Istruttore Tecnico, Area degli Istruttori.",
+"figura": "istruttore tecnico",
+"ente": "Comune di Pula",
+"posti": 1,
+"scade": "2027-01-14",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3099f461560c4129869d182fe5f955e6",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "Si precisa che la prova preselettiva si intende superata con il conseguimento di un punteggio finale non inferiore a 21/30, al netto delle penalità eventualmente stabi"
+}
+}
+},
+{
+"id": "e838bff14c264203831b053bf8b07b3c",
+"profilo": "funzionario-amministrativo-contabile",
+"titolo": "CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI UN POSTO DI FUNZIONARIO AMMINISTRATIVO CONTABILE, INQUADRATO NELL’AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE – DA ASSEGNARE AL SETTORE AFFARI GENERALI",
+"figura": "FUNZIONARIO AMMINISTRATIVO CONTABILE, INQUADRATO NELL’AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE",
+"ente": "Comune di Budoni",
+"posti": 1,
+"scade": "2027-01-13",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e838bff14c264203831b053bf8b07b3c",
+"struttura_letta": {}
+},
+{
+"id": "51969f69be47478bb33e62111010bf41",
+"profilo": "dirigente-medico-parte-generale",
+"titolo": "Concorso per n. 1 posto di Dirigente Medico ONCOLOGIA",
+"figura": "Dirigente Medico Oncologia",
+"ente": "Azienda Sanitaria Locale AL di Alessandria",
+"posti": 1,
+"scade": "2027-12-11",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=51969f69be47478bb33e62111010bf41",
+"struttura_letta": {}
+},
+{
+"id": "e77a483a5904497f80b13ec6d89de24a",
+"profilo": "assistente-sociale-enti-locali",
+"titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 1 POSTO DI “ASSISTENTE SOCIALE” – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE.",
+"figura": "Assistente Sociale",
+"ente": "Comune di Chiavari",
+"posti": 1,
+"scade": "2027-01-02",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e77a483a5904497f80b13ec6d89de24a",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "La prova si intende superata se il candidato consegue una votazione di almeno 21/30"
+}
+}
+},
+{
+"id": "c6f1a0390d9b4954979ec796197d8c1a",
+"profilo": "funzionario-amministrativo",
+"titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER L'ASSUNZIONE DI N. 1 POSTO DI FUNZIONARIO DI VIGILANZA - AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE, EX CATEGORIA D, CCNL COMPARTO FUNZIONI LOCALI, A TEMPO PIENO E INDETERMINATO",
+"figura": "Funzionario di Vigilanza - area dei funzionari",
+"ente": "Comune di Altamura",
+"posti": 1,
+"scade": "2026-12-29",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c6f1a0390d9b4954979ec796197d8c1a",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "Saranno ammessi a sostenere la prova orale i candidati che avranno riportato alla prova scritta una votazione non inferiore a 21/30"
+}
+}
+},
+{
+"id": "86a2698be935417498a32bcc3348bd25",
+"profilo": "agente-di-polizia-locale",
+"titolo": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO DI AGENTE DI POLIZIA LOCALE A TEMPO PIENO E INDETERMINATO - (riservato ai volontari delle Forze Armate di cui all’art. 678, comma 9 e all’art. 1014, comma 4, del D.lgs. n. 66/2010)",
+"figura": "agente di Polizia Locale",
+"ente": "Comune di Quartucciu",
+"posti": 1,
+"scade": "2026-12-29",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=86a2698be935417498a32bcc3348bd25",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "689/1981); Sono ammessi a sostenere la prova orale i concorrenti che abbiano riportato il punteggio minimo di 21/30 nella prova scritta"
+}
+}
+},
+{
+"id": "ab99cc22ad004823aad29ec5a586c9b7",
+"profilo": "istruttore-informatico",
+"titolo": "Università di Pisa - selezione pubblica, per esami, per il reclutamento a tempo indeterminato di n. 1 unità di personale da inquadrare nell’Area dei Collaboratori, settore tecnico, scientifico, tecnologico, informatico e dei servizi generali per le esigenze della Direzione Generale",
+"figura": "Area dei Collaboratori - settore tecnico, scientifico, tecnologico, informatico e dei servizi generali",
+"ente": "Universita' di Pisa",
+"posti": 1,
+"scade": "2027-01-14",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ab99cc22ad004823aad29ec5a586c9b7",
+"struttura_letta": {}
+},
+{
+"id": "6b173f76f0c94ad0b8df46586da5879f",
+"profilo": "dirigente-amministrativo-enti-locali",
+"titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L’ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 1 DIRIGENTE AMMINISTRATIVO AREA 1° “AFFARI GENERALI, PERSONALE, CONTENZIOSO E POLITICHE SOCIALI”",
+"figura": "Dirigente amministrativo",
+"ente": "Provincia di Barletta Andria Trani",
+"posti": 1,
+"scade": "2027-01-13",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6b173f76f0c94ad0b8df46586da5879f",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "Superamento delle prove La prova orale si intende superata con una votazione non inferiore a 21/30 e con distinti giudizi di idoneità nell’accertamento della conoscenza della lingua inglese e delle applicazioni informatiche più diffuse"
+}
+}
+},
+{
+"id": "fb10cb83993941dfb84bfdca2b8222df",
+"profilo": "dirigente-amministrativo-enti-locali",
+"titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L’ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 1 DIRIGENTE AMMINISTRATIVO AREA 2° “AMBIENTE, RIFIUTI, DIFESA DEL SUOLO E DELLE ACQUE”",
+"figura": "Dirigente amministrativo",
+"ente": "Provincia di Barletta Andria Trani",
+"posti": 1,
+"scade": "2027-01-13",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fb10cb83993941dfb84bfdca2b8222df",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "Superamento delle prove La prova orale si intende superata con una votazione non inferiore a 21/30 e con distinti giudizi di idoneità nell’accertamento della conoscenza della lingua inglese e delle applicazioni informatiche più diffuse"
+}
+}
+},
+{
+"id": "9f53b0f38fd9496eabdce5f2869da56c",
+"profilo": "dirigente-amministrativo-enti-locali",
+"titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L’ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 1 DIRIGENTE CON PROFILO CONTABILE, RISERVATO AL PERSONALE DIPENDENTE DELLA PROVINCIA DI BARLETTAANDRIA-TRANI IN POSSESSO DEI REQUISITI DI CUI ALL’ART. 28, COMMA 1-BIS, DEL D.L. N. 75/2023, CONVERTITO, CON MO",
+"figura": "DIRIGENTE CONTABILE",
+"ente": "Provincia di Barletta Andria Trani",
+"posti": 1,
+"scade": "2027-01-13",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f53b0f38fd9496eabdce5f2869da56c",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "Superamento delle prove La prova orale si intende superata con una votazione non inferiore a 21/30 e con distinti giudizi di idoneità nell’accertamento della conoscenza della lingua inglese e delle applicazioni informatiche più diffuse"
+}
+}
+},
+{
+"id": "4871b7a5c1e6494f9cfca7d7b9d2f46f",
+"profilo": "infermiere",
+"titolo": "CONCORSO PUBBLICO PER TITOLI ED ESAMI PER LA COPERTURA A TEMPO INDETERMINATO E PIENO DI N. 1 POSTO DI INFERMIERE (AREA DEI PROFESSIONISTI DELLA SALUTE E DEI FUNZIONARI)",
+"figura": "Infermiere",
+"ente": "Azienda Socio Sanitaria Territoriale di Mantova",
+"posti": 1,
+"scade": "2027-01-11",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4871b7a5c1e6494f9cfca7d7b9d2f46f",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "L'ammissione alla prova pratica è subordinata al raggiungimento di una valutazione di sufficienza nella prova scritta di almeno 21/30; l'ammissione alla prova orale è subordinata al conseguimento nella prova pratica del punteggio di almeno 14/20"
+}
+}
 },
 {
 "id": "9f4aecb1b4304187b35e588d0bfa1b27",
@@ -4119,22 +4543,6 @@
 }
 },
 {
-"id": "ef24ad016a62451aa30b19fee01c36a0",
-"profilo": "istruttore-amministrativo-contabile",
-"titolo": "CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 1 ISTRUTTORE AMMINISTRATIVO CONTABILE - COMUNE DI PONTIDA",
-"figura": "Istruttore amministrativo-contabile",
-"ente": "Comune di Pontida",
-"posti": 1,
-"scade": "2026-12-14",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ef24ad016a62451aa30b19fee01c36a0",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Conseguono l’ammissione alla prova orale i candidati che abbiano riportato, nella prova scritta, una votazione di almeno 21/30"
-}
-}
-},
-{
 "id": "5b8d9acfe00642568006dff0337d3c65",
 "profilo": "collaboratore-amministrativo",
 "titolo": "Concorso pubblico, per titoli ed esami, per il reclutamento di due unità di personale da inquadrare nel profilo di “Collaboratore di Amministrazione”, VII Livello, con contratto di lavoro a tempo determinato della durata di 12 mesi Cod: 2026INAFAMM-IRA-HR-012",
@@ -4440,7 +4848,7 @@
 "figura": "Istruttore tecnico",
 "ente": "Comune di Torre de' Roveri",
 "posti": 1,
-"scade": "2026-12-15",
+"scade": "2026-12-31",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c88dbe40ed5845a09b89c6012f5a5090",
 "struttura_letta": {
 "soglia30": {
@@ -4820,22 +5228,6 @@
 }
 },
 {
-"id": "bb1dc4e740414abeadfbce77b0cfe6a1",
-"profilo": "istruttore-amministrativo-contabile",
-"titolo": "COMUNE DI VICENZA - CONCORSO PUBBLICO, PER ESAMI, PER L’ASSUNZIONE DI N. 1 ISTRUTTORE AMMINISTRATIVO-CONTABILE A TEMPO PIENO E INDETERMINATO, AREA DEGLI ISTRUTTORI, INTERAMENTE RISERVATO ALLE PERSONE APPARTENENTI ALLE CATEGORIE DI CUI ALL’ART. 1, LEGGE 68/1999",
-"figura": "Istruttore amministrativo-contabile",
-"ente": "Comune di Vicenza",
-"posti": 1,
-"scade": "2026-12-13",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bb1dc4e740414abeadfbce77b0cfe6a1",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Saranno ammessi alla prova orale i candidati che avranno riportato nella prova scritta una votazione di almeno 21/30"
-}
-}
-},
-{
 "id": "53ed822a8ffb4f10a55389d486c0f339",
 "profilo": "istruttore-amministrativo",
 "titolo": "COMUNE DI SELVINO BANDO DI CONCORSO PUBBLICO PER ESAMI PER L'ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 1 ISTRUTTORE DI POLIZIA LOCALE - AREA DEGLI ISTRUTTORI (EX CAT. C)",
@@ -5139,49 +5531,6 @@
 }
 },
 {
-"id": "a3cfd25d3e1d4dea85cfe432a7727a99",
-"profilo": "personale-tecnico-amministrativo-universita",
-"titolo": "CONCORSO PUBBLICO, PER ESAMI,PER N. 1 FUNZIONARIO-SETT. AMM.-GEST.LE-TEMPO PIENO E INDET.,PER LE ESIGENZE UO RELAZIONI INTERNAZIONALI E EU GREEN AFFERENTE ALLA DIREZIONE GENERALE-UNIV. PARMA",
-"figura": "Funzionario di ambito amministrativo",
-"ente": "Universita' degli Studi di Parma",
-"posti": 1,
-"scade": "2026-12-14",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a3cfd25d3e1d4dea85cfe432a7727a99",
-"struttura_letta": {}
-},
-{
-"id": "8ca29c19b44840c7904e996ccd8b3bc7",
-"profilo": "istruttore-tecnico",
-"titolo": "BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER L'ASSUNZIONE DI N. 1 ISTRUTTORE TECNICO A TEMPO INDETERMINATO E PIENO - AREA DEGLI ISTRUTTORI - DA ASSEGNARE AL SETTORE URBANISTICA - EDILIZIA PRIVATA - COMUNE DI APPIANO GENTILE",
-"figura": "ISTRUTTORE TECNICO",
-"ente": "Comune di Appiano Gentile",
-"posti": 1,
-"scade": "2026-12-13",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8ca29c19b44840c7904e996ccd8b3bc7",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Conseguono l’ammissione alla prova orale i candidati che abbiano riportato nella prova scritta una votazione di almeno 21/30"
-}
-}
-},
-{
-"id": "930f1b38223d4360b73103636ea02164",
-"profilo": "istruttore-amministrativo",
-"titolo": "SELEZIONE PER SOLI ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PART-TIME (55,56%) DI N. 1 POSTO DI “ISTRUTTORE GIURIDICO AMMINISTRATIVO” AREA DEGLI ISTRUTTORI PRESSO IL COMUNE DI DOZZA ESCLUSIVAMENTE RISERVATO ALLE CATEGORIE PROTETTE DI CUI ALL’ART.1 - L.68/1999",
-"figura": "Istruttore Giuridico Amministrativo",
-"ente": "Comune di Dozza",
-"posti": 1,
-"scade": "2026-12-14",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=930f1b38223d4360b73103636ea02164",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Alla prova scritta potrà essere attribuito un punteggio massimo di 30 punti e sarà superata con un punteggio minimo di 21/30 punti"
-}
-}
-},
-{
 "id": "bc35b4c1c1df4b36bacd5854c159d47b",
 "profilo": "istruttore-tecnico",
 "titolo": "FEDERAZIONE DEI COMUNI DEL CAMPOSAMPIERESE - AVVISO DI SELEZIONE PUBBLICA PER IL TERZO AGGIORNAMENTO DI UN ELENCO DI IDONEI DI ISTRUTTORE TECNICO – AREA DEGLI ISTRUTTORI-",
@@ -5404,22 +5753,6 @@
 "scade": "2026-12-23",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=845ce7e5a36a4f52b004cba0104ed8d7",
 "struttura_letta": {}
-},
-{
-"id": "a545e442f1424469846c90440563d2dd",
-"profilo": "istruttore-contabile",
-"titolo": "COMUNE DI SAN MAURO TORINESE : BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO E PIENO DI N. 1 POSTO DI “ISTRUTTORE AMMINISTRATIVO/CONTABILE” AREA ISTRUTTORI, SERVIZI IN STAFF – SERVIZIO SEGRETERIA, CON RISERVA IN FAVORE DEGLI OPERATORI VOLONTARI DEL SERVIZIO CIVILE.",
-"figura": "ISTRUTTORE AMMINISTATIVO/CONTABILE - AREA ISTRUTTORI",
-"ente": "Comune di San Mauro Torinese",
-"posti": 1,
-"scade": "2026-12-14",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a545e442f1424469846c90440563d2dd",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "iva si intenderà superata, dando così accesso alle successive prove scritte, dai primi 30 candidati che avranno riportato il miglior punteggio, non inferiore a 21/30, unitamente agli eventuali ex aequo del trentesimo candidato/a posizionato utilmente"
-}
-}
 },
 {
 "id": "a3b09fdc5fd8462d93ca7c6a2ef0e6c0",
@@ -6020,22 +6353,6 @@
 }
 },
 {
-"id": "aaddbbce9f1a43eeb9fd6ddf3902d8fa",
-"profilo": "assistente-sociale-enti-locali",
-"titolo": "COMUNE DI COGLIATE - CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI ASSISTENTE SOCIALE – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE",
-"figura": "Funzionari E.Q. - Assistente Sociale",
-"ente": "Comune di Cogliate",
-"posti": 1,
-"scade": "2026-12-13",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=aaddbbce9f1a43eeb9fd6ddf3902d8fa",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Conseguono l’ammissione alla prova orale i candidati che avranno riportato in prova scritta una votazione di almeno 21/30"
-}
-}
-},
-{
 "id": "97b1ba0ee661432c95a5de3fbfab289d",
 "profilo": "istruttore-tecnico",
 "titolo": "CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N. 1 (UNO) POSTO DI ISTRUTTORE A TEMPO PIENO E INDETERMINATO DELL’AREA DEGLI ISTRUTTORI CON IL PROFILO PROFESSIONALE DI “ISTRUTTORE TECNICO”.",
@@ -6621,17 +6938,6 @@
 "struttura_letta": {}
 },
 {
-"id": "be27137510a34e8ab96c6bbc9efb1c5d",
-"profilo": "agente-di-polizia-locale",
-"titolo": "PROVINCIA DI LECCO - AVVISO PUBBLICO DI ORGANIZZAZIONE EX ART. 1 – COMMA 88 DELLA LEGGE 07/04/2014 N. 56 DI SELEZIONE, PER SOLI ESAMI, PER L’ASSUNZIONE A TEMPO INDETERMINATO DI N. 1 AGENTE DI POLIZIA LOCALE – AREA DEGLI ISTRUTTORI (ex CATEGORIA C – POSIZIONE ECONOMICA C1) PER I COMUNI DI INTROBIO (L",
-"figura": "AGENTE DI POLIZIA LOCALE - AREA DEGLI ISTRUTTORI (EX C1)",
-"ente": "Provincia di Lecco",
-"posti": 1,
-"scade": "2026-12-14",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=be27137510a34e8ab96c6bbc9efb1c5d",
-"struttura_letta": {}
-},
-{
 "id": "2e6a7a12cae74be694eaf32bbe2a76ba",
 "profilo": "personale-tecnico-amministrativo-universita",
 "titolo": "Concorso pubblico, per esami, per la copertura di n. 1 posto riservato esclusivamente agli appartenenti alle categorie protette di cui all’art.18, comma 2 , della Legge 12 marzo 1999 n. 68 e categorie equiparate, Area dei Collaboratori, Settore professionale amministrativo, con rapporto di lavoro a ",
@@ -7196,22 +7502,6 @@
 }
 },
 {
-"id": "19012754b2ea43669cdf7c420238f55b",
-"profilo": "agente-di-polizia-locale",
-"titolo": "INDIZIONE SELEZIONE PER SOLI ESAMI PER LA COPERTURA, DI N. 1 POSTO DI AGENTE DI POLIZIA LOCALE AREA DEGLI ISTRUTTORI (EX CATEGORIA C) DA DESTINARSI ALL'AREA POLIZIA LOCALE. RISERVA A FAVORE DEI VOLONTARI DELLE FF. AA.",
-"figura": "Agente di Polizia locale",
-"ente": "Comune di Ponte Nossa",
-"posti": 1,
-"scade": "2026-12-14",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=19012754b2ea43669cdf7c420238f55b",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Sono ammessi alla prova orale i candidati che abbiano riportato nella prova scritta una votazione di almeno 21/30"
-}
-}
-},
-{
 "id": "eb2b61db84e044dfafba9aeac1bec9aa",
 "profilo": "collaboratore-amministrativo",
 "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) CONCORSO PUBBLICO PER 1 INCARICO A TEMPO DETERMINATO, COLLABORATORE PROFESSIONALE DI RICERCA SANITARIA, TRE ANNI, EVENTUALMENTE PROROGABILI, BANDO FIS 3 “DEFINING THE FUNCTIONAL ROLES OF THE SH2-CONTAINING INOSITOL 5-PHOSPHATASE PARALOGS IN IPSC DERIVED MICROG",
@@ -7221,26 +7511,6 @@
 "scade": "2026-12-14",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=eb2b61db84e044dfafba9aeac1bec9aa",
 "struttura_letta": {}
-},
-{
-"id": "4383ed3c94f64723a12017dd88b2c16e",
-"profilo": "istruttore-amministrativo-contabile",
-"titolo": "Concorso pubblico, per esami, per la copertura di n. 1 posto a tempo pieno e indeterminato, per 36 ore settimanali, nell’Area degli Istruttori, profilo professionale Istruttore amministrativo-contabile, da assegnare al Settore Finanziario-Tributi del Comune di Santa Domenica Talao",
-"figura": "Istruttore Amministrativo-Contabile",
-"ente": "Comune di Santa Domenica Talao",
-"posti": 1,
-"scade": "2026-12-14",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4383ed3c94f64723a12017dd88b2c16e",
-"struttura_letta": {
-"quesiti": {
-"valore": 30,
-"frase": "30 domande a risposta multipla sulle materie di concorso; - quesiti a risposta aperta o sintetica"
-},
-"soglia30": {
-"valore": 21,
-"frase": "Conseguiranno l'ammissione alla prova orale i candidati che abbiano riportato nella prova scritta la votazione minima di almeno 21/30 in ciascuna di esse"
-}
-}
 },
 {
 "id": "0fd2547b95924b39a48b9331d5c581fc",
@@ -7262,60 +7532,6 @@
 "posti": 1,
 "scade": "2026-12-14",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7cab89d5a04f4de082d4fe77dbc8bf83",
-"struttura_letta": {}
-},
-{
-"id": "fa91c1f874c443398ab6ac2a125ade2c",
-"profilo": "istruttore-direttivo-tecnico",
-"titolo": "Comune di Pollena Trocchia - Bando di concorso pubblico per esami per la copertura di n.1 posto a tempo indeterminato e part-time al 50% di Istruttore Direttivo Tecnico, Area Funzionari e dell’elevata qualificazione (ex cat. D), da assegnare al III° Settore Lavori Pubblici – Urbanistica – Ambiente",
-"figura": "Istruttore Direttivo Tecnico",
-"ente": "Comune di Pollena Trocchia",
-"posti": 1,
-"scade": "2026-12-13",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fa91c1f874c443398ab6ac2a125ade2c",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Le prove d’esame si intendono superate se il candidato ottiene, in ciascuna delle prove previste, un punteggio non inferiore a 21/30"
-}
-}
-},
-{
-"id": "75eeff647e3840148b251bfae76504b2",
-"profilo": "istruttore-direttivo-contabile",
-"titolo": "Comune di Pollena Trocchia - Bando di concorso pubblico per titoli ed esami per la copertura di n.1 posto a tempo indeterminato e part-time al 50% di Istruttore Direttivo Contabile, Area Funzionari e dell’Elevata Qualificazione (ex cat. D), da assegnare al I° Settore Amministrativo Socio Culturale –",
-"figura": "Istruttore Direttivo Contabile",
-"ente": "Comune di Pollena Trocchia",
-"posti": 1,
-"scade": "2026-12-13",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=75eeff647e3840148b251bfae76504b2",
-"struttura_letta": {}
-},
-{
-"id": "82f832d4c69949f6bb48626f4ac8a4c2",
-"profilo": "istruttore-amministrativo-contabile",
-"titolo": "Comunità Montana Parco Alto Garda Bresciano - Bando di concorso pubblico per esami per la copertura, a tempo indeterminato e pieno (36 ore settimanali), di un posto di istruttore amministrativo-contabile (Area degli istruttori), presso l’Area economico-finanziaria",
-"figura": "istruttore amministrativo contabile",
-"ente": "Comunita' Montana Parco Alto Garda Bresciano",
-"posti": 1,
-"scade": "2026-12-14",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=82f832d4c69949f6bb48626f4ac8a4c2",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Il superamento delle prove d'esame è subordinato al raggiungimento di una valutazione di idoneità di almeno 21/30 in ciascuna prova"
-}
-}
-},
-{
-"id": "05505ea83d3543fc8acfccf59cd10ee7",
-"profilo": "istruttore-informatico",
-"titolo": "Università di Pisa - selezione pubblica, per esami, per il reclutamento a tempo indeterminato di n. 1 unità di personale da inquadrare nell’Area dei Collaboratori, settore tecnico, scientifico, tecnologico, informatico e dei servizi generali per le esigenze del Sistema Museale di Ateneo",
-"figura": "Area dei Collaboratori - settore tecnico, scientifico, tecnologico, informatico e dei servizi generali",
-"ente": "Universita' di Pisa",
-"posti": 1,
-"scade": "2026-12-14",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=05505ea83d3543fc8acfccf59cd10ee7",
 "struttura_letta": {}
 },
 {
@@ -7362,38 +7578,6 @@
 "struttura_letta": {}
 },
 {
-"id": "533241ef5bd146ad8d4347348343f0f7",
-"profilo": "collaboratore-amministrativo",
-"titolo": "Selezione pubblica, per esami, per il reclutamento di n. 1 unità di personale a tempo determinato, da inquadrare nell’Area dei Collaboratori – settore amministrativo – per le esigenze dell’Area Ricerca e Finanziamenti della SISSA, posto prioritariamente riservato ai soggetti di cui all’art. 1 della ",
-"figura": "Area dei Collaboratori",
-"ente": "Scuola Internazionale Superiore di Studi Avanzati",
-"posti": 1,
-"scade": "2026-12-14",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=533241ef5bd146ad8d4347348343f0f7",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Saranno ammessi a sostenere la prova orale i candidati che raggiungeranno la valutazione di almeno 21/30 (o equivalente) nella prova scritta"
-}
-}
-},
-{
-"id": "65d541c01124456982643084e646f1ad",
-"profilo": "personale-tecnico-amministrativo-universita",
-"titolo": "Concorso pubblico, per titoli ed esami, per il reclutamento di n. 1 unità di personale tecnico amministrativo dell’Area dei Funzionari - settore tecnico-informatico - prioritariamente riservato alle categorie ex D.Lgs. 6.3.2017, n. 40 (ex civilisti) - a tempo indeterminato, con orario di lavoro a te",
-"figura": "Funzionario - sistemi informativi",
-"ente": "Universita' degli Studi di Pavia",
-"posti": 1,
-"scade": "2026-12-14",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=65d541c01124456982643084e646f1ad",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "MODALITÀ DI RIPARTIZIONE DEI PUNTEGGI DELLE SINGOLE PROVE Le prove si intendono superate se il candidato consegue, in ciascuna di esse, un punteggio di almeno 21/30 o equivalente"
-}
-}
-},
-{
 "id": "c51f4eb7bd7a47eb9bb276a4a8458019",
 "profilo": "operatore-esperto-ex-cat-b",
 "titolo": "COMUNE DI SANTA MARIA LA LONGA",
@@ -7402,17 +7586,6 @@
 "posti": 1,
 "scade": "2026-12-14",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c51f4eb7bd7a47eb9bb276a4a8458019",
-"struttura_letta": {}
-},
-{
-"id": "ea634b0fefad4f7fa63edb64f3de5719",
-"profilo": "istruttore-amministrativo",
-"titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 1 POSTO DI ISTRUTTORE AMMINISTRATIVO, AREA CONTRATTUALE ISTRUTTORI, A TEMPO INDETERMINATO E A TEMPO PIENO DA DESTINARE AL SETTORE POLIZIA LOCALE",
-"figura": "ISTRUTTORE AMMINISTRATIVO",
-"ente": "Unione Dei Comuni I Fontanili",
-"posti": 1,
-"scade": "2026-12-14",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ea634b0fefad4f7fa63edb64f3de5719",
 "struttura_letta": {}
 },
 {

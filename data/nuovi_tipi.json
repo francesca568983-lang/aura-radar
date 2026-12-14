@@ -1,5 +1,62 @@
 [
  {
+  "gruppo": "ALTRO",
+  "bandi": 23,
+  "posti": 307,
+  "esempi": [
+   {
+    "id": "184cdf0260db4b9abb2fa574c7f5de5b",
+    "profilo": null,
+    "titolo": "Comune di Bergamo - Concorso per l'assunzione di n. 1 unità di personale con profilo professionale di \"CONSERVATORE\"",
+    "figura": "Conservatore - Area dei Funzionari ed EQ",
+    "ente": "Comune di Bergamo - SERVIZIO RISORSE UMANE",
+    "posti": 1,
+    "scade": "2027-01-13",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=184cdf0260db4b9abb2fa574c7f5de5b"
+   },
+   {
+    "id": "54dc5acbc5fc4b99bb2e8d9a6a9cab13",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE DI N. 1 UNITA’ DI PERSONALE AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE AI SENSI DEL CCNL COMPARTO FUNZIONI LOCALI DEL 16/11/2022, PROFILO PROFESSIONALE DI FARMACISTA A TEMPO INDETERMINATO – TEMPO PIENO PRESSO IL DIPARTIMENTO RISORSE FINANZIARIE E P",
+    "figura": "farmacista",
+    "ente": "Comune di Verbania",
+    "posti": 1,
+    "scade": "2027-01-13",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=54dc5acbc5fc4b99bb2e8d9a6a9cab13"
+   },
+   {
+    "id": "04654b17f50a420da13e8f37186f517e",
+    "profilo": null,
+    "titolo": "Accademia Esercito 2027",
+    "figura": "Ufficiali",
+    "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
+    "posti": 170,
+    "scade": "2027-01-12",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=04654b17f50a420da13e8f37186f517e"
+   },
+   {
+    "id": "a463ae4f8aa04ddeb44ae731e817f176",
+    "profilo": null,
+    "titolo": "Autorità di sistema del mar Tirreno settentrionale",
+    "figura": "3° livello professionale -CCNL dei porti",
+    "ente": "Autorita' di Sistema Portuale del Mar Tirreno Settentrionale",
+    "posti": 2,
+    "scade": "2027-01-14",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a463ae4f8aa04ddeb44ae731e817f176"
+   },
+   {
+    "id": "a9f89f7f9b9d43ce953399d1afc031fb",
+    "profilo": null,
+    "titolo": "AVVISO DI SELEZIONE PUBBLICA, PER ESAMI E COLLOQUIO, PER L'ASSUNZIONE A TEMPO DETERMINATO (ANNI 1) E A TEMPO PIENO DI N. 1 UNITÀ CON PROFILO PROFESSIONALE DI \"AUSILIARIO DEL TRAFFICO\" – AREA DEGLI OPERATORI ESPERTI (EX CAT. B, POS. ECON. B1)",
+    "figura": "AUSILIARIO DEL TRAFFICO",
+    "ente": "Comune di Poggio Mirteto",
+    "posti": 1,
+    "scade": "2026-12-25",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a9f89f7f9b9d43ce953399d1afc031fb"
+   }
+  ]
+ },
+ {
   "gruppo": "docente di religione (IRC)",
   "bandi": 2,
   "posti": 207,
@@ -27,67 +84,20 @@
   ]
  },
  {
-  "gruppo": "ALTRO",
-  "bandi": 20,
-  "posti": 135,
-  "esempi": [
-   {
-    "id": "a9f89f7f9b9d43ce953399d1afc031fb",
-    "profilo": null,
-    "titolo": "AVVISO DI SELEZIONE PUBBLICA, PER ESAMI E COLLOQUIO, PER L'ASSUNZIONE A TEMPO DETERMINATO (ANNI 1) E A TEMPO PIENO DI N. 1 UNITÀ CON PROFILO PROFESSIONALE DI \"AUSILIARIO DEL TRAFFICO\" – AREA DEGLI OPERATORI ESPERTI (EX CAT. B, POS. ECON. B1)",
-    "figura": "AUSILIARIO DEL TRAFFICO",
-    "ente": "Comune di Poggio Mirteto",
-    "posti": 1,
-    "scade": "2026-12-25",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a9f89f7f9b9d43ce953399d1afc031fb"
-   },
-   {
-    "id": "b16bfea1510f462b85c55b19971ba9d3",
-    "profilo": null,
-    "titolo": "Concorso per n° 1 posto di istruttore vigili urbani",
-    "figura": "Vigile Urbano",
-    "ente": "Comune di Camposano",
-    "posti": 1,
-    "scade": "2027-01-06",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b16bfea1510f462b85c55b19971ba9d3"
-   },
-   {
-    "id": "b0195f355c2d4f79be714ab75629ae82",
-    "profilo": null,
-    "titolo": "Politecnico di Milano - Avviso di selezione pubblica per 1 Facility Manager",
-    "figura": "Facility Manager",
-    "ente": "Politecnico di Milano",
-    "posti": 1,
-    "scade": "2026-12-22",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b0195f355c2d4f79be714ab75629ae82"
-   },
-   {
-    "id": "bc5fe4e7b2a84e2b9b039fb8a6ab20c6",
-    "profilo": null,
-    "titolo": "BANDO DI CONCORSO PUBBLICO DI N. 4 LICENZE TAXI NEL COMUNE DI CARLOFORTE",
-    "figura": "Licenze per l'esercizio del servizio di autopubblica da piazza (taxi)",
-    "ente": "Comune di Carloforte",
-    "posti": 4,
-    "scade": "2027-01-10",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bc5fe4e7b2a84e2b9b039fb8a6ab20c6"
-   },
-   {
-    "id": "aea7ee5a98e4475c9d18126115883141",
-    "profilo": null,
-    "titolo": "COMUNE DI PESCASSEROLI (AQ) - SELEZIONE PER TITOLI ED ESAMI DI N. 2 AUSILIARI DEL TRAFFICO A TEMPO DETERMINATO",
-    "figura": "AUSILIARIO",
-    "ente": "Comune di Pescasseroli",
-    "posti": 2,
-    "scade": "2026-12-13",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=aea7ee5a98e4475c9d18126115883141"
-   }
-  ]
- },
- {
   "gruppo": "ricercatore / borsista / incarichi di ricerca",
-  "bandi": 19,
-  "posti": 51,
+  "bandi": 20,
+  "posti": 52,
   "esempi": [
+   {
+    "id": "962671de49984a18a3ee27a39a9e5b7f",
+    "profilo": null,
+    "titolo": "Concorso pubblico, per titoli ed esami, per n. 1 posto per Funzionari, settore amministrativo-gestionale, con rapporto di lavoro subordinato a tempo determinato e a tempo pieno, profilo Project Manager per le esigenze della Direzione Ricerca, Terza Missione e Internazionalizzazione - Progetto “Patto",
+    "figura": "Project Manager",
+    "ente": "Universita' degli Studi di Bari Aldo Moro",
+    "posti": 1,
+    "scade": "2026-12-29",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=962671de49984a18a3ee27a39a9e5b7f"
+   },
    {
     "id": "dd9e65c116e54a8eb80435e6676f194a",
     "profilo": null,
@@ -127,33 +137,23 @@
     "posti": 4,
     "scade": "2026-12-30",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=37a0ceebe21b4e9f8508d52d8aef2c23"
-   },
-   {
-    "id": "8820e7d3f4d64f2ab42f5e67a37fbcdc",
-    "profilo": null,
-    "titolo": "BANDO CNR N. 367.646 RIC",
-    "figura": "Ricercatore III livello professionale",
-    "ente": "Consiglio Nazionale delle Ricerche - CNR",
-    "posti": 6,
-    "scade": "2026-12-30",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8820e7d3f4d64f2ab42f5e67a37fbcdc"
    }
   ]
  },
  {
   "gruppo": "docente universitario/AFAM",
-  "bandi": 28,
-  "posti": 29,
+  "bandi": 26,
+  "posti": 27,
   "esempi": [
    {
-    "id": "d749ec8c118048ee880f1e2dfb7e211f",
+    "id": "9a3cf27e587a4e19b2e6748d448ea581",
     "profilo": null,
-    "titolo": "BANDO PER IL RECLUTAMENTO A TEMPO DETERMINATO DI ACCOMPAGNATORI AL PIANOFORTE (ambito jazz/pop)",
-    "figura": "Accompagnatore al pianoforte, ambito jazz/pop",
-    "ente": "Conservatorio di Monopoli Nino Rota",
+    "titolo": "PROCEDURA SELETTIVO/COMPARATIVA PUBBLICA, PER TITOLI ED ESAMI, PER IL RECLUTAMENTO A TEMPO INDETERMINATO DI N. 1 DOCENTE DI PRIMA FASCIA, PROFILO DISCIPLINARE VIOLA, SAD AFAM005 (EX CODI/05) SU CATTEDRA A TEMPO DEFINITO, PRESSO IL CONSERVATORIO DI MUSICA DI MODENA E CARPI",
+    "figura": "Reclutamento a tempo indeterminato di n. 1 docente di prima fascia, profilo disciplinare Viola, SAD AFAM005 (ex CODI/05) su cattedra a tempo definito",
+    "ente": "Istituto Superiore di Studi Musicali O.Vecchi - A.Tonelli",
     "posti": 1,
-    "scade": "2026-12-14",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d749ec8c118048ee880f1e2dfb7e211f"
+    "scade": "2027-01-13",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9a3cf27e587a4e19b2e6748d448ea581"
    },
    {
     "id": "7dccec8699b74f95bb78089e489b461e",
@@ -246,9 +246,19 @@
  },
  {
   "gruppo": "cuoco / conducente / animatore",
-  "bandi": 4,
-  "posti": 8,
+  "bandi": 5,
+  "posti": 9,
   "esempi": [
+   {
+    "id": "d797e81282414357a7fc1da2e48697e5",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI “CUOCO” (CATEGORIA B - POSIZIONE ECONOMICA B1) NELLE CUCINE DEI NIDI E DELLE SCUOLE DELL’INFANZIA del Comune di Pordenone",
+    "figura": "cuoco",
+    "ente": "Comune di Pordenone",
+    "posti": 1,
+    "scade": "2027-01-13",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d797e81282414357a7fc1da2e48697e5"
+   },
    {
     "id": "e2fc2345c5bb45ba827bbc29ddb3cb96",
     "profilo": null,
