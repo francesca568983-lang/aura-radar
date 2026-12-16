@@ -1,9 +1,49 @@
 [
  {
   "gruppo": "ALTRO",
-  "bandi": 23,
-  "posti": 307,
+  "bandi": 24,
+  "posti": 309,
   "esempi": [
+   {
+    "id": "10f4c95359064d268ca149ac8c5e105d",
+    "profilo": null,
+    "titolo": "Comune di Livorno - Concorso per n. 1 ISTRUTTORE DI VIGILANZA, Area degli Istruttori",
+    "figura": "Vigilanza",
+    "ente": "Comune di Livorno",
+    "posti": 1,
+    "scade": "2027-01-14",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=10f4c95359064d268ca149ac8c5e105d"
+   },
+   {
+    "id": "e8e1fcb851f7492da871a979f68ed606",
+    "profilo": null,
+    "titolo": "Concorso pubblico per esami per la copertura di n. 1 posto a tempo pieno e indeterminato – AREA DeI FUNZIONARI ED ELEVATA QUALIFICAZIONE – VICE COMMISSARIO (C-1D-VICECOMM-PL)",
+    "figura": "Vice Commissario Polizia Locale",
+    "ente": "Comune di Busto Arsizio",
+    "posti": 1,
+    "scade": "2027-01-14",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e8e1fcb851f7492da871a979f68ed606"
+   },
+   {
+    "id": "8da65d083a6f49869e697fba9950fcd6",
+    "profilo": null,
+    "titolo": "COMUNE DI CAPOLONA - CONCORSO PUBBLICO PER SOLI ESAMI PER L'ASSUNZIONE DI N. 1 TECNICO DEI SERVIZI DI VIGILANZA (AGENTE DI POLIZIA LOCALE) - AREA DEGLI ISTRUTTORI A TEMPO PIENO E INDETERMINATO",
+    "figura": "vigilanza",
+    "ente": "Comune di Capolona",
+    "posti": 1,
+    "scade": "2027-01-14",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8da65d083a6f49869e697fba9950fcd6"
+   },
+   {
+    "id": "d550faa44d9e43699cb716367d037469",
+    "profilo": null,
+    "titolo": "BANDO DI CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'AMMISSIONE AL CORSO DI DOTTORATO DI RICERCA AFAM IN \"RICERCA ARTISTICA, PROCESSI COGNITIVI ED ECOLOGIA CULTURALE DEL TERRITORIO\" (XLII CICLO – A.A. 2026/2027 – CODICE CORSO MUR: DOT26JKYSJ)",
+    "figura": "dottorandi di ricerca (di cui 2 con borsa e 1 senza borsa)",
+    "ente": "Accademia di Belle Arti di Bari",
+    "posti": 3,
+    "scade": "2027-01-14",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d550faa44d9e43699cb716367d037469"
+   },
    {
     "id": "184cdf0260db4b9abb2fa574c7f5de5b",
     "profilo": null,
@@ -13,46 +53,6 @@
     "posti": 1,
     "scade": "2027-01-13",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=184cdf0260db4b9abb2fa574c7f5de5b"
-   },
-   {
-    "id": "54dc5acbc5fc4b99bb2e8d9a6a9cab13",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE DI N. 1 UNITA’ DI PERSONALE AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE AI SENSI DEL CCNL COMPARTO FUNZIONI LOCALI DEL 16/11/2022, PROFILO PROFESSIONALE DI FARMACISTA A TEMPO INDETERMINATO – TEMPO PIENO PRESSO IL DIPARTIMENTO RISORSE FINANZIARIE E P",
-    "figura": "farmacista",
-    "ente": "Comune di Verbania",
-    "posti": 1,
-    "scade": "2027-01-13",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=54dc5acbc5fc4b99bb2e8d9a6a9cab13"
-   },
-   {
-    "id": "04654b17f50a420da13e8f37186f517e",
-    "profilo": null,
-    "titolo": "Accademia Esercito 2027",
-    "figura": "Ufficiali",
-    "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
-    "posti": 170,
-    "scade": "2027-01-12",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=04654b17f50a420da13e8f37186f517e"
-   },
-   {
-    "id": "a463ae4f8aa04ddeb44ae731e817f176",
-    "profilo": null,
-    "titolo": "Autorità di sistema del mar Tirreno settentrionale",
-    "figura": "3° livello professionale -CCNL dei porti",
-    "ente": "Autorita' di Sistema Portuale del Mar Tirreno Settentrionale",
-    "posti": 2,
-    "scade": "2027-01-14",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a463ae4f8aa04ddeb44ae731e817f176"
-   },
-   {
-    "id": "a9f89f7f9b9d43ce953399d1afc031fb",
-    "profilo": null,
-    "titolo": "AVVISO DI SELEZIONE PUBBLICA, PER ESAMI E COLLOQUIO, PER L'ASSUNZIONE A TEMPO DETERMINATO (ANNI 1) E A TEMPO PIENO DI N. 1 UNITÀ CON PROFILO PROFESSIONALE DI \"AUSILIARIO DEL TRAFFICO\" – AREA DEGLI OPERATORI ESPERTI (EX CAT. B, POS. ECON. B1)",
-    "figura": "AUSILIARIO DEL TRAFFICO",
-    "ente": "Comune di Poggio Mirteto",
-    "posti": 1,
-    "scade": "2026-12-25",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a9f89f7f9b9d43ce953399d1afc031fb"
    }
   ]
  },
@@ -85,8 +85,8 @@
  },
  {
   "gruppo": "ricercatore / borsista / incarichi di ricerca",
-  "bandi": 20,
-  "posti": 52,
+  "bandi": 18,
+  "posti": 50,
   "esempi": [
    {
     "id": "962671de49984a18a3ee27a39a9e5b7f",
@@ -142,8 +142,8 @@
  },
  {
   "gruppo": "docente universitario/AFAM",
-  "bandi": 26,
-  "posti": 27,
+  "bandi": 25,
+  "posti": 26,
   "esempi": [
    {
     "id": "9a3cf27e587a4e19b2e6748d448ea581",
@@ -303,9 +303,19 @@
  },
  {
   "gruppo": "dirigente tecnico / altri dirigenti",
-  "bandi": 6,
-  "posti": 6,
+  "bandi": 5,
+  "posti": 5,
   "esempi": [
+   {
+    "id": "6f14e09198884a3a99f84e0bb51e3813",
+    "profilo": null,
+    "titolo": "AVVISO PUBBLICO DI SELEZIONE PER TITOLI ED ESAMI PER L’ASSUNZIONE DI N. 1 DIRIGENTE A TEMPO PIENO E INDETERMINATO da assegnare al Settore Programmazione territoriale dell’Unione dei Comuni Valli e Delizie",
+    "figura": "DIRIGENTE",
+    "ente": "Unione Dei Comuni Valli e Delizie",
+    "posti": 1,
+    "scade": "2027-01-14",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6f14e09198884a3a99f84e0bb51e3813"
+   },
    {
     "id": "00099512be994e9c8f3a29b6501a8f9d",
     "profilo": null,
@@ -313,7 +323,7 @@
     "figura": "Direttore di Ragioneria (EQ)",
     "ente": "Politecnico delle Arti di Bergamo \"Gaetano Donizetti - Giacomo Carrara\"",
     "posti": 1,
-    "scade": "2027-01-04",
+    "scade": "2027-01-10",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=00099512be994e9c8f3a29b6501a8f9d"
    },
    {
@@ -345,16 +355,6 @@
     "posti": 1,
     "scade": "2026-12-28",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6bcf4dca546f40e9b8519fc81acd6806"
-   },
-   {
-    "id": "47d05c78f9ce478e83bc7c504308fe8e",
-    "profilo": null,
-    "titolo": "Comune di Bergamo - Concorso pubblico, per titoli ed esami, per n. 1 unità di personale con profilo professionale di \"Dirigente\" – Ambito dei Servizi Tecnici - Tempo pieno e indeterminato",
-    "figura": "Dirigente",
-    "ente": "Comune di Bergamo - SERVIZIO RISORSE UMANE",
-    "posti": 1,
-    "scade": "2026-12-14",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=47d05c78f9ce478e83bc7c504308fe8e"
    }
   ]
  },
@@ -363,6 +363,16 @@
   "bandi": 3,
   "posti": 3,
   "esempi": [
+   {
+    "id": "500671da3fe4489ea542a1378312b1dd",
+    "profilo": null,
+    "titolo": "SELEZIONE PER L'ASSUNZIONE DI N. 1 UNITA' DI TECNOLOGO DI SECONDO LIVELLO (CON INQUADRAMENTO STIPENDIALE DI CUI ALLA EX CATEGORIA D, POSIZIONE ECONOMICA D5), CON CONTRATTO DI LAVORO A TEMPO DETERMINATO (DURATA 3 ANNI), CON ORARIO DI LAVORO A TEMPO PIENO – DIPARTIMENTO DI SCIENZE MEDICHE – Progetto: ",
+    "figura": "TECNOLOGO DI SECONDO LIVELLO, EX CATEGORIA D, POSIZIONE ECONOMICA D5",
+    "ente": "Universita' degli Studi di Torino",
+    "posti": 1,
+    "scade": "2027-01-14",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=500671da3fe4489ea542a1378312b1dd"
+   },
    {
     "id": "b1ab3ac6044043e899ec374db6051795",
     "profilo": null,
@@ -382,16 +392,33 @@
     "posti": 1,
     "scade": "2026-12-16",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=babd070f561149f587c0a57436b3c952"
+   }
+  ]
+ },
+ {
+  "gruppo": "funzionario scientifico-tecnologico",
+  "bandi": 2,
+  "posti": 2,
+  "esempi": [
+   {
+    "id": "2310a81e176f46ad854491739e15f535",
+    "profilo": null,
+    "titolo": "Selezione Area delle Elevate Professionalità – Settore scientifico-tecnologico – Tempo determinato – Istituto di BioRobotica – Scuola Superiore Sant'Anna di Pisa",
+    "figura": "Elevata Professionalità - Settore scientifico-tecnologico",
+    "ente": "SCUOLA SUP. STUDI UNIV. E PERFEZIONAMENTO 'S.ANNA'",
+    "posti": 1,
+    "scade": "2027-01-28",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2310a81e176f46ad854491739e15f535"
    },
    {
-    "id": "b877f23b63fb4b54b97861a07c780bf6",
+    "id": "d33a5bcbef1e4a7381042dcd6def5f75",
     "profilo": null,
-    "titolo": "Selezione pubblica, per titoli ed esami, per n. 1 Tecnologo di I livello, con contratto di lavoro a tempo determinato e pieno, della durata di 18 mesi, da assegnare al Dipartimento di Biologia, nell’ambito degli accordi con la Regione Toscana relativi ai progetti “NATura Network Toscana” - NAT.NE.T ",
-    "figura": "Tecnologo",
-    "ente": "Universita' degli Studi di Firenze",
+    "titolo": "Selezione Area dei Funzionari – Settore scientifico-tecnologico – Tempo determinato – Istituto di Management – Scuola Superiore Sant'Anna di Pisa",
+    "figura": "Funzionario scientifico-tecnologico",
+    "ente": "SCUOLA SUP. STUDI UNIV. E PERFEZIONAMENTO 'S.ANNA'",
     "posti": 1,
-    "scade": "2026-12-15",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b877f23b63fb4b54b97861a07c780bf6"
+    "scade": "2027-01-14",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d33a5bcbef1e4a7381042dcd6def5f75"
    }
   ]
  },
@@ -409,23 +436,6 @@
     "posti": 1,
     "scade": "2027-01-02",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=baccab1bf3264981b397c0313fb96ce2"
-   }
-  ]
- },
- {
-  "gruppo": "funzionario scientifico-tecnologico",
-  "bandi": 1,
-  "posti": 1,
-  "esempi": [
-   {
-    "id": "d33a5bcbef1e4a7381042dcd6def5f75",
-    "profilo": null,
-    "titolo": "Selezione Area dei Funzionari – Settore scientifico-tecnologico – Tempo determinato – Istituto di Management – Scuola Superiore Sant'Anna di Pisa",
-    "figura": "Funzionario scientifico-tecnologico",
-    "ente": "SCUOLA SUP. STUDI UNIV. E PERFEZIONAMENTO 'S.ANNA'",
-    "posti": 1,
-    "scade": "2027-01-14",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d33a5bcbef1e4a7381042dcd6def5f75"
    }
   ]
  }
