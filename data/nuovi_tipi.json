@@ -1,8 +1,8 @@
 [
  {
   "gruppo": "ALTRO",
-  "bandi": 24,
-  "posti": 309,
+  "bandi": 23,
+  "posti": 306,
   "esempi": [
    {
     "id": "10f4c95359064d268ca149ac8c5e105d",
@@ -85,9 +85,19 @@
  },
  {
   "gruppo": "ricercatore / borsista / incarichi di ricerca",
-  "bandi": 18,
-  "posti": 50,
+  "bandi": 19,
+  "posti": 51,
   "esempi": [
+   {
+    "id": "d494d0087e0246f9a9662191efad4a72",
+    "profilo": null,
+    "titolo": "Concorso pubblico per titoli ed esame riservato esclusivamente ai soggetti appartenenti alle categorie protette di cui all’art. 1 della L.68/99, per il reclutamento di 1 Collaboratore Tecnico degli Enti di Ricerca CTER- VI Liv. a tempo indeterminato Cod: 2026INAFCTER-OCA-Legge68art1-007",
+    "figura": "Ricercatore III liv",
+    "ente": "Istituto Nazionale di Astrofisica - INAF",
+    "posti": 1,
+    "scade": "2027-01-15",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d494d0087e0246f9a9662191efad4a72"
+   },
    {
     "id": "962671de49984a18a3ee27a39a9e5b7f",
     "profilo": null,
@@ -127,23 +137,13 @@
     "posti": 3,
     "scade": "2026-12-30",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f3cd9ae269a412cabce95564da248c3"
-   },
-   {
-    "id": "37a0ceebe21b4e9f8508d52d8aef2c23",
-    "profilo": null,
-    "titolo": "BANDO CNR N. 367.645 RIC",
-    "figura": "Ricercatore III livello professionale",
-    "ente": "Consiglio Nazionale delle Ricerche - CNR",
-    "posti": 4,
-    "scade": "2026-12-30",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=37a0ceebe21b4e9f8508d52d8aef2c23"
    }
   ]
  },
  {
   "gruppo": "docente universitario/AFAM",
-  "bandi": 25,
-  "posti": 26,
+  "bandi": 24,
+  "posti": 25,
   "esempi": [
    {
     "id": "9a3cf27e587a4e19b2e6748d448ea581",
