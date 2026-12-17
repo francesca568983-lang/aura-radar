@@ -431,6 +431,22 @@
 "struttura_letta": {}
 },
 {
+"id": "ad0d2bfbe87748a2bd7fd5e7b5b8eedd",
+"profilo": "dirigente-medico-parte-generale",
+"titolo": "Pubblico Concorso unificato, per titoli ed esami, per la copertura a tempo indeterminato di n. 42 posti di Dirigente Medico da assegnare alle Aziende del SSR – disciplin MEDICINA E CHIRURGIA D'ACCETTAZIONE E D'URGENZA– di cui n. 20 posti destinati al potenziamento delle sedi disagiate e delle unità ",
+"figura": "Dirigente Medico disciplina MEDICINA E CHIRURGIA D'ACCETTAZIONE E D'URGENZA",
+"ente": "AZIENDA REGIONALE DELLA SALUTE REGIONE SARDEGNA",
+"posti": 42,
+"scade": "2027-01-15",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ad0d2bfbe87748a2bd7fd5e7b5b8eedd",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "B) 80 PUNTI PER LE PROVED’ESAME: I punteggi per le prove d’esame sono così ripartiti: PROVE PUNTI (min/max) SCRITTA 21/30 PRATICA 21/30 ORALE 14/20 Ai sensi dell’art"
+}
+}
+},
+{
 "id": "9ed5f3b764f54391851a97bb05326dfd",
 "profilo": "docenti-secondaria-parte-generale",
 "titolo": "USR SARDEGNA - DG 2939/2025 Classe A050 - Avviso integrativo - Ulteriore sessione prova pratica.",
@@ -563,6 +579,22 @@
 "struttura_letta": {}
 },
 {
+"id": "1c189184d98d4392b20f67e2da2b6b91",
+"profilo": "dirigente-medico-parte-generale",
+"titolo": "Pubblico Concorso unificato, per titoli ed esami, per la copertura a tempo indeterminato di n. 27 posti di Dirigente Medico da assegnare alle Aziende del SSR – disciplina PEDIATRIA– di cui n. 17 posti destinati al potenziamento delle sedi disagiate e delle unità operative carenti, nell'ambito del pi",
+"figura": "Dirigente Medico disciplina PEDIATRIA",
+"ente": "AZIENDA REGIONALE DELLA SALUTE REGIONE SARDEGNA",
+"posti": 27,
+"scade": "2027-01-15",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1c189184d98d4392b20f67e2da2b6b91",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "B) 80 PUNTI PER LE PROVED’ESAME: I punteggi per le prove d’esame sono così ripartiti: PROVE PUNTI (min/max) SCRITTA 21/30 PRATICA 21/30 ORALE 14/20 9 Ai sensi dell’art"
+}
+}
+},
+{
 "id": "eaa67bfbb46d46dfa296c64e797668b6",
 "profilo": "docenti-secondaria-parte-generale",
 "titolo": "D.D.G. 2939/2025 – Concorso secondaria – Classe di concorso B018",
@@ -585,6 +617,22 @@
 "struttura_letta": {}
 },
 {
+"id": "cdec74dddba2401db5a87dabd3689599",
+"profilo": "dirigente-medico-parte-generale",
+"titolo": "Pubblico Concorso unificato, per titoli ed esami, per la copertura a tempo indeterminato di n. 26 posti di Dirigente Medico da assegnare alle Aziende del SSR – disciplina PSICHIATRIA – di cui n. 6 posti destinati al potenziamento delle sedi disagiate e delle unità operative carenti, nell'ambito del ",
+"figura": "Dirigente Medico disciplina PSICHIATRIA",
+"ente": "AZIENDA REGIONALE DELLA SALUTE REGIONE SARDEGNA",
+"posti": 26,
+"scade": "2027-01-15",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=cdec74dddba2401db5a87dabd3689599",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "B) 80 PUNTI PER LE PROVED’ESAME: I punteggi per le prove d’esame sono così ripartiti: PROVE PUNTI (min/max) SCRITTA 21/30 PRATICA 21/30 ORALE 14/20 9 Ai sensi dell’art"
+}
+}
+},
+{
 "id": "db9b83b386984e568f7b962a15cb4ca1",
 "profilo": "docenti-secondaria-parte-generale",
 "titolo": "D.D.G. 2939/2025 – Concorso secondaria – Classe di concorso B015",
@@ -594,6 +642,22 @@
 "scade": "2027-01-26",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=db9b83b386984e568f7b962a15cb4ca1",
 "struttura_letta": {}
+},
+{
+"id": "a1271829f7484fd4a065ffc3b99ebdae",
+"profilo": "dirigente-medico-parte-generale",
+"titolo": "Pubblico Concorso unificato, per titoli ed esami, per la copertura a tempo indeterminato di n. 25 posti di Dirigente Medico da assegnare alle Aziende del SSR – disciplina ORTOPEDIA E TRAUMATOLOGIA – di cui n. 13 posti destinati al potenziamento delle sedi disagiate e delle unità operative carenti, n",
+"figura": "Dirigente Medico disciplina ORTOPEDIA E TRAUMATOLOGIA",
+"ente": "AZIENDA REGIONALE DELLA SALUTE REGIONE SARDEGNA",
+"posti": 25,
+"scade": "2027-01-15",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a1271829f7484fd4a065ffc3b99ebdae",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "B) 80 PUNTI PER LE PROVED’ESAME: I punteggi per le prove d’esame sono così ripartiti: PROVE PUNTI (min/max) SCRITTA 21/30 PRATICA 21/30 ORALE 14/20 9 Ai sensi dell’art"
+}
+}
 },
 {
 "id": "a4482895fd75423fa7eccecfb5c1758c",
@@ -651,22 +715,6 @@
 "struttura_letta": {}
 },
 {
-"id": "035812627e5144a6a338813d57fe8555",
-"profilo": "operaio-specializzato-operatore-tecnico",
-"titolo": "AVVISO PUBBLICO MEDIANTE PROCEDURA SELETTIVA PUBBLICA, per titoli ed esami, per l’assunzione complessiva di n. 20 operai con contratto a tempo pieno e indeterminato per lo svolgimento di attività, con qualifica di operaio idraulico-forestale 4° livello “operaio specializzato” - del “Contratto collet",
-"figura": "Operaio idraulici-forestale 4° livello (operaio specializzato)",
-"ente": "Agenzia Regionale Attivita Irrigue e Forestali",
-"posti": 20,
-"scade": "2026-12-16",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=035812627e5144a6a338813d57fe8555",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Il punteggio minimo previsto per il superamento della prova preselettiva è 21/30"
-}
-}
-},
-{
 "id": "c7d0d16ddd5540c3a76c0652d33e531d",
 "profilo": "assistente-sociale-enti-locali",
 "titolo": "Centrale Unica di Reclutamento - MonoPolis",
@@ -710,6 +758,22 @@
 }
 },
 {
+"id": "b4c80233ebd34c829ac3368ef7ee123f",
+"profilo": "dirigente-medico-parte-generale",
+"titolo": "Pubblico Concorso unificato, per titoli ed esami, per la copertura a tempo indeterminato di n. 18 posti di Dirigente Medico da assegnare alle Aziende del SSR – disciplina RADIODIAGNOSTICA – di cui n. 15 posti destinati al potenziamento delle sedi disagiate e delle unità operative carenti, nell'ambit",
+"figura": "Dirigente Medico disciplina Radiodiagnostica",
+"ente": "AZIENDA REGIONALE DELLA SALUTE REGIONE SARDEGNA",
+"posti": 18,
+"scade": "2027-01-15",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b4c80233ebd34c829ac3368ef7ee123f",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "B) 80 PUNTI PER LE PROVED’ESAME: I punteggi per le prove d’esame sono così ripartiti: PROVE PUNTI (min/max) SCRITTA 21/30 PRATICA 21/30 ORALE 14/20 9 Ai sensi dell’art"
+}
+}
+},
+{
 "id": "9cda315cdefe478d925e4319067aada8",
 "profilo": "tecnico-sanitario-di-radiologia-medica",
 "titolo": "AZIENDA OSPEDALIERA DI PERUGIA - PUBBLICO CONCORSO UNIFICATO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO DI N. 18 POSTI NEL PROFILO PROFESSIONALE DI TECNICO SANITARIO DI RADIOLOGIA MEDICA - RUOLO SANITARIO - AREA DEI PROFESSIONISTI DELLA SALUTE E DEI FUNZIONARI, DESTINATI AL FABBISO",
@@ -746,6 +810,22 @@
 "scade": "2027-02-04",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a4622408a61e426086ff8bccfe869717",
 "struttura_letta": {}
+},
+{
+"id": "700d51db48a546168667a1449a28b262",
+"profilo": "dirigente-medico-parte-generale",
+"titolo": "Pubblico Concorso unificato, per titoli ed esami, per la copertura a tempo indeterminato di n. 16 posti di Dirigente Medico da assegnare alle Aziende del SSR – disciplina ONCOLOGIA – di cui n. 9 posti destinati al potenziamento delle sedi disagiate e delle unità operative carenti, nell'ambito del pi",
+"figura": "Dirigente Medico disciplina ONCOLOGIA",
+"ente": "AZIENDA REGIONALE DELLA SALUTE REGIONE SARDEGNA",
+"posti": 16,
+"scade": "2027-01-15",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=700d51db48a546168667a1449a28b262",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "B) 80 PUNTI PER LE PROVED’ESAME: I punteggi per le prove d’esame sono così ripartiti: PROVE PUNTI (min/max) SCRITTA 21/30 PRATICA 21/30 ORALE 14/20 9 Ai sensi dell’art"
+}
+}
 },
 {
 "id": "9fae75b23d07472e96ee7058d94ef895",
@@ -871,6 +951,22 @@
 }
 },
 {
+"id": "39c5b0a9793c4ac9935788caa4d2570b",
+"profilo": "dirigente-medico-parte-generale",
+"titolo": "Pubblico Concorso unificato, per titoli ed esami, per la copertura a tempo indeterminato di n. 9 posti di Dirigente Medico da assegnare alle Aziende del SSR – disciplina OFTALMOLOGIA – di cui n. 6 posti destinati al potenziamento delle sedi disagiate e delle unità operative carenti, nell'ambito del ",
+"figura": "Dirigente Medico disciplina OFTALMOLOGIA",
+"ente": "AZIENDA REGIONALE DELLA SALUTE REGIONE SARDEGNA",
+"posti": 9,
+"scade": "2027-01-15",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=39c5b0a9793c4ac9935788caa4d2570b",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "B) 80 PUNTI PER LE PROVED’ESAME: I punteggi per le prove d’esame sono così ripartiti: PROVE PUNTI (min/max) SCRITTA 21/30 PRATICA 21/30 ORALE 14/20 9 Ai sensi dell’art"
+}
+}
+},
+{
 "id": "273076ec3fcb4709a036c9f4665b5a33",
 "profilo": "dirigente-medico-parte-generale",
 "titolo": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA - AZIENDA ZERO - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 9 POSTI DI DIRIGENTE MEDICO – AREA DELLA MEDICINA DIAGNOSTICA E DEI SERVIZI – DISCIPLINA DI FARMACOLOGIA E TOSSICOLOGIA CLINICA, DA",
@@ -902,22 +998,6 @@
 "scade": "2026-12-23",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5035ab1125254db2b2aa0bce5b890632",
 "struttura_letta": {}
-},
-{
-"id": "b45d809f48f14e718c3975a8e676e90b",
-"profilo": "funzionario-tecnico",
-"titolo": "Concorso pubblico unico, per esami, per l’assunzione a tempo pieno e indeterminato di n. 8 unità di personale nel profilo professionale di Funzionario Tecnico presso i comuni di Barlassina, Caponago, Cassago Brianza, Lentate sul Seveso, Lomagna, Muggiò, Usmate Velate e Varedo",
-"figura": "Funzionario tecnico - vari Comuni convenzionati",
-"ente": "Provincia di Monza e della Brianza",
-"posti": 8,
-"scade": "2026-12-17",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b45d809f48f14e718c3975a8e676e90b",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Il superamento della prova scritta è subordinato al raggiungimento di una valutazione di sufficienza espressa in termini numerici di almeno 21/30 (ventuno /trentesimi)"
-}
-}
 },
 {
 "id": "2fe796b07cfd490b927a59e87d949183",
@@ -963,18 +1043,18 @@
 "struttura_letta": {}
 },
 {
-"id": "cd85415c52da4a3aa1a7dd02ed88c543",
-"profilo": "istruttore-tecnico",
-"titolo": "Concorso pubblico unico, per esami, per l’assunzione a tempo pieno e indeterminato di n. 6 unità di personale nel profilo professionale di Istruttore Tecnico presso i comuni di Barlassina, Bernareggio, Lentate sul Seveso, Limbiate, Muggiò e Varedo",
-"figura": "Istruttore tecnico - vari Comuni convenzionati",
-"ente": "Provincia di Monza e della Brianza",
-"posti": 6,
-"scade": "2026-12-17",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=cd85415c52da4a3aa1a7dd02ed88c543",
+"id": "2fbce0e9035a4cce8a0ce5fede76cffc",
+"profilo": "funzionario-tecnico",
+"titolo": "CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 5 POSTI DI FUNZIONARIO TECNICO, INQUADRATI NELL’AREA DEI FUNZIONARI E DELLE ELEVATE QUALIFICAZIONI –",
+"figura": "Funzionario Tecnico - AREA DEI FUNZIONARI ed EQ",
+"ente": "Comune di Afragola",
+"posti": 5,
+"scade": "2027-01-16",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2fbce0e9035a4cce8a0ce5fede76cffc",
 "struttura_letta": {
 "soglia30": {
-"valore": 18,
-"frase": "Il superamento della prova scritta è subordinato al raggiungimento di una valutazione di sufficienza espressa in termini numerici di almeno 18/30 (diciotto /trentesimi)"
+"valore": 21,
+"frase": "Conseguono l’ammissione alla prova orale i candidati che abbiano riportato, nella prova scritta, una votazione di almeno 21/30"
 }
 }
 },
@@ -1103,6 +1183,22 @@
 }
 },
 {
+"id": "918cf9c1410b4935820c71252d6f3efe",
+"profilo": "dirigente-medico-parte-generale",
+"titolo": "Pubblico Concorso unificato, per titoli ed esami, per la copertura a tempo indeterminato di n. 4 posti di Dirigente Medico da assegnare alle Aziende del SSR – disciplina NEUROPSICHIATRIA INFANTILE – di cui n. 4 posti destinati al potenziamento delle sedi disagiate e delle unità operative carenti, ne",
+"figura": "Dirigente Medico disciplina NEUROPSICHIATRIA INFANTILE",
+"ente": "AZIENDA REGIONALE DELLA SALUTE REGIONE SARDEGNA",
+"posti": 4,
+"scade": "2027-01-15",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=918cf9c1410b4935820c71252d6f3efe",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "B) 80 PUNTI PER LE PROVED’ESAME: I punteggi per le prove d’esame sono così ripartiti: PROVE PUNTI (min/max) SCRITTA 21/30 PRATICA 21/30 ORALE 14/20 9 Ai sensi dell’art"
+}
+}
+},
+{
 "id": "f8ce2bee70d248738d266df76e625edd",
 "profilo": "operatore-esperto-ex-cat-b",
 "titolo": "BANDO DI CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L’ASSUNZIONE DI N. 4 OPERATORI ESPERTI – PRIFILO TECNICO -, DA ASSEGNARE AL III° SETTORE (TECNICO/MANUTENTIVO) CON CONTRATTO DI LAVORO A TEMPO DETERMINATO E PARZIALE",
@@ -1152,22 +1248,6 @@
 "struttura_letta": {}
 },
 {
-"id": "3e0cf3651f9e49dfbe780f89247ac64c",
-"profilo": "istruttore-tecnico",
-"titolo": "Concorso pubblico per titoli ed esami per il conferimento di n. 4 posti a tempo pieno e indeterminato di Istruttore Tecnico – Area degli Istruttori",
-"figura": "Istruttore tecnico",
-"ente": "Comune di Venezia",
-"posti": 4,
-"scade": "2026-12-17",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3e0cf3651f9e49dfbe780f89247ac64c",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "ca per ognuno degli ambiti oggetto del bando, alla quale accederanno i/le concorrenti che avranno riportato nella prova scritta una valutazione non inferiore a 21/30"
-}
-}
-},
-{
 "id": "1e3c0083559e4354996596b5a2f15153",
 "profilo": "operaio-specializzato-operatore-tecnico",
 "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 4 POSTI DI COLLABORATORE TECNICO (AREA DEGLI OPERATORI ESPERTI) A TEMPO PIENO E INDETERMINATO PRESSO IL SETTORE DELLE STRADE E DEI TRASPORTI DELLA PROVINCIA DI BRESCIA.",
@@ -1198,6 +1278,17 @@
 "posti": 4,
 "scade": "2026-12-31",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1e8e1a9bb368493f902cdcd7a49f7aed",
+"struttura_letta": {}
+},
+{
+"id": "c00a493abbb443309c139de05d77c267",
+"profilo": "operatore-esperto-ex-cat-b",
+"titolo": "Operatori esperti servizi tecnici",
+"figura": "OPERATORE ESPERTO SERVIZI TECNICI",
+"ente": "Comune di Camerota",
+"posti": 3,
+"scade": "2027-01-07",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c00a493abbb443309c139de05d77c267",
 "struttura_letta": {}
 },
 {
@@ -1247,17 +1338,6 @@
 "frase": "Per essere ammessi alla prova orale i candidati dovranno ottenere una votazione pari o superiore a 21/30 nella prova scritta"
 }
 }
-},
-{
-"id": "910fd3f2014141739ed90990f2b441ef",
-"profilo": "istruttore-direttivo-tecnico",
-"titolo": "Concorso pubblico per titoli ed esami per l’assunzione di n. 3 unità a tempo pieno e indeterminato – Area dei Funzionari e dell’Elevata Qualificazione – con il profilo professionale di Istruttore Direttivo Tecnico ambito lavori pubblici",
-"figura": "Istruttore Direttivo Tecnico",
-"ente": "Comune di Venezia",
-"posti": 3,
-"scade": "2026-12-17",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=910fd3f2014141739ed90990f2b441ef",
-"struttura_letta": {}
 },
 {
 "id": "87af2e89bed04709a7944385a0efed85",
@@ -1326,6 +1406,65 @@
 "soglia30": {
 "valore": 21,
 "frase": "La prova si intende superata con una votazione di almeno 21/30"
+}
+}
+},
+{
+"id": "7b454fb35bf249e38b949c8747e2db7f",
+"profilo": "istruttore-tecnico",
+"titolo": "CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 2 POSTI DI ISTRUTTORE TECNICO, INQUADRATI NELL’AREA DEGLI ISTRUTTORI",
+"figura": "Istruttore Tecnico",
+"ente": "Comune di Afragola",
+"posti": 2,
+"scade": "2027-01-16",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7b454fb35bf249e38b949c8747e2db7f",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "Conseguono l’ammissione alla prova orale i candidati che abbiano riportato, nella prova scritta, una votazione di almeno 21/30"
+}
+}
+},
+{
+"id": "e0ead499016747ce964a4068dc4ce809",
+"profilo": "infermiere",
+"titolo": "CONCORSO PUBBLICO PER SOLI ESAMI PER L’ASSUNZIONE DI N° 2 “INFERMIERI” A TEMPO PIENO ED INDETERMINATO – AREA FUNZIONARI, DI CUI UNO RISERVATO AI VOLONTARI DELLE FORZE ARMATE.",
+"figura": "INFERMIERE",
+"ente": "Centro servizi alla Persona CR Morelli Bugna",
+"posti": 2,
+"scade": "2027-01-20",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e0ead499016747ce964a4068dc4ce809",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "Ciascuna prova si intenderà superata solo se il candidato consegue una votazione di almeno 21/30"
+}
+}
+},
+{
+"id": "4865fc2d1fdc4b56b8c1e38d23956525",
+"profilo": "collaboratore-amministrativo",
+"titolo": "Concorso pubblico, per esami, per n. 2 posti a tempo indeterminato nell’Area dei Collaboratori, settore amministrativo, per le esigenze della Scuola Superiore Meridionale, di cui n. 1 posto riservato alle categorie di cui al d.lgs. 15 marzo 2010, n. 66, artt. 1014, comma 1, lett. a), e 678, comma 9(",
+"figura": "Area dei Collaboratori, settore amministrativo",
+"ente": "Scuola Superiore Meridionale",
+"posti": 2,
+"scade": "2027-01-05",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4865fc2d1fdc4b56b8c1e38d23956525",
+"struttura_letta": {}
+},
+{
+"id": "18fa94ba2e374190b4887159f3b554aa",
+"profilo": "funzionario-amministrativo-contabile",
+"titolo": "Bando di concorso per esami per la copertura a tempo pieno ed indeterminato di n. 2 posti con profilo professionale di “Funzionario Amministrativo Contabile\" Area dei Funzionari ed Elevata Qualificazione presso il Comune di Brandizzo",
+"figura": "Funzionario Amministrativo Contabile",
+"ente": "Comune di Brandizzo",
+"posti": 2,
+"scade": "2027-01-10",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=18fa94ba2e374190b4887159f3b554aa",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "sione dispone di 60 punti così suddivisi: - prova scritta: 30 - prova orale: 30 L’ammissione alla prova orale è comunque subordinata al conseguimento di almeno 21/30 nella prova scritta"
 }
 }
 },
@@ -1875,7 +2014,7 @@
 "figura": "ISTRUTTORE TECNICO TEATRALE MACCHINISTA",
 "ente": "Comune di Rovigo",
 "posti": 2,
-"scade": "2026-12-17",
+"scade": "2026-12-31",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=90eae598afec429b97368862945cc8e2",
 "struttura_letta": {
 "soglia30": {
@@ -1908,22 +2047,6 @@
 "soglia30": {
 "valore": 21,
 "frase": "delle prove scritta e pratica è subordinato al raggiungimento di una valutazione di sufficienza, per ogni singola prova, espressa in termini numerici di almeno 21/30"
-}
-}
-},
-{
-"id": "ce02accd2a34485696d4df82f0be183c",
-"profilo": "assistente-sociale-enti-locali",
-"titolo": "BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER L’ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 2 (DUE) FUNZIONARI, CON PROFILO PROFESSIONALE DI ”ASSISTENTE SOCIALE” APPARTENENTI ALL’AREA DEI FUNZIONARI ED E.Q. DAL COMUNE DI LENDINARA (RO) IN QUALITA’ DI ENTE CAPOFILA DELL’ATS VEN_18.",
-"figura": "ASSISTENTE SOCIALE",
-"ente": "Comune di Lendinara",
-"posti": 2,
-"scade": "2026-12-16",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ce02accd2a34485696d4df82f0be183c",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Sono ammessi a sostenere la successiva prova scritta i candidati che abbiano conseguito un punteggio pari a 21/30"
 }
 }
 },
@@ -1963,17 +2086,6 @@
 "posti": 2,
 "scade": "2026-12-22",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d12e1434761549b091124f29c867ad34",
-"struttura_letta": {}
-},
-{
-"id": "e6d9a75c687e43a6b7e36e73082fb428",
-"profilo": "istruttore-tecnico",
-"titolo": "CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE DI N. 2 UNITA’ DI PERSONALE “AREA DEGLI ISTRUTTORI” AI SENSI DEL CCNL COMPARTO FUNZIONI LOCALI DEL 16/11/2022, PROFILO PROFESSIONALE ISTRUTTORE TECNICO - GEOMETRA o PERITO ELETTRONICO, ELETTROTECNICO, EDILE A TEMPO INDETERMINATO – TEMPO PIENO 2^ DIP. - IN",
-"figura": "ISTRUTTORE TECNICO",
-"ente": "Comune di Verbania",
-"posti": 2,
-"scade": "2026-12-16",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e6d9a75c687e43a6b7e36e73082fb428",
 "struttura_letta": {}
 },
 {
@@ -2117,17 +2229,6 @@
 "struttura_letta": {}
 },
 {
-"id": "85e68b4ee7024fa3a1052cdfcbc59687",
-"profilo": "operaio-specializzato-operatore-tecnico",
-"titolo": "ARPAE - Selezione pubblica, per esami, per assunzione a tempo indeterminato di n. 2 collaboratori tecnico-professionali da assegnare all’Area Prevenzione Ambientale Metropolitana e all’Area Prevenzione Ambientale Centro - sede di Modena.",
-"figura": "collaboratore tecnico professionale",
-"ente": "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna",
-"posti": 2,
-"scade": "2026-12-16",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=85e68b4ee7024fa3a1052cdfcbc59687",
-"struttura_letta": {}
-},
-{
 "id": "78364da375c14f56bfec15215ceb1fb0",
 "profilo": "dirigente-medico-parte-generale",
 "titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO DI N. 2 POSTI PROFILO DI DIRIGENTE MEDICO DI ANATOMIA PATOLOGICA PER LA U.O.C. ANATOMIA PATOLOGICA DEL P.O. CIVICO (del. ind. n. 1920 del 06.11.2026)",
@@ -2188,22 +2289,6 @@
 "soglia30": {
 "valore": 21,
 "frase": "scritta e della prova pratica è subordinato al raggiungimento, per ciascuna di esse, di una valutazione di sufficienza, espressa in termini numerici, di almeno 21/30"
-}
-}
-},
-{
-"id": "1bfd638304f248abab812884acdd7e7b",
-"profilo": "istruttore-amministrativo",
-"titolo": "CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO DI N. 2 UNITA’ DI PERSONALE - AREA DEGLI ISTRUTTORI, PROFILO PROFESSIONALE “ISTRUTTORE AMMINISTRATIVO”",
-"figura": "Istruttore amministrativo",
-"ente": "Regione Toscana",
-"posti": 2,
-"scade": "2026-12-17",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1bfd638304f248abab812884acdd7e7b",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Sono ammessi alla prova orale i candidati che abbiano riportato nella prova scritta una votazione di almeno 21/30"
 }
 }
 },
@@ -2287,6 +2372,65 @@
 "scade": "2027-02-10",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0033271159a941f0929cf9a754b57dd9",
 "struttura_letta": {}
+},
+{
+"id": "a83d08d1ad514e2d9dc81c0516866300",
+"profilo": "istruttore-amministrativo-contabile",
+"titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PARZIALE ED INDETERMINATO ISTRUTTORE AMMINISTRATIVO CONTABILE E TRIBUTI AREA ISTRUTTORI CCNL COMPARTO FUNZIONI LOCALI 16.11.2022 E CCNL 2022-2024",
+"figura": "ISTRUTTORE AMMINISTRATIVO CONTABILE",
+"ente": "Comune di Benestare",
+"posti": 1,
+"scade": "2026-12-27",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a83d08d1ad514e2d9dc81c0516866300",
+"struttura_letta": {}
+},
+{
+"id": "dc55f6548c20453c8386fa0d912b37dc",
+"profilo": "funzionario-amministrativo-contabile",
+"titolo": "CONCORSO PUBBLICO, PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO DI “Funzionario Amministrativo Contabile” a tempo pieno e indeterminato Area Funzionari e dell’Elevata Qualificazione - (CCNL Funzioni locali).",
+"figura": "Funzionario Amministrativo Contabile",
+"ente": "Azienda pubblica servizi alla persona Cav. Marco Rossi Sidoli",
+"posti": 1,
+"scade": "2026-12-31",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=dc55f6548c20453c8386fa0d912b37dc",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "Ciascuna prova si intende superata per i candidati che ottengano una votazione non inferiore a 21/30"
+}
+}
+},
+{
+"id": "d7e0c0321a934fafbf2f57a44936d05c",
+"profilo": "operatore-esperto-ex-cat-b",
+"titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI UN OPERATORE ESPERTO AMMINISTRATIVO AREA DEGLI OPERATORI ESPERTI DA ASSEGNARE ALL’AREA AFFARI GENERALI",
+"figura": "OPERATORE ESPERTO",
+"ente": "Comune di Sergnano",
+"posti": 1,
+"scade": "2027-01-14",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d7e0c0321a934fafbf2f57a44936d05c",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "Saranno ammessi a sostenere la prova orale esclusivamente quei candidati che avranno riportato nella prova scritta una votazione di almeno 21/30"
+}
+}
+},
+{
+"id": "4404cdb00e2643969c3f4c6d743a477e",
+"profilo": "istruttore-amministrativo",
+"titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI per la copertura di n. 1 posto di Istruttore amministrativo – Area degli Istruttori – a tempo indeterminato e parziale al 50% (18 ore settimanali), da assegnare ai Servizi amministrativi",
+"figura": "ISTRUTTORE AMMINISTRATIVO",
+"ente": "Comune di Platania",
+"posti": 1,
+"scade": "2027-01-15",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4404cdb00e2643969c3f4c6d743a477e",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "rata con il punteggio minimo di 21/30"
+}
+}
 },
 {
 "id": "5bacf283519a44f9bc7ff8f7f633b894",
@@ -4391,22 +4535,6 @@
 }
 },
 {
-"id": "0646b1b796084272ae097b40e4fd1b8b",
-"profilo": "funzionario-tecnico",
-"titolo": "CONCORSO PUBBLICO, PER ESAMI, PER L’ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 1 FUNZIONARIO TECNICO, INQUADRATO NELL’AREA DEI FUNZIONARI E DELLE ELEVATE QUALIFICAZIONI - COMUNE DI PONTIDA",
-"figura": "Funzionario Tecnico",
-"ente": "Comune di Pontida",
-"posti": 1,
-"scade": "2026-12-17",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0646b1b796084272ae097b40e4fd1b8b",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Conseguono l’ammissione alla prova orale i candidati che abbiano riportato, nella prova scritta, una votazione di almeno 21/30"
-}
-}
-},
-{
 "id": "52c7bca76b02466eb1f6b70713ab789a",
 "profilo": "funzionario-amministrativo",
 "titolo": "CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI UN POSTO DI FUNZIONARIO ECOLOGIA ED AMBIENTE, AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE, DA ASSEGNARE ALL'AREA POLIZIA LOCALE",
@@ -5042,22 +5170,6 @@
 }
 },
 {
-"id": "a9a26e32f6e94532b2398d258e51669c",
-"profilo": "personale-tecnico-amministrativo-universita",
-"titolo": "UNIFG Concorso pubblico, per esami, per 1 posto Area Funzionari Sett scientifico- tecnologico, con rapporto subordinato a tempo indeterminato per SSD CHEM 05/A – Chimica Organica dell’Unifg prior. ris. vol.FFAA (Cod 7-2026)",
-"figura": "Area dei Funzionari Settore scientifico-tecnologico",
-"ente": "Universita' degli Studi di Foggia",
-"posti": 1,
-"scade": "2026-12-16",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a9a26e32f6e94532b2398d258e51669c",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Ogni singola prova si intende superata se il/la candidato/a ottiene una votazione minima di 21/30"
-}
-}
-},
-{
 "id": "5fd8606b6783400ab77b40a25d27b2cf",
 "profilo": "assistente-amministrativo",
 "titolo": "Concorso pubblico per titoli ed esami per n. 1 posto, Area Assistenti, profilo professionale di assistente amministrativo, con rapporto di lavoro subordinato a tempo parziale pari a 18 ore settimanali, e indeterminato.",
@@ -5371,17 +5483,6 @@
 }
 },
 {
-"id": "52905aece3da45b6a6d87cd41e7f733a",
-"profilo": "istruttore-amministrativo",
-"titolo": "Bando di concorso pubblico per la copertura di n. 1 posto di Istruttore Amministrativo - Risorse Umane - a tempo pieno e inderminato - Area Istruttori - CCNL Funzioni Locali",
-"figura": "Istruttore Amministrativo - Risorse Umane",
-"ente": "Pensionato Pietro e Santa Scarmignan",
-"posti": 1,
-"scade": "2026-12-16",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=52905aece3da45b6a6d87cd41e7f733a",
-"struttura_letta": {}
-},
-{
 "id": "fbf4b6c26b1f4c78bdabfb6ca1502fc1",
 "profilo": "operatore-esperto-ex-cat-b",
 "titolo": "AVVISO DI SELEZIONE PUBBLICA PER L’ASSUNZIONE DI N. 1 UNITA’ A TEMPO PIENO E INDETERMINATO NEL PROFILO PROFESSIONALE DI “OPERATORE ESPERTO TECNICO”, AREA DEGLI OPERATORI ESPERTI, U.O. MANUTENZIONI.",
@@ -5528,7 +5629,7 @@
 "figura": "ISTRUTTORE TECNICO TEATRALE ELETTRICISTA",
 "ente": "Comune di Rovigo",
 "posti": 1,
-"scade": "2026-12-17",
+"scade": "2026-12-31",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a5cb560500b344f68f955ed2a92a3ba1",
 "struttura_letta": {
 "soglia30": {
@@ -5544,7 +5645,7 @@
 "figura": "OPERATORE ESPERTO TEATRALE ELETTRICISTA",
 "ente": "Comune di Rovigo",
 "posti": 1,
-"scade": "2026-12-17",
+"scade": "2026-12-31",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=96a5fdfc1faf4ffe8e6012a855bc57f7",
 "struttura_letta": {
 "soglia30": {
@@ -6959,6 +7060,17 @@
 }
 },
 {
+"id": "3ad56827d4d04797b27c2784632b830b",
+"profilo": "fisioterapista",
+"titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 1 (UNO) POSTO DI FIOSERAPISTA, AREA DEI PROFESSIONISTI DELLA SALUTE E DEI FUNZIONARI - C.C.N.L. DEL COMPARTO SANITA’ PUBBLICA, PRESSO L’A.S.P. D. MORO DI MORSANO AL TAGLIAMENTO.",
+"figura": "Fisioterapista",
+"ente": "Azienda Pubblica di Servizi alla Persona Daniele Moro",
+"posti": 1,
+"scade": "2027-01-29",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3ad56827d4d04797b27c2784632b830b",
+"struttura_letta": {}
+},
+{
 "id": "b8058a9db76c45ce8db5c011e9df8331",
 "profilo": "enti-di-ricerca-tecnologi-e-collaboratori",
 "titolo": "BANDO DI CONCORSO, PER TITOLI ED ESAMI, PER L’ASSUNZIONE A TEMPO INDETERMINATO DI N. 1 (UNA) UNITÀ DI PERSONALE NEL PROFILO PROFESSIONALE DI TECNOLOGO - III LIVELLO RETRIBUTIVO PRESSO L’ISTITUTO NAZIONALE DI GEOFISICA E VULCANOLOGIA - INGV – SEZIONE ROMA 1, SEDE DI ROMA - CODICE BANDO 1TEC-RM1-11-20",
@@ -7287,22 +7399,6 @@
 "struttura_letta": {}
 },
 {
-"id": "2e6a7a12cae74be694eaf32bbe2a76ba",
-"profilo": "personale-tecnico-amministrativo-universita",
-"titolo": "Concorso pubblico, per esami, per la copertura di n. 1 posto riservato esclusivamente agli appartenenti alle categorie protette di cui all’art.18, comma 2 , della Legge 12 marzo 1999 n. 68 e categorie equiparate, Area dei Collaboratori, Settore professionale amministrativo, con rapporto di lavoro a ",
-"figura": "COLLABORATORE AMMINISTRATIVO",
-"ente": "Universita' degli Studi di Napoli 'Parthenope'",
-"posti": 1,
-"scade": "2026-12-16",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2e6a7a12cae74be694eaf32bbe2a76ba",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Saranno ammessi alla prova orale solo i candidati che avranno riportato nella prova scritta una votazione di almeno 21/30"
-}
-}
-},
-{
 "id": "06ae4a67f69b443e833be31c2aa7d693",
 "profilo": "dirigente-medico-parte-generale",
 "titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER N.1 POSTO DI DIRIGENTE MEDICO DI VARIE DISCIPLINE, CON DESTINAZIONE FUNZIONALE INIZIALE PRESSO LA SC DIREZIONE MEDICA DI PRESIDIO LOMELLINA.",
@@ -7410,65 +7506,6 @@
 }
 },
 {
-"id": "38f6e4a9a87b41f9b469569811e657eb",
-"profilo": "istruttore-tecnico",
-"titolo": "CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 1 POSTO DI ISTRUTTORE TECNICO",
-"figura": "Istruttore tecnico",
-"ente": "Comune di Tertenia",
-"posti": 1,
-"scade": "2026-12-16",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=38f6e4a9a87b41f9b469569811e657eb",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "zione di almeno 21/30"
-}
-}
-},
-{
-"id": "57c1279527674d15a5065108696edc7c",
-"profilo": "operaio-specializzato-operatore-tecnico",
-"titolo": "Concorso Pubblico per esami per la copertura di n. 1 posto di Operaio Manutentore a tempo pieno e indeterminato (Area Operatori Esperti – CCNL Funzioni Locali del 16/11/2022).",
-"figura": "OPERAIO MANUTENTORE",
-"ente": "I.P.A.B. La Pieve",
-"posti": 1,
-"scade": "2026-12-16",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=57c1279527674d15a5065108696edc7c",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "one, complessivamente, fino ad un massimo di 30 punti per ciascuna prova d’esame Sono ammessi alle 2° prova orale i candidati che abbiano riportato non meno di 21/30 o equivalente nella 1° prova scritta; La prova orale non si intende superata se il candidato non ottenga almeno la votazione di 21/30 o equivalente"
-}
-}
-},
-{
-"id": "0fe9e188573e43ceb4d04c1d9e89eb8d",
-"profilo": "funzionario-amministrativo",
-"titolo": "CONCORSO PUBBLICO, per esami, per la copertura di n. 1 posto a tempo indeterminato e pieno di FUNZIONARIO POLIZIA PROVINCIALE (Area dei Funzionari ed Elevata Qualificazione)",
-"figura": "FUNZIONARIO POLIZIA PROVINCIALE",
-"ente": "Provincia di Macerata",
-"posti": 1,
-"scade": "2026-12-16",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0fe9e188573e43ceb4d04c1d9e89eb8d",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Conseguono l'ammissione al colloquio i candidati che abbiano riportato in ciascuna prova scritta una votazione di almeno 21/30"
-}
-}
-},
-{
-"id": "84c8930d44814b6bb05610d889ab2556",
-"profilo": "istruttore-tecnico",
-"titolo": "BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 1 POSTO DI ISTRUTTORE TECNICO – AREA DEGLI ISTRUTTORI – A TEMPO INDETERMINATO E PARZIALE DI 18 ORE SETTIMANALI, DA ASSEGNARE AL SERVIZIO TECNICO-MANUTENTIVO",
-"figura": "ISTRUTTORE TECNICO A TEMPO INDETERMINATO E PARZIALE DI 18 ORE SETTIMANALI",
-"ente": "Unione Terre del Tartufo",
-"posti": 1,
-"scade": "2026-12-16",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=84c8930d44814b6bb05610d889ab2556",
-"struttura_letta": {}
-},
-{
 "id": "579237647ba74a6c9f9ada3a989256de",
 "profilo": "funzionario-tecnico",
 "titolo": "COMUNE DI BELLARIA IGEA MARINA - BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO E PARZIALE, NELLA MISURA DEL 50%, DI N. 1 POSTO DI FUNZIONARIO TECNICO AGRONOMO – AREA DEI FUNZIONARI E DELLE ELEVATE QUALIFICAZIONI - DA ASSEGNARE AL SETTORE GESTIONE DEL TERRITORIO",
@@ -7485,17 +7522,6 @@
 }
 },
 {
-"id": "a38c3d55d2e3491ea0b665668830c2e4",
-"profilo": "funzionario-tecnico",
-"titolo": "COMUNE DI MONTERONI D'ARBIA - AVVISO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO ED INDETERMINATO NEL PROFILO DI “SPECIALISTA IN ATTIVITÀ TECNICHE E PROGETTUALI – AREA FUNZIONARI ED E.Q.” ex CAT. D – COMPARTO FUNZIONI LOCALI – AREA TECNICA URBANISTICA E LL.PP",
-"figura": "specialista in attività tecniche e progettuali",
-"ente": "Comune di Monteroni D'Arbia",
-"posti": 1,
-"scade": "2026-12-16",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a38c3d55d2e3491ea0b665668830c2e4",
-"struttura_letta": {}
-},
-{
 "id": "eebc124c51f2436e8b734e04a9e23753",
 "profilo": "agente-di-polizia-locale",
 "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI NUMERO 1 POSTO DI “AGENTE DI POLIZIA LOCALE” (CATEGORIA PLA – POSIZIONE ECONOMICA PLA.1 - C.C.R.L. DEL PERSONALE DEGLI EE.LL. DEL FRIULI VENEZIA GIULIA – AREA NON DIRIGENTI) DA ASSEGNARE AL CORPO DI POLIZIA LOCALE “CELLI",
@@ -7504,28 +7530,6 @@
 "posti": 1,
 "scade": "2026-12-18",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=eebc124c51f2436e8b734e04a9e23753",
-"struttura_letta": {}
-},
-{
-"id": "23c5462021994cc69bee27cd278c4a7a",
-"profilo": "funzionario-tecnico",
-"titolo": "BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER L’ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N.1 SPECIALISTA TECNICO PRESSO L’UFFICIO SICUREZZA SUL LAVORO DELLA PROVINCIA DI TREVISO (PROT.N.69066/2026)",
-"figura": "Specialista tecnico (ASPP)",
-"ente": "Provincia di Treviso",
-"posti": 1,
-"scade": "2026-12-16",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=23c5462021994cc69bee27cd278c4a7a",
-"struttura_letta": {}
-},
-{
-"id": "b388121925cc4e6ba2e3437c8bfc2b2e",
-"profilo": "operatore-esperto-ex-cat-b",
-"titolo": "BANDO DI CONCORSO PER ESAMI PER LA COPERTURA DI 1 (UNO) DI \"OPERATORE ESPERTO -MANUTENTORE\" - AREA DEGLI OPERATORI ESPERTI- A TEMPO PIENO ED INDETERMINATO DA ASSEGNARE ALL'AREA TECNICA",
-"figura": "Operatore esperto",
-"ente": "Comune di Minerbe",
-"posti": 1,
-"scade": "2026-12-16",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b388121925cc4e6ba2e3437c8bfc2b2e",
 "struttura_letta": {}
 },
 {
@@ -7541,22 +7545,6 @@
 "soglia30": {
 "valore": 21,
 "frase": "n candidato/a, così suddivisi: Prova scritta: massimo 30 punti Prova orale: massimo 30 punti La prova scritta si considera superata con una votazione minima di 21/30"
-}
-}
-},
-{
-"id": "49687eb22bb741a8a6b9d79803ad9585",
-"profilo": "funzionario-tecnico",
-"titolo": "COMUNE DI CHIARI (BS) - CONCORSO PER SOLO ESAMI PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO N.1 POSTO DI FUNZIONARIO TECNICO PRESSO L'AREA AMBIENTE ECOLOGIA",
-"figura": "FUNZIONARIO TECNICO",
-"ente": "Comune di Chiari",
-"posti": 1,
-"scade": "2026-12-16",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=49687eb22bb741a8a6b9d79803ad9585",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "A seguito della preselezione, saranno ammessi alle prove scritte di esame i concorrenti che avranno ottenuto un punteggio minimo di 21/30"
 }
 }
 },
@@ -7648,15 +7636,20 @@
 "struttura_letta": {}
 },
 {
-"id": "153a88a424e341bfb7d363fe0377bb06",
-"profilo": "funzionario-tecnico",
-"titolo": "COMUNE DI SAN VENDEMIANO (TV) - BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 1 POSTO DI FUNZIONARIO TECNICO",
-"figura": "FUNZIONARIO TECNICO",
-"ente": "Comune di San Vendemiano",
+"id": "176beeb06fdb477d81d4d4a46c903edc",
+"profilo": "dirigente-tecnico-enti-locali",
+"titolo": "COMUNE DI FERENTINO - CONCORSO DIRIGENTE TECNICO",
+"figura": "DIRIGENTE TECNICO",
+"ente": "Comune di Ferentino",
 "posti": 1,
-"scade": "2026-12-30",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=153a88a424e341bfb7d363fe0377bb06",
-"struttura_letta": {}
+"scade": "2027-01-16",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=176beeb06fdb477d81d4d4a46c903edc",
+"struttura_letta": {
+"soglia30": {
+"valore": 21,
+"frase": "La prova orale si intenderà superata se il candidato avrà riportato un punteggio non inferiore a 21/30"
+}
+}
 },
 {
 "id": "33c882849ddb45608d49cd1849e23358",

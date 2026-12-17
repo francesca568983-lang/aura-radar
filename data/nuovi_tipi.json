@@ -85,8 +85,8 @@
  },
  {
   "gruppo": "ricercatore / borsista / incarichi di ricerca",
-  "bandi": 19,
-  "posti": 51,
+  "bandi": 18,
+  "posti": 50,
   "esempi": [
    {
     "id": "d494d0087e0246f9a9662191efad4a72",
@@ -142,8 +142,8 @@
  },
  {
   "gruppo": "docente universitario/AFAM",
-  "bandi": 24,
-  "posti": 25,
+  "bandi": 23,
+  "posti": 24,
   "esempi": [
    {
     "id": "9a3cf27e587a4e19b2e6748d448ea581",
@@ -360,8 +360,8 @@
  },
  {
   "gruppo": "tecnologo universitario / progetto di ricerca",
-  "bandi": 3,
-  "posti": 3,
+  "bandi": 2,
+  "posti": 2,
   "esempi": [
    {
     "id": "500671da3fe4489ea542a1378312b1dd",
@@ -382,16 +382,6 @@
     "posti": 1,
     "scade": "2026-12-23",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b1ab3ac6044043e899ec374db6051795"
-   },
-   {
-    "id": "babd070f561149f587c0a57436b3c952",
-    "profilo": null,
-    "titolo": "UNIFG Concorso per titoli ed esami n. 1 tecnologo di secondo livello rapporto subordinato a tempo determinato di 18 mesi, progetto “Innovation in Medicine for PersonAlized Care and Therapies (IMPACT)” prior. ris. ai volontari Servizio Civile (Cod 8/2026)",
-    "figura": "Tecnologo di secondo livello",
-    "ente": "Universita' degli Studi di Foggia",
-    "posti": 1,
-    "scade": "2026-12-16",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=babd070f561149f587c0a57436b3c952"
    }
   ]
  },
