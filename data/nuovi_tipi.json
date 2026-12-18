@@ -5,6 +5,16 @@
   "posti": 306,
   "esempi": [
    {
+    "id": "12358acd3a204827abdd4a253b428719",
+    "profilo": null,
+    "titolo": "ORDINE DEI MEDICI CHIRURGHI E ODONTOIATRI DEL VERBANO-CUSIO-OSSOLA-Bando di Concorso per titoli e esami per la copertura di n. 1 posto per Area Funzionari CCNL Comparto Funzioni Centrali con contratto di assunzione a tempo indeterminato e a tempo pieno.",
+    "figura": "impiegato",
+    "ente": "Ordine dei Medici Chirurghi e degli Odontoiatri della Provincia di Verbano Cusio Ossola",
+    "posti": 1,
+    "scade": "2027-01-07",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=12358acd3a204827abdd4a253b428719"
+   },
+   {
     "id": "10f4c95359064d268ca149ac8c5e105d",
     "profilo": null,
     "titolo": "Comune di Livorno - Concorso per n. 1 ISTRUTTORE DI VIGILANZA, Area degli Istruttori",
@@ -43,16 +53,6 @@
     "posti": 3,
     "scade": "2027-01-14",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d550faa44d9e43699cb716367d037469"
-   },
-   {
-    "id": "184cdf0260db4b9abb2fa574c7f5de5b",
-    "profilo": null,
-    "titolo": "Comune di Bergamo - Concorso per l'assunzione di n. 1 unità di personale con profilo professionale di \"CONSERVATORE\"",
-    "figura": "Conservatore - Area dei Funzionari ed EQ",
-    "ente": "Comune di Bergamo - SERVIZIO RISORSE UMANE",
-    "posti": 1,
-    "scade": "2027-01-13",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=184cdf0260db4b9abb2fa574c7f5de5b"
    }
   ]
  },
@@ -85,9 +85,19 @@
  },
  {
   "gruppo": "ricercatore / borsista / incarichi di ricerca",
-  "bandi": 18,
-  "posti": 50,
+  "bandi": 19,
+  "posti": 51,
   "esempi": [
+   {
+    "id": "8ccfea16e21a42e2a3822c38dad139ac",
+    "profilo": null,
+    "titolo": "Concorso pubblico per titoli ed esame, per il reclutamento di un \"Ricercatore\", Terzo Livello Professionale, con contratto di lavoro a tempo determinato della durata di un anno, per il Progetto denominato “SUPPORTO ARIZONA & ITALIA”. Cod: 2026INAFRIC-AOR-ARIZONA-045",
+    "figura": "Ricercatore III livello",
+    "ente": "Istituto Nazionale di Astrofisica - INAF",
+    "posti": 1,
+    "scade": "2027-01-17",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8ccfea16e21a42e2a3822c38dad139ac"
+   },
    {
     "id": "d494d0087e0246f9a9662191efad4a72",
     "profilo": null,
@@ -127,16 +137,6 @@
     "posti": 1,
     "scade": "2027-01-04",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f195476b1d1b4c16bc6c9e81dfc8fc00"
-   },
-   {
-    "id": "9f3cd9ae269a412cabce95564da248c3",
-    "profilo": null,
-    "titolo": "BANDO CNR N. 367.644 RIC",
-    "figura": "Ricercatore III livello professionale",
-    "ente": "Consiglio Nazionale delle Ricerche - CNR",
-    "posti": 3,
-    "scade": "2026-12-30",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f3cd9ae269a412cabce95564da248c3"
    }
   ]
  },
@@ -145,6 +145,16 @@
   "bandi": 23,
   "posti": 24,
   "esempi": [
+   {
+    "id": "e033b7aa0ee6461b9f9a333099678060",
+    "profilo": null,
+    "titolo": "BANDO PER IL RECLUTAMENTO A TEMPO INDETERMINATO DI DOCENTE DI PRIMA FASCIA PER COPERTURA DI N. 1 POSTO SETTORE ARTISTICO DISCIPLINARE AFAM077 DISEGNO E ILLUSTRAZIONE (EX ABAV2)",
+    "figura": "Docente",
+    "ente": "Accademia di Belle Arti di Macerata",
+    "posti": 1,
+    "scade": "2027-01-17",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e033b7aa0ee6461b9f9a333099678060"
+   },
    {
     "id": "9a3cf27e587a4e19b2e6748d448ea581",
     "profilo": null,
@@ -184,16 +194,6 @@
     "posti": 1,
     "scade": "2026-12-20",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=19a5d3b9067f41c398ee4a506eec844d"
-   },
-   {
-    "id": "0b76f172452c49a39d5b6b89add70341",
-    "profilo": null,
-    "titolo": "BANDO PER IL RECLUTAMENTO A TEMPO INDETERMINATO DI DOCENTI NEI CONSERVATORI DI MUSICA – DPR 83/2024 A.A. 2026/2027 AFAM012: Flauto",
-    "figura": "DOCENTE DI PRIMA FASCIA",
-    "ente": "Conservatorio di Musica Giuseppe Verdi di Milano",
-    "posti": 1,
-    "scade": "2026-12-20",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0b76f172452c49a39d5b6b89add70341"
    }
   ]
  },
@@ -303,8 +303,8 @@
  },
  {
   "gruppo": "dirigente tecnico / altri dirigenti",
-  "bandi": 5,
-  "posti": 5,
+  "bandi": 4,
+  "posti": 4,
   "esempi": [
    {
     "id": "6f14e09198884a3a99f84e0bb51e3813",
@@ -325,16 +325,6 @@
     "posti": 1,
     "scade": "2027-01-10",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=00099512be994e9c8f3a29b6501a8f9d"
-   },
-   {
-    "id": "261acc92b3dd41c69aec94dbd21d4408",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE AMMINISTRATIVO, A TEMPO INDETERMINATO – CCNL AREA DELLE FUNZIONI LOCALI.",
-    "figura": "Dirigente",
-    "ente": "Unione Montana Comelico",
-    "posti": 1,
-    "scade": "2026-12-17",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=261acc92b3dd41c69aec94dbd21d4408"
    },
    {
     "id": "7171c43d29014e8da35517355e03b2b8",
