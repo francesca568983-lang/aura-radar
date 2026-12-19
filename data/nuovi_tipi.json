@@ -1,9 +1,19 @@
 [
  {
   "gruppo": "ALTRO",
-  "bandi": 23,
-  "posti": 306,
+  "bandi": 20,
+  "posti": 279,
   "esempi": [
+   {
+    "id": "2bc800f59d5b43a2a819cbcedb659df4",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO DI “ADDETTO AL SERVIZIO PARRUCCHIERE/A DELL’ENTE” A TEMPO PIENO E INDETERMINATO",
+    "figura": "PARRUCCHIERE / A",
+    "ente": "Istituto Anziani Casa de Battisti (Cerea)",
+    "posti": 1,
+    "scade": "2027-01-17",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2bc800f59d5b43a2a819cbcedb659df4"
+   },
    {
     "id": "12358acd3a204827abdd4a253b428719",
     "profilo": null,
@@ -43,16 +53,6 @@
     "posti": 1,
     "scade": "2027-01-14",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8da65d083a6f49869e697fba9950fcd6"
-   },
-   {
-    "id": "d550faa44d9e43699cb716367d037469",
-    "profilo": null,
-    "titolo": "BANDO DI CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'AMMISSIONE AL CORSO DI DOTTORATO DI RICERCA AFAM IN \"RICERCA ARTISTICA, PROCESSI COGNITIVI ED ECOLOGIA CULTURALE DEL TERRITORIO\" (XLII CICLO – A.A. 2026/2027 – CODICE CORSO MUR: DOT26JKYSJ)",
-    "figura": "dottorandi di ricerca (di cui 2 con borsa e 1 senza borsa)",
-    "ente": "Accademia di Belle Arti di Bari",
-    "posti": 3,
-    "scade": "2027-01-14",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d550faa44d9e43699cb716367d037469"
    }
   ]
  },
@@ -85,9 +85,29 @@
  },
  {
   "gruppo": "ricercatore / borsista / incarichi di ricerca",
-  "bandi": 19,
-  "posti": 51,
+  "bandi": 20,
+  "posti": 52,
   "esempi": [
+   {
+    "id": "69ee0f2c069d4af498244f95237f7515",
+    "profilo": null,
+    "titolo": "BANDO PER IL RECLUTAMENTO A TEMPO DETERMINATO E DEFINITO DI RICERCATORI NEI CONSERVATORI DI MUSICA a.a. 2026/2027 – 2027/2028 PER n. 1 POSTO DI RICERCATORE A TEMPO DETERMINATO E DEFINITO DI RICERCATORE AFAM 027 (PREPOLIFONIA E CANTO STORICO)",
+    "figura": "RICERCATORE",
+    "ente": "Istituto Superiore di Studi Musicali Vincenzo Bellini di Caltanissetta",
+    "posti": 1,
+    "scade": "2027-01-17",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=69ee0f2c069d4af498244f95237f7515"
+   },
+   {
+    "id": "950a3f8b6f0b489d9900a28aa7ab0b11",
+    "profilo": null,
+    "titolo": "BANDO PER N.1 POSTO RICERCATORE A TEMPO DETERMINATO E DEFINITO AFAM 047 TECNOLOGIE DEL SUONO E DELLA MULTIMEDIALITA' NELL'ALTA FORMAZIONE ARTISTICA, MUSICALE E COREUTICA",
+    "figura": "RICERCATORE",
+    "ente": "Istituto Superiore di Studi Musicali Vincenzo Bellini di Caltanissetta",
+    "posti": 1,
+    "scade": "2027-01-17",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=950a3f8b6f0b489d9900a28aa7ab0b11"
+   },
    {
     "id": "8ccfea16e21a42e2a3822c38dad139ac",
     "profilo": null,
@@ -117,34 +137,24 @@
     "posti": 1,
     "scade": "2026-12-29",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=962671de49984a18a3ee27a39a9e5b7f"
-   },
-   {
-    "id": "dd9e65c116e54a8eb80435e6676f194a",
-    "profilo": null,
-    "titolo": "BANDO DI CONCORSO, PER TITOLI ED ESAMI, PER L’ASSUNZIONE A TEMPO DETERMINATO DI N. 1 (UNA) UNITÀ DI PERSONALE NEL PROFILO PROFESSIONALE DI RICERCATORE – III LIVELLO RETRIBUTIVO PRESSO L’ISTITUTO NAZIONALE DI GEOFISICA E VULCANOLOGIA (INGV), DA DESTINARE ALLA SEZIONE ROMA 2, SEDE DI ROMA – CODICE BAN",
-    "figura": "RICERCATORE – III LIVELLO RETRIBUTIVO",
-    "ente": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
-    "posti": 1,
-    "scade": "2027-01-04",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=dd9e65c116e54a8eb80435e6676f194a"
-   },
-   {
-    "id": "f195476b1d1b4c16bc6c9e81dfc8fc00",
-    "profilo": null,
-    "titolo": "BANDO DI CONCORSO, PER TITOLI ED ESAMI, PER L’ASSUNZIONE A TEMPO DETERMINATO DI N. 1 (UNA) UNITÀ DI PERSONALE NEL PROFILO PROFESSIONALE DI RICERCATORE – III LIVELLO RETRIBUTIVO PRESSO L’ISTITUTO NAZIONALE DI GEOFISICA E VULCANOLOGIA DA DESTINARE ALLA SEZIONE DI CATANIA - OSSERVATORIO ETNEO - CODICE ",
-    "figura": "RICERCATORE – III LIVELLO RETRIBUTIVO",
-    "ente": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
-    "posti": 1,
-    "scade": "2027-01-04",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f195476b1d1b4c16bc6c9e81dfc8fc00"
    }
   ]
  },
  {
   "gruppo": "docente universitario/AFAM",
-  "bandi": 23,
-  "posti": 24,
+  "bandi": 22,
+  "posti": 23,
   "esempi": [
+   {
+    "id": "1d288f03bdfb463fb00308b3cbf90f9f",
+    "profilo": null,
+    "titolo": "Procedura concorsuale pubblica, per titoli ed esami, per la copertura a tempo indeterminato e a tempo pieno di n. 1 posto nell’Area delle Elevate Qualificazioni (EQ) – settore amministrativo/gestionale (ex EP2 Direttore amministrativo) – CCNL comparto Istruzione e Ricerca – sezione AFAM",
+    "figura": "Area delle Elevate Qualificazioni - Settore amministrativo/gestionale (ex EP2 Direttore amministrativo) - AFAM",
+    "ente": "Conservatorio di musica A Casella",
+    "posti": 1,
+    "scade": "2027-01-18",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1d288f03bdfb463fb00308b3cbf90f9f"
+   },
    {
     "id": "e033b7aa0ee6461b9f9a333099678060",
     "profilo": null,
@@ -172,7 +182,7 @@
     "figura": "Personale T.A. AFAM Funzionario Tecnico Informatico",
     "ente": "Istituto Superiore di Studi Musicali Vincenzo Bellini di Caltanissetta",
     "posti": 1,
-    "scade": "2026-12-31",
+    "scade": "2027-01-17",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7dccec8699b74f95bb78089e489b461e"
    },
    {
@@ -184,16 +194,6 @@
     "posti": 1,
     "scade": "2026-12-20",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6deca47599964807af2f6d666f423efb"
-   },
-   {
-    "id": "19a5d3b9067f41c398ee4a506eec844d",
-    "profilo": null,
-    "titolo": "CONCORSO PER TITOLI ED ESAMI PER IL RECLUTAMENTO A TEMPO PIENO ED INDETERMINATO DI UN DOCENTE PRESSO IL CONSERVATORIO STATALE DI MUSICA “V. BELLINI” DI CALTANISSETTA SETTORE ARTISTICO DISCIPLINARE AFAM020 “CANTO”",
-    "figura": "Docente di prima fascia AFAM",
-    "ente": "Istituto Superiore di Studi Musicali Vincenzo Bellini di Caltanissetta",
-    "posti": 1,
-    "scade": "2026-12-20",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=19a5d3b9067f41c398ee4a506eec844d"
    }
   ]
  },
@@ -302,6 +302,53 @@
   ]
  },
  {
+  "gruppo": "tecnologo universitario / progetto di ricerca",
+  "bandi": 4,
+  "posti": 4,
+  "esempi": [
+   {
+    "id": "1be63f5168c642f4a584456db039b8f6",
+    "profilo": null,
+    "titolo": "Concorso pubblico per titoli ed esami per l’assunzione di 1 persona, Area dei Tecnologi, a tempo pieno e indeterminato, di cui prioritariamente riservato ai volontari delle Forze Armate ai sensi del d.lgs. n. 66/2010 e ai soggetti disabili di cui all’art. 1 della legge n. 68/1999 e categorie equipar",
+    "figura": "Tecnologo",
+    "ente": "Universita' Iuav di Venezia",
+    "posti": 1,
+    "scade": "2027-01-18",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1be63f5168c642f4a584456db039b8f6"
+   },
+   {
+    "id": "747789b4d0c34f118a5a6c6bdd4ac02b",
+    "profilo": null,
+    "titolo": "Concorso pubblico, per titoli ed esami, per la copertura di n. 1 posto di Tecnologo, a tempo indeterminato e tempo pieno, a supporto tecnico-scientifico di modelli didattici e soluzioni tecnologiche innovative per la formazione universitaria e continua e della progettazione e attuazione di progetti ",
+    "figura": "Tecnologo a tempo indeterminato",
+    "ente": "Universita' degli Studi di Cagliari",
+    "posti": 1,
+    "scade": "2027-01-18",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=747789b4d0c34f118a5a6c6bdd4ac02b"
+   },
+   {
+    "id": "500671da3fe4489ea542a1378312b1dd",
+    "profilo": null,
+    "titolo": "SELEZIONE PER L'ASSUNZIONE DI N. 1 UNITA' DI TECNOLOGO DI SECONDO LIVELLO (CON INQUADRAMENTO STIPENDIALE DI CUI ALLA EX CATEGORIA D, POSIZIONE ECONOMICA D5), CON CONTRATTO DI LAVORO A TEMPO DETERMINATO (DURATA 3 ANNI), CON ORARIO DI LAVORO A TEMPO PIENO – DIPARTIMENTO DI SCIENZE MEDICHE – Progetto: ",
+    "figura": "TECNOLOGO DI SECONDO LIVELLO, EX CATEGORIA D, POSIZIONE ECONOMICA D5",
+    "ente": "Universita' degli Studi di Torino",
+    "posti": 1,
+    "scade": "2027-01-14",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=500671da3fe4489ea542a1378312b1dd"
+   },
+   {
+    "id": "b1ab3ac6044043e899ec374db6051795",
+    "profilo": null,
+    "titolo": "Università di Verona - Selezione pubblica, per esami, per il reclutamento di 1 tecnologo/a di secondo livello, G.S.D. 06/MEDS-26 – S.S.D. MED26/B Scienze delle professioni sanitarie tecniche diagnostiche, assistenziali e della prevenzione, presso il Dipartimento di Neuroscienze, Biomedicina e Movime",
+    "figura": "Tecnologo/a",
+    "ente": "Universita' degli Studi di Verona",
+    "posti": 1,
+    "scade": "2026-12-23",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b1ab3ac6044043e899ec374db6051795"
+   }
+  ]
+ },
+ {
   "gruppo": "dirigente tecnico / altri dirigenti",
   "bandi": 4,
   "posti": 4,
@@ -345,33 +392,6 @@
     "posti": 1,
     "scade": "2026-12-28",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6bcf4dca546f40e9b8519fc81acd6806"
-   }
-  ]
- },
- {
-  "gruppo": "tecnologo universitario / progetto di ricerca",
-  "bandi": 2,
-  "posti": 2,
-  "esempi": [
-   {
-    "id": "500671da3fe4489ea542a1378312b1dd",
-    "profilo": null,
-    "titolo": "SELEZIONE PER L'ASSUNZIONE DI N. 1 UNITA' DI TECNOLOGO DI SECONDO LIVELLO (CON INQUADRAMENTO STIPENDIALE DI CUI ALLA EX CATEGORIA D, POSIZIONE ECONOMICA D5), CON CONTRATTO DI LAVORO A TEMPO DETERMINATO (DURATA 3 ANNI), CON ORARIO DI LAVORO A TEMPO PIENO – DIPARTIMENTO DI SCIENZE MEDICHE – Progetto: ",
-    "figura": "TECNOLOGO DI SECONDO LIVELLO, EX CATEGORIA D, POSIZIONE ECONOMICA D5",
-    "ente": "Universita' degli Studi di Torino",
-    "posti": 1,
-    "scade": "2027-01-14",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=500671da3fe4489ea542a1378312b1dd"
-   },
-   {
-    "id": "b1ab3ac6044043e899ec374db6051795",
-    "profilo": null,
-    "titolo": "Università di Verona - Selezione pubblica, per esami, per il reclutamento di 1 tecnologo/a di secondo livello, G.S.D. 06/MEDS-26 – S.S.D. MED26/B Scienze delle professioni sanitarie tecniche diagnostiche, assistenziali e della prevenzione, presso il Dipartimento di Neuroscienze, Biomedicina e Movime",
-    "figura": "Tecnologo/a",
-    "ente": "Universita' degli Studi di Verona",
-    "posti": 1,
-    "scade": "2026-12-23",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b1ab3ac6044043e899ec374db6051795"
    }
   ]
  },
