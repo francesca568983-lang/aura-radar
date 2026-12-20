@@ -142,8 +142,8 @@
  },
  {
   "gruppo": "docente universitario/AFAM",
-  "bandi": 22,
-  "posti": 23,
+  "bandi": 19,
+  "posti": 20,
   "esempi": [
    {
     "id": "1d288f03bdfb463fb00308b3cbf90f9f",
@@ -246,8 +246,8 @@
  },
  {
   "gruppo": "cuoco / conducente / animatore",
-  "bandi": 5,
-  "posti": 9,
+  "bandi": 4,
+  "posti": 8,
   "esempi": [
    {
     "id": "d797e81282414357a7fc1da2e48697e5",
@@ -278,16 +278,6 @@
     "posti": 2,
     "scade": "2027-01-07",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=28a4f76f8bfc49209b31302e7666aad8"
-   },
-   {
-    "id": "358d265fa70d4aed99458eb2bbe55367",
-    "profilo": null,
-    "titolo": "COMUNE DI ROSIGNANO MARITTIMO: CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO DI N. 1 CUOCO, AREA DEGLI OPERATORI ESPERTI",
-    "figura": "cuoco",
-    "ente": "Comune di Rosignano Marittimo",
-    "posti": 1,
-    "scade": "2026-12-19",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=358d265fa70d4aed99458eb2bbe55367"
    },
    {
     "id": "421db7f29dee4722854d3c5b54ce7a7f",

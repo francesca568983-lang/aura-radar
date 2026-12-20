@@ -408,22 +408,6 @@
 "struttura_letta": {}
 },
 {
-"id": "682282dbb7e14300b062c3061ed254c9",
-"profilo": "dirigente-medico-parte-generale",
-"titolo": "Concorso pubblico, per titoli ed esami, per copertura a tempo indeterminato di n. 45 posti della dirigenza medica – disciplina Medicina D’Emergenza-Urgenza",
-"figura": "Dirigente Medico - Medicina D’Emergenza-Urgenza",
-"ente": "Azienda Sanitaria Provinciale di Trapani",
-"posti": 45,
-"scade": "2026-12-19",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=682282dbb7e14300b062c3061ed254c9",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "uperamento della prova scritta e 9 della prova pratica è subordinato al raggiungimento di una valutazione di sufficienza espressa in termini numerici di almeno 21/30 in ciascuna prova; il superamento della prova orale è subordinato al raggiungimento di una valutazione di sufficienza di almeno 14/20"
-}
-}
-},
-{
 "id": "935dfda321cf4c4ab6f3aa8cbf7f3602",
 "profilo": "docenti-secondaria-parte-generale",
 "titolo": "D.D.G. 2939/2025 – Concorso secondaria – Classe di concorso A060",
@@ -1406,6 +1390,28 @@
 "frase": "La prova si intende superata con una votazione di almeno 21/30"
 }
 }
+},
+{
+"id": "23f498e6842542e9bb0bccc97e972bf2",
+"profilo": "istruttore-di-vigilanza",
+"titolo": "BANDO CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO E PIENO DI N. 2 POSTI Dl ISTRUTTORE DI VIGILANZA - AREA DEGLI ISTRUTTORI.",
+"figura": "ISTRUTTORI DI VIGILANZA (AGENTE POLIZIA LOCALE)",
+"ente": "Comune di San Ferdinando di Puglia",
+"posti": 2,
+"scade": "2027-01-18",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=23f498e6842542e9bb0bccc97e972bf2",
+"struttura_letta": {}
+},
+{
+"id": "9f20890b88ab4de8a1bb306a6c864ae5",
+"profilo": "istruttore-contabile",
+"titolo": "BANDO CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO E PIENO Dl N. 2 POSTI Dl ISTRUTTORI AMMINISTRATIVO- CONTABILE- AREA DEGLI ISTRUTTORI.",
+"figura": "ISTRUTTORE AMMISTRATIVO CONTABILE",
+"ente": "Comune di San Ferdinando di Puglia",
+"posti": 2,
+"scade": "2027-01-18",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f20890b88ab4de8a1bb306a6c864ae5",
+"struttura_letta": {}
 },
 {
 "id": "55b136a5145a4e9995607d15660e9ebe",
@@ -2401,33 +2407,6 @@
 }
 },
 {
-"id": "fa939e96caf4407fb6db34d5c2c5c913",
-"profilo": "istruttore-contabile",
-"titolo": "APPROVAZIONE BANDO DI CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 2 POSTI DI ISTRUTTORE AMMINISTRATIVO CONTABILE – AREA DEGLI ISTRUTTORI – CON CONTRATTO DI LAVORO A TEMPO PARZIALE AL 50% ED INDETERMINATO PRESSO LA CITTÀ DI VICO EQUENSE. INDIZIONE PROCEDURA.",
-"figura": "Istruttore contabile",
-"ente": "Comune di Vico Equense",
-"posti": 2,
-"scade": "2026-12-19",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fa939e96caf4407fb6db34d5c2c5c913",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "La preselezione si intende superata, con ammissione alle prove successive, con il conseguimento di un punteggio non inferiore a 21/30"
-}
-}
-},
-{
-"id": "2da404c1d03340e9936c0e816ac0900b",
-"profilo": "operaio-specializzato-operatore-tecnico",
-"titolo": "PROCEDURA SELETTIVA PER TITOLI ED ESAMI PER L'ASSUNZIONE DI N.2 AUTISTI - OPERAI SPECIALIZZATI (EX CAT. B - AREA DEGLI OPERATORI ESPERTI) A TEMPO PIENO ED INDETERMINATO CON MANSIONI DI AUTISTA E SOCCORRITORE EMS",
-"figura": "Autista soccorritore Ems",
-"ente": "Asp Pubblica Assistenza della Spezia",
-"posti": 2,
-"scade": "2026-12-19",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2da404c1d03340e9936c0e816ac0900b",
-"struttura_letta": {}
-},
-{
 "id": "e26ac201784d470b819d2a9344d05949",
 "profilo": "oss-operatore-socio-sanitario",
 "titolo": "IPAB TASSONI- BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 2 POSTI IN RUOLO DI OPERATORE SOCIO SANITARIO A TEMPO INDETERMINATO E PIENO O PART-TIME EQUILVALENTE (AREA DEGLI OPERATORI ESPERTI - CCNL FUNZIONI LOCALI 28/10/2026)",
@@ -2444,17 +2423,6 @@
 }
 },
 {
-"id": "0f946a93cdea45d7ad09cb9b3d246787",
-"profilo": "istruttore-di-vigilanza",
-"titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA A TEMPO INDETERMINATO E PIENO Dl N. 2 POSTO NEL PROFILO PROFESSIONALE DI ISTRUTTORE DI VIGILANZA - AREA DEGLI ISTRUTTORI DI CUI N. 1 POSTO RISERVATO AI VOLONTARI DELLE FF.AA. AI SENSI DEGLI ARTT. 1014 E 678 DEL D. LGS. N. 66/2010)",
-"figura": "istruttore di vigilanza",
-"ente": "Comune di Fossacesia",
-"posti": 2,
-"scade": "2026-12-19",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0f946a93cdea45d7ad09cb9b3d246787",
-"struttura_letta": {}
-},
-{
 "id": "0033271159a941f0929cf9a754b57dd9",
 "profilo": "docenti-secondaria-parte-generale",
 "titolo": "D.D.G. 2939/2025 – Concorso secondaria – Classe di concorso A062",
@@ -2463,6 +2431,28 @@
 "posti": 2,
 "scade": "2027-02-10",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0033271159a941f0929cf9a754b57dd9",
+"struttura_letta": {}
+},
+{
+"id": "064497bc031b44d7a8607c364e4c9187",
+"profilo": "agente-di-polizia-locale",
+"titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N. 1 (UNO) POSTO DI AGENTE DI POLIZIA LOCALE, AREA DEGLI ISTRUTTORI, A TEMPO PIENO E INDETERMINATO DA ASSEGNARE ALL'AREA TECNICA AI SENSI DELL'ART. 35 DEL DECRETO LEGISLATIVO N. 165/2001.",
+"figura": "Agente Polizia Locale",
+"ente": "Comune di Terrazzo",
+"posti": 1,
+"scade": "2027-01-18",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=064497bc031b44d7a8607c364e4c9187",
+"struttura_letta": {}
+},
+{
+"id": "fd8e69e446dc4da9baf2b118e102e537",
+"profilo": "istruttore-tecnico",
+"titolo": "BANDO CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO E PIENO Dl N. 1 POSTO DI ISTRUTTORE TECNICO - AREA DEGLI ISTRUTTORI.",
+"figura": "ISTRUTTORE TECNICO",
+"ente": "Comune di San Ferdinando di Puglia",
+"posti": 1,
+"scade": "2027-01-18",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fd8e69e446dc4da9baf2b118e102e537",
 "struttura_letta": {}
 },
 {
@@ -4383,26 +4373,6 @@
 "soglia30": {
 "valore": 21,
 "frase": "Saranno ammessi alla prova orale i candidati che avranno ottenuto nella prova scritta la votazione di almeno 21/30"
-}
-}
-},
-{
-"id": "11e018725d934502b138e511c84903ef",
-"profilo": "funzionario-tecnico",
-"titolo": "Comune di Amato – Selezione per titoli ed esami per 1 Funzionario tecnico a tempo determinato (36 mesi) e parziale (12 ore settimanali) – AMATO-FT_2026",
-"figura": "Funzionario tecnico",
-"ente": "Comune di Amato",
-"posti": 1,
-"scade": "2026-12-19",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=11e018725d934502b138e511c84903ef",
-"struttura_letta": {
-"quesiti": {
-"valore": 50,
-"frase": "Qualora pervengano 50 domande o meno, i candidati ammessi accederanno direttamente alla prova scritta"
-},
-"soglia30": {
-"valore": 21,
-"frase": "La prova scritta si intende superata con una votazione di almeno 21/30 e con il con"
 }
 }
 },
@@ -7186,22 +7156,6 @@
 }
 },
 {
-"id": "97b1ba0ee661432c95a5de3fbfab289d",
-"profilo": "istruttore-tecnico",
-"titolo": "CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N. 1 (UNO) POSTO DI ISTRUTTORE A TEMPO PIENO E INDETERMINATO DELL’AREA DEGLI ISTRUTTORI CON IL PROFILO PROFESSIONALE DI “ISTRUTTORE TECNICO”.",
-"figura": "ISTRUTTORE TECNICO",
-"ente": "Comune di Piombino Dese",
-"posti": 1,
-"scade": "2026-12-20",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=97b1ba0ee661432c95a5de3fbfab289d",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Conseguiranno l'ammissione alla prova orale i candidati che avranno riportato nella prova scritta una votazione di almeno 21/30"
-}
-}
-},
-{
 "id": "8032a24b7ba8491595736d24ae3f3637",
 "profilo": "istruttore-tecnico",
 "titolo": "Selezione Area dei Collaboratori – Settore tecnico, scientifico, tecnologico, informatico e dei servizi generali – Tempo determinato – Istituto di Scienze delle Piante – Scuola Superiore Sant'Anna di Pisa",
@@ -7245,71 +7199,6 @@
 "struttura_letta": {}
 },
 {
-"id": "d741838e94464b0198fe2aa3a3a4a075",
-"profilo": "agente-di-polizia-locale",
-"titolo": "CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE DI N. 3 UNITA’ A TEMPO PIENO E INDETERMINATO NEL PROFILO PROFESSIONALE DI “AGENTE DI POLIZIA LOCALE” AREA DEGLI ISTRUTTORI PRESSO L’UNIONE MONTANA DEI COMUNI DEL MUGELLO",
-"figura": "Agente di Polizia Locale",
-"ente": "Unione Montana Dei Comuni del Mugello",
-"posti": 1,
-"scade": "2026-12-19",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d741838e94464b0198fe2aa3a3a4a075",
-"struttura_letta": {}
-},
-{
-"id": "70fadf7173bf4ed9a7fef833f3da5734",
-"profilo": "funzionario-amministrativo-contabile",
-"titolo": "Comune di San Donà di Piave - Concorso pubblico per esami per la copertura di n. 1 posto a tempo pieno e indeterminato di “Funzionario Servizi Amministrativo-contabili” Area dei Funzionari e dell’Elevata Qualificazione",
-"figura": "“Funzionario Servizi Amministrativo-contabili” Area dei Funzionari e dell’Elevata Qualificazione",
-"ente": "Comune di San Dona' di Piave",
-"posti": 1,
-"scade": "2026-12-19",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=70fadf7173bf4ed9a7fef833f3da5734",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "sione dispone di 60 punti così suddivisi: - prova scritta: 30 - prova orale: 30 L’ammissione alla prova orale è comunque subordinata al conseguimento di almeno 21/30 nella prova scritta"
-}
-}
-},
-{
-"id": "b81a765aa3c64a0b81fc636f4bfde1d0",
-"profilo": "istruttore-amministrativo",
-"titolo": "COMUNE DI VERGIATE - CONCORSO PUBBLICO PER ESAMI PER N.1 POSTO DI ISTRUTTORE DI POLIZIA LOCALE A TEMPO PIENO ED INDETERMINATO",
-"figura": "ISTRUTTORE DI POLIZIA LOCALE",
-"ente": "Comune di Vergiate",
-"posti": 1,
-"scade": "2026-12-19",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b81a765aa3c64a0b81fc636f4bfde1d0",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "dispone di 60/60 punti così suddivisi: - prova scritta: 30 punti - prova orale: 30 punti L’ammissione alla prova orale è subordinata al conseguimento di almeno 21/30 nella prova scritta"
-}
-}
-},
-{
-"id": "ffea42f8e9854ca9a30bb25d25b4c8c9",
-"profilo": "funzionario-amministrativo-contabile",
-"titolo": "BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO ED INDETERMINATO DI FUNZIONARIO AMMINISTRATIVO / CONTABILE – AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE (EX CAT. D) DA ASSEGNARE AL SERVIZIO AMMINISTRAZIONE GENERALE - SERVIZIO ECONOMICO FINANZIARIO – SERVIZI A",
-"figura": "FUNZIONARIO AMMINISTRATIVO / CONTABILE – AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE (EX CAT. D)",
-"ente": "Comune di Montanaso Lombardo",
-"posti": 1,
-"scade": "2026-12-19",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ffea42f8e9854ca9a30bb25d25b4c8c9",
-"struttura_letta": {}
-},
-{
-"id": "bb5659b6334c49f4b77bca9db8a0eaed",
-"profilo": "istruttore-amministrativo",
-"titolo": "BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO ED INDETERMINATO DI ISTRUTTORE AMMINISTRATIVO – AREA DEGLI ISTRUTTORI (EX CAT. C) DA ASSEGNARE AI SERVIZI DEMOGRAFICI - SERVIZI SOCIALI – SERVIZIO ISTRUZIONE – MESSI COMUNALI",
-"figura": "ISTRUTTORE AMMINISTRATIVO – AREA DEGLI ISTRUTTORI (EX CAT. C)",
-"ente": "Comune di Montanaso Lombardo",
-"posti": 1,
-"scade": "2026-12-19",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bb5659b6334c49f4b77bca9db8a0eaed",
-"struttura_letta": {}
-},
-{
 "id": "8b1ff13626f9412c85c94219f59bd3ee",
 "profilo": "assistente-sociale-enti-locali",
 "titolo": "CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N. 1 POSTO, A TEMPO PIENO E INDETERMINATO, DI ASSISTENTE SOCIALE - AREA DEI FUNZIONARI ED ELEVATE QUALIFICAZIONI",
@@ -7335,33 +7224,6 @@
 "scade": "2026-12-21",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=46801935f18a4f4d913f9e8b4199e9ec",
 "struttura_letta": {}
-},
-{
-"id": "37e5735180be443ebfb54cccf2766e06",
-"profilo": "istruttore-tecnico",
-"titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 1 POSTO DI ISTRUTTORE TECNICO - AREA DEGLI ISTRUTTORI.",
-"figura": "Istruttore tecnico",
-"ente": "Comune di Trezzano Sul Naviglio",
-"posti": 1,
-"scade": "2026-12-19",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=37e5735180be443ebfb54cccf2766e06",
-"struttura_letta": {}
-},
-{
-"id": "008d47a2419c4fcda384906b77da5280",
-"profilo": "funzionario-amministrativo-contabile",
-"titolo": "COMUNE DI MONTECHIARUGOLO: BANDO DI CONCORSO PER SOLI ESAMI, PER L’ASSUNZIONE CON CONTRATTO DI LAVORO A TEMPO PIENO E A TEMPO INDETERMINATO, DI N. 1 UNITA’ DI PERSONALE CON PROFILO PROFESSIONALE DI SPECIALISTA IN ATTIVITÀ AMMINISTRATIVO CONTABILI - ED INQUADRAMENTO NELL’AREA CONTRATTUALE DEI FUNZION",
-"figura": "SPECIALISTA IN ATTIVITA' AMMINISTRATIVO CONTABILI - AREA DEI FUNZIONARI E DELLE ELEVATE QUALIFICAZIONI CCNL COMPARTO FUNZIONI LOCALI 16.11.2022",
-"ente": "Unione Pedemontana Parmense",
-"posti": 1,
-"scade": "2026-12-19",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=008d47a2419c4fcda384906b77da5280",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "Saranno ammessi a sostenere le prove di concorso i candidati che, superata la prova preselettiva con un punteggio non inferiore a 21/30"
-}
-}
 },
 {
 "id": "3ad56827d4d04797b27c2784632b830b",
