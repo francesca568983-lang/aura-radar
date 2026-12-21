@@ -1,9 +1,19 @@
 [
  {
   "gruppo": "ALTRO",
-  "bandi": 20,
-  "posti": 279,
+  "bandi": 21,
+  "posti": 280,
   "esempi": [
+   {
+    "id": "afa67c3bdb2d487f8fa442ceeb1acb6c",
+    "profilo": null,
+    "titolo": "Concorso pubblico per titoli ed esami per l’assunzione a tempo pieno e determinato di n. 1 unità di personale con profilo di Artiere Ippico, categoria B. Progetto SarciGen L.R. 7/2007.",
+    "figura": "Artiere Ippico, categoria B",
+    "ente": "Agenzia per lo sviluppo e la valorizzazione ippica -  ASVI Sardegna ",
+    "posti": 1,
+    "scade": "2026-12-31",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=afa67c3bdb2d487f8fa442ceeb1acb6c"
+   },
    {
     "id": "2bc800f59d5b43a2a819cbcedb659df4",
     "profilo": null,
@@ -43,16 +53,6 @@
     "posti": 1,
     "scade": "2027-01-14",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e8e1fcb851f7492da871a979f68ed606"
-   },
-   {
-    "id": "8da65d083a6f49869e697fba9950fcd6",
-    "profilo": null,
-    "titolo": "COMUNE DI CAPOLONA - CONCORSO PUBBLICO PER SOLI ESAMI PER L'ASSUNZIONE DI N. 1 TECNICO DEI SERVIZI DI VIGILANZA (AGENTE DI POLIZIA LOCALE) - AREA DEGLI ISTRUTTORI A TEMPO PIENO E INDETERMINATO",
-    "figura": "vigilanza",
-    "ente": "Comune di Capolona",
-    "posti": 1,
-    "scade": "2027-01-14",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8da65d083a6f49869e697fba9950fcd6"
    }
   ]
  },
@@ -85,8 +85,8 @@
  },
  {
   "gruppo": "ricercatore / borsista / incarichi di ricerca",
-  "bandi": 20,
-  "posti": 52,
+  "bandi": 19,
+  "posti": 51,
   "esempi": [
    {
     "id": "69ee0f2c069d4af498244f95237f7515",
@@ -141,67 +141,20 @@
   ]
  },
  {
-  "gruppo": "docente universitario/AFAM",
-  "bandi": 19,
-  "posti": 20,
-  "esempi": [
-   {
-    "id": "1d288f03bdfb463fb00308b3cbf90f9f",
-    "profilo": null,
-    "titolo": "Procedura concorsuale pubblica, per titoli ed esami, per la copertura a tempo indeterminato e a tempo pieno di n. 1 posto nell’Area delle Elevate Qualificazioni (EQ) – settore amministrativo/gestionale (ex EP2 Direttore amministrativo) – CCNL comparto Istruzione e Ricerca – sezione AFAM",
-    "figura": "Area delle Elevate Qualificazioni - Settore amministrativo/gestionale (ex EP2 Direttore amministrativo) - AFAM",
-    "ente": "Conservatorio di musica A Casella",
-    "posti": 1,
-    "scade": "2027-01-18",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1d288f03bdfb463fb00308b3cbf90f9f"
-   },
-   {
-    "id": "e033b7aa0ee6461b9f9a333099678060",
-    "profilo": null,
-    "titolo": "BANDO PER IL RECLUTAMENTO A TEMPO INDETERMINATO DI DOCENTE DI PRIMA FASCIA PER COPERTURA DI N. 1 POSTO SETTORE ARTISTICO DISCIPLINARE AFAM077 DISEGNO E ILLUSTRAZIONE (EX ABAV2)",
-    "figura": "Docente",
-    "ente": "Accademia di Belle Arti di Macerata",
-    "posti": 1,
-    "scade": "2027-01-17",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e033b7aa0ee6461b9f9a333099678060"
-   },
-   {
-    "id": "9a3cf27e587a4e19b2e6748d448ea581",
-    "profilo": null,
-    "titolo": "PROCEDURA SELETTIVO/COMPARATIVA PUBBLICA, PER TITOLI ED ESAMI, PER IL RECLUTAMENTO A TEMPO INDETERMINATO DI N. 1 DOCENTE DI PRIMA FASCIA, PROFILO DISCIPLINARE VIOLA, SAD AFAM005 (EX CODI/05) SU CATTEDRA A TEMPO DEFINITO, PRESSO IL CONSERVATORIO DI MUSICA DI MODENA E CARPI",
-    "figura": "Reclutamento a tempo indeterminato di n. 1 docente di prima fascia, profilo disciplinare Viola, SAD AFAM005 (ex CODI/05) su cattedra a tempo definito",
-    "ente": "Istituto Superiore di Studi Musicali O.Vecchi - A.Tonelli",
-    "posti": 1,
-    "scade": "2027-01-13",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9a3cf27e587a4e19b2e6748d448ea581"
-   },
-   {
-    "id": "7dccec8699b74f95bb78089e489b461e",
-    "profilo": null,
-    "titolo": "CONCORSO PER TITOLI ED ESAMI PER IL RECLUTAMENTO A TEMPO PIENO ED INDETERMINATO DI UN FUNZIONARIO TECNICO INFORMATICO",
-    "figura": "Personale T.A. AFAM Funzionario Tecnico Informatico",
-    "ente": "Istituto Superiore di Studi Musicali Vincenzo Bellini di Caltanissetta",
-    "posti": 1,
-    "scade": "2027-01-17",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7dccec8699b74f95bb78089e489b461e"
-   },
-   {
-    "id": "6deca47599964807af2f6d666f423efb",
-    "profilo": null,
-    "titolo": "CONCORSO PER TITOLI ED ESAMI PER IL RECLUTAMENTO A TEMPO DEFINITO ED INDETERMINATO DI UN DOCENTE PRESSO IL CONSERVATORIO STATALE DI MUSICA “V. BELLINI” DI CALTANISSETTA SETTORE ARTISTICO DISCIPLINARE AFAM004 “CONTRABBASSO”",
-    "figura": "Docente di prima fascia AFAM",
-    "ente": "Istituto Superiore di Studi Musicali Vincenzo Bellini di Caltanissetta",
-    "posti": 1,
-    "scade": "2026-12-20",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6deca47599964807af2f6d666f423efb"
-   }
-  ]
- },
- {
   "gruppo": "dirigente sanitario / psicologo / altre professioni sanitarie dirigenziali",
-  "bandi": 4,
-  "posti": 13,
+  "bandi": 5,
+  "posti": 14,
   "esempi": [
+   {
+    "id": "d81956f2692e4d639af9e1740614f954",
+    "profilo": null,
+    "titolo": "ASVI SARDEGNA: Concorso pubblico per titoli ed esami per l’assunzione a tempo pieno e determinato di n. 1 unità di personale con profilo di Funzionario Tecnico Veterinario, categoria D. Progetto SarciGen L.R. 7/2007",
+    "figura": "Funzionario Tecnico Veterinario, categoria D",
+    "ente": "Agenzia per lo sviluppo e la valorizzazione ippica -  ASVI Sardegna ",
+    "posti": 1,
+    "scade": "2026-12-31",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d81956f2692e4d639af9e1740614f954"
+   },
    {
     "id": "27600b98ee6f48ec8b74bd47a410de95",
     "profilo": null,
@@ -292,10 +245,134 @@
   ]
  },
  {
-  "gruppo": "tecnologo universitario / progetto di ricerca",
-  "bandi": 4,
-  "posti": 4,
+  "gruppo": "dirigente tecnico / altri dirigenti",
+  "bandi": 7,
+  "posti": 7,
   "esempi": [
+   {
+    "id": "d64a0eab70384305b6a6cf6cd3136523",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA, A TEMPO PIENO ED INDETERMINATO, DEL POSTO DI DIRIGENTE DEL SETTORE AFFARI GENERALI E SERVIZI SOCIO-CULTURALI",
+    "figura": "DIRIGENTE",
+    "ente": "Comune di Vittorio Veneto",
+    "posti": 1,
+    "scade": "2027-01-20",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d64a0eab70384305b6a6cf6cd3136523"
+   },
+   {
+    "id": "8dfa198039e4482f8d3cd4aa75392e04",
+    "profilo": null,
+    "titolo": "Concorso pubblico per l’assunzione in prova di 6 unità di personale nella carriera dei dirigenti di ruolo di ARERA",
+    "figura": "Dirigente",
+    "ente": "Autorita' di Regolazione per Energia Reti e Ambiente",
+    "posti": 1,
+    "scade": "2027-01-20",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8dfa198039e4482f8d3cd4aa75392e04"
+   },
+   {
+    "id": "1fc4dd3b1d434f1289ec32178f95e170",
+    "profilo": null,
+    "titolo": "CAMERA DI COMMERCIO DI TORINO - AVVISO DI SELEZIONE PUBBLICA PER ESAMI PER L’ASSUNZIONE A TEMPO PIENO E INDETERMINATO PER LA COPERTURA DI N. 1 POSTO DIRIGENZIALE, PROFILO PROFESSIONALE “DIRIGENTE DI PROCESSI ANAGRAFICI”",
+    "figura": "DIRIGENTE DI PROCESSI ANAGRAFICI",
+    "ente": "Camera di Commercio, Industria, Artigianato e Agricoltura di Torino",
+    "posti": 1,
+    "scade": "2027-01-20",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1fc4dd3b1d434f1289ec32178f95e170"
+   },
+   {
+    "id": "6f14e09198884a3a99f84e0bb51e3813",
+    "profilo": null,
+    "titolo": "AVVISO PUBBLICO DI SELEZIONE PER TITOLI ED ESAMI PER L’ASSUNZIONE DI N. 1 DIRIGENTE A TEMPO PIENO E INDETERMINATO da assegnare al Settore Programmazione territoriale dell’Unione dei Comuni Valli e Delizie",
+    "figura": "DIRIGENTE",
+    "ente": "Unione Dei Comuni Valli e Delizie",
+    "posti": 1,
+    "scade": "2027-01-14",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6f14e09198884a3a99f84e0bb51e3813"
+   },
+   {
+    "id": "00099512be994e9c8f3a29b6501a8f9d",
+    "profilo": null,
+    "titolo": "Selezione pubblica per titoli ed esami per l'assunzione a tempo pieno e indeterminato di n.1 unità di personale dell'area delle Elevate Qualificazioni - Direttore di Ragioneria",
+    "figura": "Direttore di Ragioneria (EQ)",
+    "ente": "Politecnico delle Arti di Bergamo \"Gaetano Donizetti - Giacomo Carrara\"",
+    "posti": 1,
+    "scade": "2027-01-10",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=00099512be994e9c8f3a29b6501a8f9d"
+   }
+  ]
+ },
+ {
+  "gruppo": "docente universitario/AFAM",
+  "bandi": 7,
+  "posti": 7,
+  "esempi": [
+   {
+    "id": "1d288f03bdfb463fb00308b3cbf90f9f",
+    "profilo": null,
+    "titolo": "Procedura concorsuale pubblica, per titoli ed esami, per la copertura a tempo indeterminato e a tempo pieno di n. 1 posto nell’Area delle Elevate Qualificazioni (EQ) – settore amministrativo/gestionale (ex EP2 Direttore amministrativo) – CCNL comparto Istruzione e Ricerca – sezione AFAM",
+    "figura": "Area delle Elevate Qualificazioni - Settore amministrativo/gestionale (ex EP2 Direttore amministrativo) - AFAM",
+    "ente": "Conservatorio di musica A Casella",
+    "posti": 1,
+    "scade": "2027-01-18",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1d288f03bdfb463fb00308b3cbf90f9f"
+   },
+   {
+    "id": "e033b7aa0ee6461b9f9a333099678060",
+    "profilo": null,
+    "titolo": "BANDO PER IL RECLUTAMENTO A TEMPO INDETERMINATO DI DOCENTE DI PRIMA FASCIA PER COPERTURA DI N. 1 POSTO SETTORE ARTISTICO DISCIPLINARE AFAM077 DISEGNO E ILLUSTRAZIONE (EX ABAV2)",
+    "figura": "Docente",
+    "ente": "Accademia di Belle Arti di Macerata",
+    "posti": 1,
+    "scade": "2027-01-17",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e033b7aa0ee6461b9f9a333099678060"
+   },
+   {
+    "id": "9a3cf27e587a4e19b2e6748d448ea581",
+    "profilo": null,
+    "titolo": "PROCEDURA SELETTIVO/COMPARATIVA PUBBLICA, PER TITOLI ED ESAMI, PER IL RECLUTAMENTO A TEMPO INDETERMINATO DI N. 1 DOCENTE DI PRIMA FASCIA, PROFILO DISCIPLINARE VIOLA, SAD AFAM005 (EX CODI/05) SU CATTEDRA A TEMPO DEFINITO, PRESSO IL CONSERVATORIO DI MUSICA DI MODENA E CARPI",
+    "figura": "Reclutamento a tempo indeterminato di n. 1 docente di prima fascia, profilo disciplinare Viola, SAD AFAM005 (ex CODI/05) su cattedra a tempo definito",
+    "ente": "Istituto Superiore di Studi Musicali O.Vecchi - A.Tonelli",
+    "posti": 1,
+    "scade": "2027-01-13",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9a3cf27e587a4e19b2e6748d448ea581"
+   },
+   {
+    "id": "7dccec8699b74f95bb78089e489b461e",
+    "profilo": null,
+    "titolo": "CONCORSO PER TITOLI ED ESAMI PER IL RECLUTAMENTO A TEMPO PIENO ED INDETERMINATO DI UN FUNZIONARIO TECNICO INFORMATICO",
+    "figura": "Personale T.A. AFAM Funzionario Tecnico Informatico",
+    "ente": "Istituto Superiore di Studi Musicali Vincenzo Bellini di Caltanissetta",
+    "posti": 1,
+    "scade": "2027-01-17",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7dccec8699b74f95bb78089e489b461e"
+   },
+   {
+    "id": "b43de6d8fecf47249d2fbc2ee16e3ed9",
+    "profilo": null,
+    "titolo": "BANDO PER IL RECLUTAMENTO A TEMPO PIENO E INDETERMINATO DI N. 1 DOCENTE DI PRIMA FASCIA PER LA CATTEDRA DI VIOLONCELLO AFAM 007 PRESSO IL CONSERVATORIO DI SIENA “RINALDOFRANCI”",
+    "figura": "Docente di prima fascia",
+    "ente": "Conservatorio di musica \"Rinaldo Franci\" di Siena",
+    "posti": 1,
+    "scade": "2026-12-28",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b43de6d8fecf47249d2fbc2ee16e3ed9"
+   }
+  ]
+ },
+ {
+  "gruppo": "tecnologo universitario / progetto di ricerca",
+  "bandi": 5,
+  "posti": 5,
+  "esempi": [
+   {
+    "id": "45fada5d747f4878a75528641814c865",
+    "profilo": null,
+    "titolo": "Concorso pubblico per titoli ed esami per l’assunzione di 1 persona, Area dei Tecnologi, a tempo pieno e indeterminato, di cui prioritariamente riservato ai volontari delle Forze Armate ai sensi del d.lgs. n. 66/2010 e ai soggetti disabili di cui all’art. 1 della legge n. 68/1999 e categorie equipar",
+    "figura": "Tecnologo",
+    "ente": "Universita' Iuav di Venezia",
+    "posti": 1,
+    "scade": "2027-01-18",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=45fada5d747f4878a75528641814c865"
+   },
    {
     "id": "1be63f5168c642f4a584456db039b8f6",
     "profilo": null,
@@ -335,53 +412,6 @@
     "posti": 1,
     "scade": "2026-12-23",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b1ab3ac6044043e899ec374db6051795"
-   }
-  ]
- },
- {
-  "gruppo": "dirigente tecnico / altri dirigenti",
-  "bandi": 4,
-  "posti": 4,
-  "esempi": [
-   {
-    "id": "6f14e09198884a3a99f84e0bb51e3813",
-    "profilo": null,
-    "titolo": "AVVISO PUBBLICO DI SELEZIONE PER TITOLI ED ESAMI PER L’ASSUNZIONE DI N. 1 DIRIGENTE A TEMPO PIENO E INDETERMINATO da assegnare al Settore Programmazione territoriale dell’Unione dei Comuni Valli e Delizie",
-    "figura": "DIRIGENTE",
-    "ente": "Unione Dei Comuni Valli e Delizie",
-    "posti": 1,
-    "scade": "2027-01-14",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6f14e09198884a3a99f84e0bb51e3813"
-   },
-   {
-    "id": "00099512be994e9c8f3a29b6501a8f9d",
-    "profilo": null,
-    "titolo": "Selezione pubblica per titoli ed esami per l'assunzione a tempo pieno e indeterminato di n.1 unità di personale dell'area delle Elevate Qualificazioni - Direttore di Ragioneria",
-    "figura": "Direttore di Ragioneria (EQ)",
-    "ente": "Politecnico delle Arti di Bergamo \"Gaetano Donizetti - Giacomo Carrara\"",
-    "posti": 1,
-    "scade": "2027-01-10",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=00099512be994e9c8f3a29b6501a8f9d"
-   },
-   {
-    "id": "7171c43d29014e8da35517355e03b2b8",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO PER ESAMI PER IL RECLUTAMENTO DI N. 1 UNITA’ DI PERSONALE DIRIGENZIALE A TEMPO INDETERMINATO E PIENO, DA ASSEGNARE AL SERVIZIO “BILANCIO”.",
-    "figura": "Dirigente",
-    "ente": "Provincia di Reggio Emilia",
-    "posti": 1,
-    "scade": "2026-12-31",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7171c43d29014e8da35517355e03b2b8"
-   },
-   {
-    "id": "6bcf4dca546f40e9b8519fc81acd6806",
-    "profilo": null,
-    "titolo": "Bando di concorso pubblico per esami per la copertura a tempo indeterminato del posto di Dirigente del 2° Settore \"Lavori Pubblici\" - COMUNE DI CONEGLIANO (TV)",
-    "figura": "Dirigente",
-    "ente": "Comune di Conegliano",
-    "posti": 1,
-    "scade": "2026-12-28",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6bcf4dca546f40e9b8519fc81acd6806"
    }
   ]
  },
