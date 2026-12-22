@@ -1,9 +1,9 @@
 {
- "giro": "2026-12-21T12:07:38Z",
- "aperti_inpa": 1557,
- "con_profilo": 521,
- "con_prova_dal_bando": 11,
- "in_coda": 0,
- "senza_profilo": 73,
- "pdf_letti": 23
+ "giro": "2026-12-22T11:54:52Z",
+ "aperti_inpa": 1592,
+ "con_profilo": 546,
+ "con_prova_dal_bando": 14,
+ "in_coda": 1,
+ "senza_profilo": 77,
+ "pdf_letti": 53
 }
