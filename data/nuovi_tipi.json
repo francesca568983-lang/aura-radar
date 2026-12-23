@@ -1,9 +1,19 @@
 [
  {
   "gruppo": "ALTRO",
-  "bandi": 24,
-  "posti": 383,
+  "bandi": 22,
+  "posti": 381,
   "esempi": [
+   {
+    "id": "bba3d6422551470c9f05d146ce2f3c64",
+    "profilo": null,
+    "titolo": "Concorso pubblico, per titoli ed esami, riservato esclusivamente ai soggetti appartenenti alle categorie di cui all’art. 1 della legge 68/99, Collaboratore Tecnico Enti di Ricerca VI liv. a tempo indeterminato per Biblioteche e Archivi Cod: 2026INAFCTER-OAA-Legge68-010",
+    "figura": "CTER VI livello",
+    "ente": "Istituto Nazionale di Astrofisica - INAF",
+    "posti": 1,
+    "scade": "2027-01-22",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bba3d6422551470c9f05d146ce2f3c64"
+   },
    {
     "id": "6995357664834ef999fca65b6314fc18",
     "profilo": null,
@@ -43,16 +53,6 @@
     "posti": 1,
     "scade": "2027-01-05",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=58829352a15348c2bf8dfc39564fbd18"
-   },
-   {
-    "id": "afa67c3bdb2d487f8fa442ceeb1acb6c",
-    "profilo": null,
-    "titolo": "Concorso pubblico per titoli ed esami per l’assunzione a tempo pieno e determinato di n. 1 unità di personale con profilo di Artiere Ippico, categoria B. Progetto SarciGen L.R. 7/2007.",
-    "figura": "Artiere Ippico, categoria B",
-    "ente": "Agenzia per lo sviluppo e la valorizzazione ippica -  ASVI Sardegna ",
-    "posti": 1,
-    "scade": "2026-12-31",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=afa67c3bdb2d487f8fa442ceeb1acb6c"
    }
   ]
  },
@@ -85,9 +85,29 @@
  },
  {
   "gruppo": "ricercatore / borsista / incarichi di ricerca",
-  "bandi": 19,
-  "posti": 51,
+  "bandi": 20,
+  "posti": 52,
   "esempi": [
+   {
+    "id": "5845e4a6ebfc4e9c8ca83ae3c4afa0c8",
+    "profilo": null,
+    "titolo": "Concorso pubblico, per titoli ed esami, ai fini del reclutamento di un \"Ricercatore\", terzo Livello Professionale, con contratto di lavoro a tempo determinato e regime di impegno a tempo pieno, della durata di un anno. Cod: 2026INAFRIC-IAP-105040250-027",
+    "figura": "ricercatore",
+    "ente": "Istituto Nazionale di Astrofisica - INAF",
+    "posti": 1,
+    "scade": "2027-01-12",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5845e4a6ebfc4e9c8ca83ae3c4afa0c8"
+   },
+   {
+    "id": "a6b7acdfcad9484191c2f66851015e90",
+    "profilo": null,
+    "titolo": "INRIM/3/2026/TI/PRIMO TECNOLOGO - Concorso pubblico, per titoli ed esami, per l’assunzione, con contratto di lavoro a tempo pieno e indeterminato di n. 1 unità di personale di II livello professionale, profilo professionale Tecnologo (Primo Tecnologo)",
+    "figura": "Tecnologo, II livello (Primo Tecnologo)",
+    "ente": "Istituto Nazionale di Ricerca Metrologica - INRIM",
+    "posti": 1,
+    "scade": "2027-01-15",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a6b7acdfcad9484191c2f66851015e90"
+   },
    {
     "id": "30b30212093449ffb18bc859eea3f604",
     "profilo": null,
@@ -117,34 +137,24 @@
     "posti": 1,
     "scade": "2027-01-17",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=950a3f8b6f0b489d9900a28aa7ab0b11"
-   },
-   {
-    "id": "8ccfea16e21a42e2a3822c38dad139ac",
-    "profilo": null,
-    "titolo": "Concorso pubblico per titoli ed esame, per il reclutamento di un \"Ricercatore\", Terzo Livello Professionale, con contratto di lavoro a tempo determinato della durata di un anno, per il Progetto denominato “SUPPORTO ARIZONA & ITALIA”. Cod: 2026INAFRIC-AOR-ARIZONA-045",
-    "figura": "Ricercatore III livello",
-    "ente": "Istituto Nazionale di Astrofisica - INAF",
-    "posti": 1,
-    "scade": "2027-01-17",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8ccfea16e21a42e2a3822c38dad139ac"
-   },
-   {
-    "id": "d494d0087e0246f9a9662191efad4a72",
-    "profilo": null,
-    "titolo": "Concorso pubblico per titoli ed esame riservato esclusivamente ai soggetti appartenenti alle categorie protette di cui all’art. 1 della L.68/99, per il reclutamento di 1 Collaboratore Tecnico degli Enti di Ricerca CTER- VI Liv. a tempo indeterminato Cod: 2026INAFCTER-OCA-Legge68art1-007",
-    "figura": "Ricercatore III liv",
-    "ente": "Istituto Nazionale di Astrofisica - INAF",
-    "posti": 1,
-    "scade": "2027-01-15",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d494d0087e0246f9a9662191efad4a72"
    }
   ]
  },
  {
   "gruppo": "dirigente sanitario / psicologo / altre professioni sanitarie dirigenziali",
-  "bandi": 6,
-  "posti": 15,
+  "bandi": 7,
+  "posti": 16,
   "esempi": [
+   {
+    "id": "9f52c76a21094c998a64107cfdf1a6d5",
+    "profilo": null,
+    "titolo": "Concorso pubblico, per titoli ed esami, per la copertura di n. 1 posto Area dei Funzionari, Settore scientifico-tecnologico, profilo Psicologo, con contratto di lavoro a tempo indeterminato e pieno presso l'Università degli Studi di Siena, per le esigenze della Divisione Orientamento, sostegno allo ",
+    "figura": "1 Funzionario psicologo",
+    "ente": "Universita' degli Studi di Siena",
+    "posti": 1,
+    "scade": "2027-01-12",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f52c76a21094c998a64107cfdf1a6d5"
+   },
    {
     "id": "0f76ac0728f643439ae8b0cce529ab93",
     "profilo": null,
@@ -184,16 +194,6 @@
     "posti": 4,
     "scade": "2026-12-27",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=42311d40cccd4addbaf0f91117302aeb"
-   },
-   {
-    "id": "0705bd20034c40a0bb296bb0cfadf813",
-    "profilo": null,
-    "titolo": "Azienda sanitaria universitaria integrata del Trentino - concorso pubblico per esami per la copertura a tempo pieno ed indeterminato di n. 1 posto di Collaboratore professionale sanitario – Ortottista assistente in oftalmologia",
-    "figura": "COLLABORATORE PROFESSIONALE SANITARIO - ORTOTTISTA ASSISTENTE IN OFTALMOLOGIA",
-    "ente": "Azienda sanitaria universitaria integrata del Trentino",
-    "posti": 1,
-    "scade": "2026-12-28",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0705bd20034c40a0bb296bb0cfadf813"
    }
   ]
  },
@@ -241,6 +241,120 @@
     "posti": 3,
     "scade": "2027-01-04",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=421db7f29dee4722854d3c5b54ce7a7f"
+   }
+  ]
+ },
+ {
+  "gruppo": "docente universitario/AFAM",
+  "bandi": 7,
+  "posti": 7,
+  "esempi": [
+   {
+    "id": "42e5ad237a5147729d38451c52d49a38",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBL. TITOLI ED ESAMI, PER N. 1 COLLABORATORE ED ESP. LINGUISTICO, DI LINGUA PORTOGHESE, TEMPPO INDETERMINATO-750 ORE-PER ESIGENZE DEL DIP.TO DUSIC E DEL CENTRO CLA-UNIV. PARMA",
+    "figura": "Collaboratore ed Esperto Linguistico (CEL)",
+    "ente": "Universita' degli Studi di Parma",
+    "posti": 1,
+    "scade": "2027-01-11",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=42e5ad237a5147729d38451c52d49a38"
+   },
+   {
+    "id": "1d288f03bdfb463fb00308b3cbf90f9f",
+    "profilo": null,
+    "titolo": "Procedura concorsuale pubblica, per titoli ed esami, per la copertura a tempo indeterminato e a tempo pieno di n. 1 posto nell’Area delle Elevate Qualificazioni (EQ) – settore amministrativo/gestionale (ex EP2 Direttore amministrativo) – CCNL comparto Istruzione e Ricerca – sezione AFAM",
+    "figura": "Area delle Elevate Qualificazioni - Settore amministrativo/gestionale (ex EP2 Direttore amministrativo) - AFAM",
+    "ente": "Conservatorio di musica A Casella",
+    "posti": 1,
+    "scade": "2027-01-18",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1d288f03bdfb463fb00308b3cbf90f9f"
+   },
+   {
+    "id": "e033b7aa0ee6461b9f9a333099678060",
+    "profilo": null,
+    "titolo": "BANDO PER IL RECLUTAMENTO A TEMPO INDETERMINATO DI DOCENTE DI PRIMA FASCIA PER COPERTURA DI N. 1 POSTO SETTORE ARTISTICO DISCIPLINARE AFAM077 DISEGNO E ILLUSTRAZIONE (EX ABAV2)",
+    "figura": "Docente",
+    "ente": "Accademia di Belle Arti di Macerata",
+    "posti": 1,
+    "scade": "2027-01-17",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e033b7aa0ee6461b9f9a333099678060"
+   },
+   {
+    "id": "9a3cf27e587a4e19b2e6748d448ea581",
+    "profilo": null,
+    "titolo": "PROCEDURA SELETTIVO/COMPARATIVA PUBBLICA, PER TITOLI ED ESAMI, PER IL RECLUTAMENTO A TEMPO INDETERMINATO DI N. 1 DOCENTE DI PRIMA FASCIA, PROFILO DISCIPLINARE VIOLA, SAD AFAM005 (EX CODI/05) SU CATTEDRA A TEMPO DEFINITO, PRESSO IL CONSERVATORIO DI MUSICA DI MODENA E CARPI",
+    "figura": "Reclutamento a tempo indeterminato di n. 1 docente di prima fascia, profilo disciplinare Viola, SAD AFAM005 (ex CODI/05) su cattedra a tempo definito",
+    "ente": "Istituto Superiore di Studi Musicali O.Vecchi - A.Tonelli",
+    "posti": 1,
+    "scade": "2027-01-13",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9a3cf27e587a4e19b2e6748d448ea581"
+   },
+   {
+    "id": "7dccec8699b74f95bb78089e489b461e",
+    "profilo": null,
+    "titolo": "CONCORSO PER TITOLI ED ESAMI PER IL RECLUTAMENTO A TEMPO PIENO ED INDETERMINATO DI UN FUNZIONARIO TECNICO INFORMATICO",
+    "figura": "Personale T.A. AFAM Funzionario Tecnico Informatico",
+    "ente": "Istituto Superiore di Studi Musicali Vincenzo Bellini di Caltanissetta",
+    "posti": 1,
+    "scade": "2027-01-17",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7dccec8699b74f95bb78089e489b461e"
+   }
+  ]
+ },
+ {
+  "gruppo": "tecnologo universitario / progetto di ricerca",
+  "bandi": 6,
+  "posti": 7,
+  "esempi": [
+   {
+    "id": "9447e9f792314fd69ffade1a15c9655d",
+    "profilo": null,
+    "titolo": "SELEZIONE PER TITOLI ED ESAMI, PER N. 2 POSTI DA TECNOLOGO DI RICERCA (II LIVELLO, ex cat. D4) DA ASSUMERE MEDIANTE CONTRATTO DI LAVORO A TERMINE, TEMPO PIENO, PER 36 MESI, AI SENSI DELL’ART. 24-BIS DELLA L. N. 240/2010 E DEI C.C.N.L. VIGENTI , COMPARTO ISTRUZIONE E RICERCA-Sezione Università, nell'",
+    "figura": "Tecnologo di ricerca - ex art. 24 della l. n. 240/2010",
+    "ente": "Universita' Degli Studi G. d'Annunzio di Chieti",
+    "posti": 2,
+    "scade": "2027-01-21",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9447e9f792314fd69ffade1a15c9655d"
+   },
+   {
+    "id": "45fada5d747f4878a75528641814c865",
+    "profilo": null,
+    "titolo": "Concorso pubblico per titoli ed esami per l’assunzione di 1 persona, Area dei Tecnologi, a tempo pieno e indeterminato, di cui prioritariamente riservato ai volontari delle Forze Armate ai sensi del d.lgs. n. 66/2010 e ai soggetti disabili di cui all’art. 1 della legge n. 68/1999 e categorie equipar",
+    "figura": "Tecnologo",
+    "ente": "Universita' Iuav di Venezia",
+    "posti": 1,
+    "scade": "2027-01-18",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=45fada5d747f4878a75528641814c865"
+   },
+   {
+    "id": "1be63f5168c642f4a584456db039b8f6",
+    "profilo": null,
+    "titolo": "Concorso pubblico per titoli ed esami per l’assunzione di 1 persona, Area dei Tecnologi, a tempo pieno e indeterminato, di cui prioritariamente riservato ai volontari delle Forze Armate ai sensi del d.lgs. n. 66/2010 e ai soggetti disabili di cui all’art. 1 della legge n. 68/1999 e categorie equipar",
+    "figura": "Tecnologo",
+    "ente": "Universita' Iuav di Venezia",
+    "posti": 1,
+    "scade": "2027-01-18",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1be63f5168c642f4a584456db039b8f6"
+   },
+   {
+    "id": "747789b4d0c34f118a5a6c6bdd4ac02b",
+    "profilo": null,
+    "titolo": "Concorso pubblico, per titoli ed esami, per la copertura di n. 1 posto di Tecnologo, a tempo indeterminato e tempo pieno, a supporto tecnico-scientifico di modelli didattici e soluzioni tecnologiche innovative per la formazione universitaria e continua e della progettazione e attuazione di progetti ",
+    "figura": "Tecnologo a tempo indeterminato",
+    "ente": "Universita' degli Studi di Cagliari",
+    "posti": 1,
+    "scade": "2027-01-18",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=747789b4d0c34f118a5a6c6bdd4ac02b"
+   },
+   {
+    "id": "500671da3fe4489ea542a1378312b1dd",
+    "profilo": null,
+    "titolo": "SELEZIONE PER L'ASSUNZIONE DI N. 1 UNITA' DI TECNOLOGO DI SECONDO LIVELLO (CON INQUADRAMENTO STIPENDIALE DI CUI ALLA EX CATEGORIA D, POSIZIONE ECONOMICA D5), CON CONTRATTO DI LAVORO A TEMPO DETERMINATO (DURATA 3 ANNI), CON ORARIO DI LAVORO A TEMPO PIENO – DIPARTIMENTO DI SCIENZE MEDICHE – Progetto: ",
+    "figura": "TECNOLOGO DI SECONDO LIVELLO, EX CATEGORIA D, POSIZIONE ECONOMICA D5",
+    "ente": "Universita' degli Studi di Torino",
+    "posti": 1,
+    "scade": "2027-01-14",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=500671da3fe4489ea542a1378312b1dd"
    }
   ]
  },
@@ -298,120 +412,6 @@
     "posti": 1,
     "scade": "2027-01-10",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=00099512be994e9c8f3a29b6501a8f9d"
-   }
-  ]
- },
- {
-  "gruppo": "docente universitario/AFAM",
-  "bandi": 6,
-  "posti": 6,
-  "esempi": [
-   {
-    "id": "1d288f03bdfb463fb00308b3cbf90f9f",
-    "profilo": null,
-    "titolo": "Procedura concorsuale pubblica, per titoli ed esami, per la copertura a tempo indeterminato e a tempo pieno di n. 1 posto nell’Area delle Elevate Qualificazioni (EQ) – settore amministrativo/gestionale (ex EP2 Direttore amministrativo) – CCNL comparto Istruzione e Ricerca – sezione AFAM",
-    "figura": "Area delle Elevate Qualificazioni - Settore amministrativo/gestionale (ex EP2 Direttore amministrativo) - AFAM",
-    "ente": "Conservatorio di musica A Casella",
-    "posti": 1,
-    "scade": "2027-01-18",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1d288f03bdfb463fb00308b3cbf90f9f"
-   },
-   {
-    "id": "e033b7aa0ee6461b9f9a333099678060",
-    "profilo": null,
-    "titolo": "BANDO PER IL RECLUTAMENTO A TEMPO INDETERMINATO DI DOCENTE DI PRIMA FASCIA PER COPERTURA DI N. 1 POSTO SETTORE ARTISTICO DISCIPLINARE AFAM077 DISEGNO E ILLUSTRAZIONE (EX ABAV2)",
-    "figura": "Docente",
-    "ente": "Accademia di Belle Arti di Macerata",
-    "posti": 1,
-    "scade": "2027-01-17",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e033b7aa0ee6461b9f9a333099678060"
-   },
-   {
-    "id": "9a3cf27e587a4e19b2e6748d448ea581",
-    "profilo": null,
-    "titolo": "PROCEDURA SELETTIVO/COMPARATIVA PUBBLICA, PER TITOLI ED ESAMI, PER IL RECLUTAMENTO A TEMPO INDETERMINATO DI N. 1 DOCENTE DI PRIMA FASCIA, PROFILO DISCIPLINARE VIOLA, SAD AFAM005 (EX CODI/05) SU CATTEDRA A TEMPO DEFINITO, PRESSO IL CONSERVATORIO DI MUSICA DI MODENA E CARPI",
-    "figura": "Reclutamento a tempo indeterminato di n. 1 docente di prima fascia, profilo disciplinare Viola, SAD AFAM005 (ex CODI/05) su cattedra a tempo definito",
-    "ente": "Istituto Superiore di Studi Musicali O.Vecchi - A.Tonelli",
-    "posti": 1,
-    "scade": "2027-01-13",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9a3cf27e587a4e19b2e6748d448ea581"
-   },
-   {
-    "id": "7dccec8699b74f95bb78089e489b461e",
-    "profilo": null,
-    "titolo": "CONCORSO PER TITOLI ED ESAMI PER IL RECLUTAMENTO A TEMPO PIENO ED INDETERMINATO DI UN FUNZIONARIO TECNICO INFORMATICO",
-    "figura": "Personale T.A. AFAM Funzionario Tecnico Informatico",
-    "ente": "Istituto Superiore di Studi Musicali Vincenzo Bellini di Caltanissetta",
-    "posti": 1,
-    "scade": "2027-01-17",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7dccec8699b74f95bb78089e489b461e"
-   },
-   {
-    "id": "b43de6d8fecf47249d2fbc2ee16e3ed9",
-    "profilo": null,
-    "titolo": "BANDO PER IL RECLUTAMENTO A TEMPO PIENO E INDETERMINATO DI N. 1 DOCENTE DI PRIMA FASCIA PER LA CATTEDRA DI VIOLONCELLO AFAM 007 PRESSO IL CONSERVATORIO DI SIENA “RINALDOFRANCI”",
-    "figura": "Docente di prima fascia",
-    "ente": "Conservatorio di musica \"Rinaldo Franci\" di Siena",
-    "posti": 1,
-    "scade": "2026-12-28",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b43de6d8fecf47249d2fbc2ee16e3ed9"
-   }
-  ]
- },
- {
-  "gruppo": "tecnologo universitario / progetto di ricerca",
-  "bandi": 5,
-  "posti": 5,
-  "esempi": [
-   {
-    "id": "45fada5d747f4878a75528641814c865",
-    "profilo": null,
-    "titolo": "Concorso pubblico per titoli ed esami per l’assunzione di 1 persona, Area dei Tecnologi, a tempo pieno e indeterminato, di cui prioritariamente riservato ai volontari delle Forze Armate ai sensi del d.lgs. n. 66/2010 e ai soggetti disabili di cui all’art. 1 della legge n. 68/1999 e categorie equipar",
-    "figura": "Tecnologo",
-    "ente": "Universita' Iuav di Venezia",
-    "posti": 1,
-    "scade": "2027-01-18",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=45fada5d747f4878a75528641814c865"
-   },
-   {
-    "id": "1be63f5168c642f4a584456db039b8f6",
-    "profilo": null,
-    "titolo": "Concorso pubblico per titoli ed esami per l’assunzione di 1 persona, Area dei Tecnologi, a tempo pieno e indeterminato, di cui prioritariamente riservato ai volontari delle Forze Armate ai sensi del d.lgs. n. 66/2010 e ai soggetti disabili di cui all’art. 1 della legge n. 68/1999 e categorie equipar",
-    "figura": "Tecnologo",
-    "ente": "Universita' Iuav di Venezia",
-    "posti": 1,
-    "scade": "2027-01-18",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1be63f5168c642f4a584456db039b8f6"
-   },
-   {
-    "id": "747789b4d0c34f118a5a6c6bdd4ac02b",
-    "profilo": null,
-    "titolo": "Concorso pubblico, per titoli ed esami, per la copertura di n. 1 posto di Tecnologo, a tempo indeterminato e tempo pieno, a supporto tecnico-scientifico di modelli didattici e soluzioni tecnologiche innovative per la formazione universitaria e continua e della progettazione e attuazione di progetti ",
-    "figura": "Tecnologo a tempo indeterminato",
-    "ente": "Universita' degli Studi di Cagliari",
-    "posti": 1,
-    "scade": "2027-01-18",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=747789b4d0c34f118a5a6c6bdd4ac02b"
-   },
-   {
-    "id": "500671da3fe4489ea542a1378312b1dd",
-    "profilo": null,
-    "titolo": "SELEZIONE PER L'ASSUNZIONE DI N. 1 UNITA' DI TECNOLOGO DI SECONDO LIVELLO (CON INQUADRAMENTO STIPENDIALE DI CUI ALLA EX CATEGORIA D, POSIZIONE ECONOMICA D5), CON CONTRATTO DI LAVORO A TEMPO DETERMINATO (DURATA 3 ANNI), CON ORARIO DI LAVORO A TEMPO PIENO – DIPARTIMENTO DI SCIENZE MEDICHE – Progetto: ",
-    "figura": "TECNOLOGO DI SECONDO LIVELLO, EX CATEGORIA D, POSIZIONE ECONOMICA D5",
-    "ente": "Universita' degli Studi di Torino",
-    "posti": 1,
-    "scade": "2027-01-14",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=500671da3fe4489ea542a1378312b1dd"
-   },
-   {
-    "id": "b1ab3ac6044043e899ec374db6051795",
-    "profilo": null,
-    "titolo": "Università di Verona - Selezione pubblica, per esami, per il reclutamento di 1 tecnologo/a di secondo livello, G.S.D. 06/MEDS-26 – S.S.D. MED26/B Scienze delle professioni sanitarie tecniche diagnostiche, assistenziali e della prevenzione, presso il Dipartimento di Neuroscienze, Biomedicina e Movime",
-    "figura": "Tecnologo/a",
-    "ente": "Universita' degli Studi di Verona",
-    "posti": 1,
-    "scade": "2026-12-23",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b1ab3ac6044043e899ec374db6051795"
    }
   ]
  },
