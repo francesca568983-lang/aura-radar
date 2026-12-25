@@ -1,9 +1,19 @@
 [
  {
   "gruppo": "ALTRO",
-  "bandi": 25,
-  "posti": 406,
+  "bandi": 26,
+  "posti": 408,
   "esempi": [
+   {
+    "id": "7497f2a9f39c49a0823b19671e443168",
+    "profilo": null,
+    "titolo": "Bando di concorso pubblico per esami per la copertura di n. 2 posti a tempo pieno ed indeterminato nel profilo professionale di “Operaio” – Area degli Operatori Esperti, presso il Comune di Roccaraso (AQ)",
+    "figura": "Operai",
+    "ente": "Comune di Roccaraso",
+    "posti": 2,
+    "scade": "2027-01-22",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7497f2a9f39c49a0823b19671e443168"
+   },
    {
     "id": "994903b0e9d54c5890639adaa5b22541",
     "profilo": null,
@@ -43,16 +53,6 @@
     "posti": 1,
     "scade": "2027-01-22",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bba3d6422551470c9f05d146ce2f3c64"
-   },
-   {
-    "id": "6995357664834ef999fca65b6314fc18",
-    "profilo": null,
-    "titolo": "Ordine dei Dottori Commercialisti e degli Esperti Contabili di Ascoli Piceno",
-    "figura": "Area Assistenti ex B3-del Contratto Collettivo Nazionale di Lavoro per il personale del comparto Funzioni Centrali (ex Enti Pubblici non economici)",
-    "ente": "Ordine dei Dottori Commercialisti e degli Esperti Contabili di Ascoli Piceno",
-    "posti": 1,
-    "scade": "2027-01-22",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6995357664834ef999fca65b6314fc18"
    }
   ]
  },
@@ -85,8 +85,8 @@
  },
  {
   "gruppo": "ricercatore / borsista / incarichi di ricerca",
-  "bandi": 33,
-  "posti": 66,
+  "bandi": 31,
+  "posti": 58,
   "esempi": [
    {
     "id": "3e5ff13adc404dfabf1d9ba71183df25",
@@ -255,6 +255,63 @@
   ]
  },
  {
+  "gruppo": "cuoco / conducente / animatore",
+  "bandi": 5,
+  "posti": 9,
+  "esempi": [
+   {
+    "id": "fbf1862e5c5c4c359e0da555487143f1",
+    "profilo": null,
+    "titolo": "COMUNE DI CERTALDO (FI) - CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE DI N.1 DIPENDENTE A TEMPO INDETERMINATO - TEMPO PIENO - NEL PROFILO PROFESSIONALE DI “OPERATORE ESPERTO CUOCO E AIUTO CUOCO/AUSILIARIO ASILO NIDO” – AREA OPERATORI ESPERTI",
+    "figura": "Operatore Esperto Cuoco e Aiuto Cuoco / Ausiliario Asilo Nido",
+    "ente": "Comune di Certaldo",
+    "posti": 1,
+    "scade": "2027-01-13",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fbf1862e5c5c4c359e0da555487143f1"
+   },
+   {
+    "id": "d797e81282414357a7fc1da2e48697e5",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI “CUOCO” (CATEGORIA B - POSIZIONE ECONOMICA B1) NELLE CUCINE DEI NIDI E DELLE SCUOLE DELL’INFANZIA del Comune di Pordenone",
+    "figura": "cuoco",
+    "ente": "Comune di Pordenone",
+    "posti": 1,
+    "scade": "2027-01-13",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d797e81282414357a7fc1da2e48697e5"
+   },
+   {
+    "id": "e2fc2345c5bb45ba827bbc29ddb3cb96",
+    "profilo": null,
+    "titolo": "COMUNE DI ATRI",
+    "figura": "OPERATORE ESPERTO profilo professionale Cuoco",
+    "ente": "Comune di Atri",
+    "posti": 2,
+    "scade": "2027-01-09",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e2fc2345c5bb45ba827bbc29ddb3cb96"
+   },
+   {
+    "id": "28a4f76f8bfc49209b31302e7666aad8",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 2 POSTI DI “ANIMATORE” (AREA DEGLI ISTRUTTORI CCNL FUNZIONI LOCALI)",
+    "figura": "ANIMATORE",
+    "ente": "Asp Reggio Emilia Citta' delle Persone",
+    "posti": 2,
+    "scade": "2027-01-07",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=28a4f76f8bfc49209b31302e7666aad8"
+   },
+   {
+    "id": "421db7f29dee4722854d3c5b54ce7a7f",
+    "profilo": null,
+    "titolo": "BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 3 CUOCHI - AREA DEGLI OPERATORI ESPERTI",
+    "figura": "CUOCO - AREA OPERATORI ESPERTI",
+    "ente": "EnEA - Ente Educazione Assistenza",
+    "posti": 3,
+    "scade": "2027-01-04",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=421db7f29dee4722854d3c5b54ce7a7f"
+   }
+  ]
+ },
+ {
   "gruppo": "tecnologo universitario / progetto di ricerca",
   "bandi": 6,
   "posti": 8,
@@ -365,53 +422,6 @@
     "posti": 1,
     "scade": "2027-01-13",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9a3cf27e587a4e19b2e6748d448ea581"
-   }
-  ]
- },
- {
-  "gruppo": "cuoco / conducente / animatore",
-  "bandi": 4,
-  "posti": 8,
-  "esempi": [
-   {
-    "id": "d797e81282414357a7fc1da2e48697e5",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI “CUOCO” (CATEGORIA B - POSIZIONE ECONOMICA B1) NELLE CUCINE DEI NIDI E DELLE SCUOLE DELL’INFANZIA del Comune di Pordenone",
-    "figura": "cuoco",
-    "ente": "Comune di Pordenone",
-    "posti": 1,
-    "scade": "2027-01-13",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d797e81282414357a7fc1da2e48697e5"
-   },
-   {
-    "id": "e2fc2345c5bb45ba827bbc29ddb3cb96",
-    "profilo": null,
-    "titolo": "COMUNE DI ATRI",
-    "figura": "OPERATORE ESPERTO profilo professionale Cuoco",
-    "ente": "Comune di Atri",
-    "posti": 2,
-    "scade": "2027-01-09",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e2fc2345c5bb45ba827bbc29ddb3cb96"
-   },
-   {
-    "id": "28a4f76f8bfc49209b31302e7666aad8",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 2 POSTI DI “ANIMATORE” (AREA DEGLI ISTRUTTORI CCNL FUNZIONI LOCALI)",
-    "figura": "ANIMATORE",
-    "ente": "Asp Reggio Emilia Citta' delle Persone",
-    "posti": 2,
-    "scade": "2027-01-07",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=28a4f76f8bfc49209b31302e7666aad8"
-   },
-   {
-    "id": "421db7f29dee4722854d3c5b54ce7a7f",
-    "profilo": null,
-    "titolo": "BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 3 CUOCHI - AREA DEGLI OPERATORI ESPERTI",
-    "figura": "CUOCO - AREA OPERATORI ESPERTI",
-    "ente": "EnEA - Ente Educazione Assistenza",
-    "posti": 3,
-    "scade": "2027-01-04",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=421db7f29dee4722854d3c5b54ce7a7f"
    }
   ]
  },
