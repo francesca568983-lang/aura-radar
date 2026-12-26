@@ -1497,17 +1497,6 @@
 "struttura_letta": {}
 },
 {
-"id": "1e3c0083559e4354996596b5a2f15153",
-"profilo": "operaio-specializzato-operatore-tecnico",
-"titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 4 POSTI DI COLLABORATORE TECNICO (AREA DEGLI OPERATORI ESPERTI) A TEMPO PIENO E INDETERMINATO PRESSO IL SETTORE DELLE STRADE E DEI TRASPORTI DELLA PROVINCIA DI BRESCIA.",
-"figura": "Collaboratore Tecnico",
-"ente": "Provincia di Brescia",
-"posti": 4,
-"scade": "2026-12-25",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1e3c0083559e4354996596b5a2f15153",
-"struttura_letta": {}
-},
-{
 "id": "1e8e1a9bb368493f902cdcd7a49f7aed",
 "profilo": "istruttore-tecnico",
 "titolo": "PROVINCIA DI LECCO - SELEZIONE, PER SOLI ESAMI, PER L’ASSUNZIONE A TEMPO INDETERMINATO DI N. 4 ISTRUTTORI TECNICI – AREA DEGLI ISTRUTTORI (ex CATEGORIA C – POSIZIONE ECONOMICA C1), DI CUI N. 1 POSTO CIASCUNO A TEMPO PIENO PER I COMUNI DI BULCIAGO (LC), CERNUSCO LOMBARDONE (LC) E COSTA MASNAGA (LC) E",
@@ -2903,22 +2892,6 @@
 "scade": "2026-12-28",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=48a45eedb98f4d19a371dbb532645438",
 "struttura_letta": {}
-},
-{
-"id": "16cd1153c1ce4213af0d8eb3b0a41925",
-"profilo": "istruttore-tecnico",
-"titolo": "INDIZIONE CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 2 POSTI DI “ISTRUTTORE TECNICO - GEOMETRA” – AREA DEGLI ISTRUTTORI (CCNL FUNZIONI LOCALI 28/10/2026) – CON CONTRATTO DI LAVORO A TEMPO INDETERMINATO E PARZIALE AL 50%.",
-"figura": "istruttore tecnico",
-"ente": "Comune di Vico Equense",
-"posti": 2,
-"scade": "2026-12-25",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=16cd1153c1ce4213af0d8eb3b0a41925",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "La prova si intende superata se il candidato consegue una votazione di almeno 21/30"
-}
-}
 },
 {
 "id": "6881dc4f62a44992bfe0f3dd074b2477",
@@ -8247,28 +8220,6 @@
 "posti": 1,
 "scade": "2026-12-28",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9c2ae6e68cad41f897fc330433bdd817",
-"struttura_letta": {}
-},
-{
-"id": "7d2eee23331d41e59f1769df808b1dfe",
-"profilo": "personale-tecnico-amministrativo-universita",
-"titolo": "BANDO DI SELEZIONE PUBBLICA, PER SOLI ESAMI, PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO N. 1 POSTO PER IL PROFILO PROFESSIONALE DI OPERATORE (EX AREA I) - CCNL COMPARTO “ISTRUZIONE E RICERCA” 2019/2021 ALL. I E J – PER LE ESIGENZE DEL CONSERVATORIO STATALE DI MUSICA “LUISA D’ANNUNZIO” DI PESCAR",
-"figura": "Operatore (ex AREA I)",
-"ente": "CONSERVATORIO DI MUSICA LUISA D'ANNUNZIO",
-"posti": 1,
-"scade": "2026-12-25",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7d2eee23331d41e59f1769df808b1dfe",
-"struttura_letta": {}
-},
-{
-"id": "46b51d535dd344638442b21b58bb512e",
-"profilo": "personale-tecnico-amministrativo-universita",
-"titolo": "BANDO DI SELEZIONE PUBBLICA, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO N. 1 POSTO PER IL PROFILO PROFESSIONALE DI ASSISTENTE (EX AREA II) - CCNL COMPARTO “ISTRUZIONE E RICERCA” 2019/2021 ALL. I E J – PER LE ESIGENZE DEL CONSERVATORIO STATALE DI MUSICA “LUISA D’ANNUNZIO” DI",
-"figura": "Assistente (ex AREA II) settore amministrativo/gestionale",
-"ente": "CONSERVATORIO DI MUSICA LUISA D'ANNUNZIO",
-"posti": 1,
-"scade": "2026-12-25",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=46b51d535dd344638442b21b58bb512e",
 "struttura_letta": {}
 },
 {
