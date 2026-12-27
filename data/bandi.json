@@ -1707,22 +1707,6 @@
 }
 },
 {
-"id": "3b95c994116f402aba5d6a917e5ae97e",
-"profilo": "funzionario-informatico",
-"titolo": "Funzionario informatico digitale a tempo pieno e indeterminato",
-"figura": "Funzionario informatico digitale",
-"ente": "Autorita' di Bacino Distrettuale Delle Alpi Orientali",
-"posti": 3,
-"scade": "2026-12-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3b95c994116f402aba5d6a917e5ae97e",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "La prova si intende superata con una votazione di almeno 21/30"
-}
-}
-},
-{
 "id": "d93dfe8c27b9404eb1f20784e4a38b95",
 "profilo": "funzionario-informatico",
 "titolo": "COMUNE DI RIMINI_n. 2 posti di FUNZIONARIO INFORMATICO - Area dei funzionari e delle elevate qualificazioni. – Codice concorso: 2026-114-4.",
@@ -4969,17 +4953,6 @@
 }
 },
 {
-"id": "a83d08d1ad514e2d9dc81c0516866300",
-"profilo": "istruttore-amministrativo-contabile",
-"titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PARZIALE ED INDETERMINATO ISTRUTTORE AMMINISTRATIVO CONTABILE E TRIBUTI AREA ISTRUTTORI CCNL COMPARTO FUNZIONI LOCALI 16.11.2022 E CCNL 2022-2024",
-"figura": "ISTRUTTORE AMMINISTRATIVO CONTABILE",
-"ente": "Comune di Benestare",
-"posti": 1,
-"scade": "2026-12-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a83d08d1ad514e2d9dc81c0516866300",
-"struttura_letta": {}
-},
-{
 "id": "dc55f6548c20453c8386fa0d912b37dc",
 "profilo": "funzionario-amministrativo-contabile",
 "titolo": "CONCORSO PUBBLICO, PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO DI “Funzionario Amministrativo Contabile” a tempo pieno e indeterminato Area Funzionari e dell’Elevata Qualificazione - (CCNL Funzioni locali).",
@@ -7883,22 +7856,6 @@
 "struttura_letta": {}
 },
 {
-"id": "c8d038f93fa44dc8b6cfc0127f934965",
-"profilo": "istruttore-amministrativo",
-"titolo": "CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI UN POSTO, A TEMPO PIENO ED INDETERMINATO, DI ISTRUTTORE AMMINISTRATIVO PRESSO IL COMUNE DI CALCINATO",
-"figura": "Istruttore Amministrativo",
-"ente": "Comune di Calcinato",
-"posti": 1,
-"scade": "2026-12-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c8d038f93fa44dc8b6cfc0127f934965",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "it PROVINCIA DI BRESCIA PROVA ORALE Alla prova orale verranno ammessi solo i candidati che avranno superato la prova scritta con una votazione minima di 21/30"
-}
-}
-},
-{
 "id": "7b79e729f381408da5763d7689e6b4b7",
 "profilo": "istruttore-tecnico",
 "titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO AREA DEGLI ISTRUTTORI PROFILO PROFESSIONALE DI \"ISTRUTTORE TECNICO\" – DA ASSEGNARE AL SETTORE URBANISTICA ED ECOLOGIA, GESTIONE DEL TERRITORIO E DELL’AMBIENTE - COMUNE DI VERDELLINO",
@@ -8087,28 +8044,6 @@
 }
 },
 {
-"id": "f4816f58ecdd4c7cad1dc6603e745a16",
-"profilo": "istruttore-contabile",
-"titolo": "COMUNE DI LA VALLETTA BRIANZA - CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 1 POSTO DI \"ISTRUTTORE CONTABILE\" DA ASSEGNARE AL SERVIZIO TRIBUTI",
-"figura": "ISTRUTTORE CONTABILE",
-"ente": "Comune di La Valletta Brianza",
-"posti": 1,
-"scade": "2026-12-26",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f4816f58ecdd4c7cad1dc6603e745a16",
-"struttura_letta": {}
-},
-{
-"id": "f983d8a1396f4bc397c279c5e0db81dc",
-"profilo": "funzionario-tecnico",
-"titolo": "COMUNE DI LA VALLETTA BRIANZA - CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 1 POSTO DI \"FUNZIONARIO TECNICO\" AREA FUNZIONARI E DELLA E.Q. CON POSSIBILE CONFERIMENTO DI INCARICO DI ELEVATA QUALIFICAZIONE",
-"figura": "FUNZIONARIO TECNICO",
-"ente": "Comune di La Valletta Brianza",
-"posti": 1,
-"scade": "2026-12-26",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f983d8a1396f4bc397c279c5e0db81dc",
-"struttura_letta": {}
-},
-{
 "id": "c12eb5a9810a42d0aac7cd895f7e2b17",
 "profilo": "istruttore-amministrativo",
 "titolo": "BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER L’ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 1 (UNO) “ISTRUTTORE AMMINISTRATIVO” AREA DEGLI ISTRUTTORI ex-cat C - PRESSO IL COMUNE DI SAN VINCENZO – POSTO RISERVATO ESCLUSIVAMENTE AGLI ISCRITTI NELLE LISTE DI COLLOCAMENTO OBBLIGATORIO ART. 8 LEGGE 68",
@@ -8117,17 +8052,6 @@
 "posti": 1,
 "scade": "2026-12-28",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c12eb5a9810a42d0aac7cd895f7e2b17",
-"struttura_letta": {}
-},
-{
-"id": "980b9cfb500642f3b1456a1abc1ed2fb",
-"profilo": "funzionario-contabile",
-"titolo": "PROVINCIA DI LODI _ CENTRALE UNICA CONCORSI_CONCORSO PUBBLICO, PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 1 FUNZIONARIO AMMINISTRATIVO CONTABILE – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX CAT. D) PER IL COMUNE DI OSSAGO LODIGIANO",
-"figura": "FUNZIONARIO AMMINSTRATIVO-CONTABILE",
-"ente": "Provincia di Lodi",
-"posti": 1,
-"scade": "2026-12-27",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=980b9cfb500642f3b1456a1abc1ed2fb",
 "struttura_letta": {}
 },
 {

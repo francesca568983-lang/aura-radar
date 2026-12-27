@@ -11,7 +11,7 @@
     "figura": "Operai",
     "ente": "Comune di Roccaraso",
     "posti": 2,
-    "scade": "2027-01-22",
+    "scade": "2027-01-23",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7497f2a9f39c49a0823b19671e443168"
    },
    {
@@ -255,6 +255,63 @@
   ]
  },
  {
+  "gruppo": "tecnologo universitario / progetto di ricerca",
+  "bandi": 7,
+  "posti": 9,
+  "esempi": [
+   {
+    "id": "916df2dda0fd4a8f8fde019c2a34e789",
+    "profilo": null,
+    "titolo": "Selezione pubblica, per titoli ed esami, per il reclutamento di n. 1 unità di personale Tecnologo a tempo determinato, Area EP, per un periodo di 18 mesi, nell’ambito dell’accordo di collaborazione scientifica tra il Dipartimento di Ingegneria e il DRPC Sicilia .",
+    "figura": "n. 1  unità di personale Tecnologo a tempo determinato, Area EP",
+    "ente": "Universita' degli Studi di Messina",
+    "posti": 1,
+    "scade": "2027-01-26",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=916df2dda0fd4a8f8fde019c2a34e789"
+   },
+   {
+    "id": "75f9c1a77e044da289a376ae331adfaf",
+    "profilo": null,
+    "titolo": "Selezione pubblica, per titoli ed esami, per il reclutamento di n. 2 unità di Tecnologo a tempo determinato per 18 mesi, Area delle Elevate Professionalità, Settore Scientifico Tecnologico, in regime di tempo pieno per un totale di 36 ore settimanali medie nell’arco di un trimestre, nell’ambito del ",
+    "figura": "n. 2 unità di Tecnologo a tempo determinato per 18 mesi, Area delle Elevate Professionalità, Settore Scientifico Tecnologico, in regime di tempo pieno per un totale di 36 ore settimanali medie nell’arco di un trimestre",
+    "ente": "Universita' degli Studi di Messina",
+    "posti": 2,
+    "scade": "2027-01-23",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=75f9c1a77e044da289a376ae331adfaf"
+   },
+   {
+    "id": "9447e9f792314fd69ffade1a15c9655d",
+    "profilo": null,
+    "titolo": "SELEZIONE PER TITOLI ED ESAMI, PER N. 2 POSTI DA TECNOLOGO DI RICERCA (II LIVELLO, ex cat. D4) DA ASSUMERE MEDIANTE CONTRATTO DI LAVORO A TERMINE, TEMPO PIENO, PER 36 MESI, AI SENSI DELL’ART. 24-BIS DELLA L. N. 240/2010 E DEI C.C.N.L. VIGENTI , COMPARTO ISTRUZIONE E RICERCA-Sezione Università, nell'",
+    "figura": "Tecnologo di ricerca - ex art. 24 della l. n. 240/2010",
+    "ente": "Universita' Degli Studi G. d'Annunzio di Chieti",
+    "posti": 2,
+    "scade": "2027-01-21",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9447e9f792314fd69ffade1a15c9655d"
+   },
+   {
+    "id": "45fada5d747f4878a75528641814c865",
+    "profilo": null,
+    "titolo": "Concorso pubblico per titoli ed esami per l’assunzione di 1 persona, Area dei Tecnologi, a tempo pieno e indeterminato, di cui prioritariamente riservato ai volontari delle Forze Armate ai sensi del d.lgs. n. 66/2010 e ai soggetti disabili di cui all’art. 1 della legge n. 68/1999 e categorie equipar",
+    "figura": "Tecnologo",
+    "ente": "Universita' Iuav di Venezia",
+    "posti": 1,
+    "scade": "2027-01-18",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=45fada5d747f4878a75528641814c865"
+   },
+   {
+    "id": "1be63f5168c642f4a584456db039b8f6",
+    "profilo": null,
+    "titolo": "Concorso pubblico per titoli ed esami per l’assunzione di 1 persona, Area dei Tecnologi, a tempo pieno e indeterminato, di cui prioritariamente riservato ai volontari delle Forze Armate ai sensi del d.lgs. n. 66/2010 e ai soggetti disabili di cui all’art. 1 della legge n. 68/1999 e categorie equipar",
+    "figura": "Tecnologo",
+    "ente": "Universita' Iuav di Venezia",
+    "posti": 1,
+    "scade": "2027-01-18",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1be63f5168c642f4a584456db039b8f6"
+   }
+  ]
+ },
+ {
   "gruppo": "cuoco / conducente / animatore",
   "bandi": 5,
   "posti": 9,
@@ -308,63 +365,6 @@
     "posti": 3,
     "scade": "2027-01-04",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=421db7f29dee4722854d3c5b54ce7a7f"
-   }
-  ]
- },
- {
-  "gruppo": "tecnologo universitario / progetto di ricerca",
-  "bandi": 6,
-  "posti": 8,
-  "esempi": [
-   {
-    "id": "75f9c1a77e044da289a376ae331adfaf",
-    "profilo": null,
-    "titolo": "Selezione pubblica, per titoli ed esami, per il reclutamento di n. 2 unità di Tecnologo a tempo determinato per 18 mesi, Area delle Elevate Professionalità, Settore Scientifico Tecnologico, in regime di tempo pieno per un totale di 36 ore settimanali medie nell’arco di un trimestre, nell’ambito del ",
-    "figura": "n. 2 unità di Tecnologo a tempo determinato per 18 mesi, Area delle Elevate Professionalità, Settore Scientifico Tecnologico, in regime di tempo pieno per un totale di 36 ore settimanali medie nell’arco di un trimestre",
-    "ente": "Universita' degli Studi di Messina",
-    "posti": 2,
-    "scade": "2027-01-23",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=75f9c1a77e044da289a376ae331adfaf"
-   },
-   {
-    "id": "9447e9f792314fd69ffade1a15c9655d",
-    "profilo": null,
-    "titolo": "SELEZIONE PER TITOLI ED ESAMI, PER N. 2 POSTI DA TECNOLOGO DI RICERCA (II LIVELLO, ex cat. D4) DA ASSUMERE MEDIANTE CONTRATTO DI LAVORO A TERMINE, TEMPO PIENO, PER 36 MESI, AI SENSI DELL’ART. 24-BIS DELLA L. N. 240/2010 E DEI C.C.N.L. VIGENTI , COMPARTO ISTRUZIONE E RICERCA-Sezione Università, nell'",
-    "figura": "Tecnologo di ricerca - ex art. 24 della l. n. 240/2010",
-    "ente": "Universita' Degli Studi G. d'Annunzio di Chieti",
-    "posti": 2,
-    "scade": "2027-01-21",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9447e9f792314fd69ffade1a15c9655d"
-   },
-   {
-    "id": "45fada5d747f4878a75528641814c865",
-    "profilo": null,
-    "titolo": "Concorso pubblico per titoli ed esami per l’assunzione di 1 persona, Area dei Tecnologi, a tempo pieno e indeterminato, di cui prioritariamente riservato ai volontari delle Forze Armate ai sensi del d.lgs. n. 66/2010 e ai soggetti disabili di cui all’art. 1 della legge n. 68/1999 e categorie equipar",
-    "figura": "Tecnologo",
-    "ente": "Universita' Iuav di Venezia",
-    "posti": 1,
-    "scade": "2027-01-18",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=45fada5d747f4878a75528641814c865"
-   },
-   {
-    "id": "1be63f5168c642f4a584456db039b8f6",
-    "profilo": null,
-    "titolo": "Concorso pubblico per titoli ed esami per l’assunzione di 1 persona, Area dei Tecnologi, a tempo pieno e indeterminato, di cui prioritariamente riservato ai volontari delle Forze Armate ai sensi del d.lgs. n. 66/2010 e ai soggetti disabili di cui all’art. 1 della legge n. 68/1999 e categorie equipar",
-    "figura": "Tecnologo",
-    "ente": "Universita' Iuav di Venezia",
-    "posti": 1,
-    "scade": "2027-01-18",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1be63f5168c642f4a584456db039b8f6"
-   },
-   {
-    "id": "747789b4d0c34f118a5a6c6bdd4ac02b",
-    "profilo": null,
-    "titolo": "Concorso pubblico, per titoli ed esami, per la copertura di n. 1 posto di Tecnologo, a tempo indeterminato e tempo pieno, a supporto tecnico-scientifico di modelli didattici e soluzioni tecnologiche innovative per la formazione universitaria e continua e della progettazione e attuazione di progetti ",
-    "figura": "Tecnologo a tempo indeterminato",
-    "ente": "Universita' degli Studi di Cagliari",
-    "posti": 1,
-    "scade": "2027-01-18",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=747789b4d0c34f118a5a6c6bdd4ac02b"
    }
   ]
  },
