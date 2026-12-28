@@ -2,8 +2,18 @@
  {
   "gruppo": "ALTRO",
   "bandi": 25,
-  "posti": 407,
+  "posti": 417,
   "esempi": [
+   {
+    "id": "91c29b7d013b4633b0308fe037617ca0",
+    "profilo": null,
+    "titolo": "Guardia di Finanza. Concorso, per titoli ed esami, per il reclutamento di n. 12 tenenti in servizio permanente effettivo del ruolo tecnico-logistico-amministrativo del Corpo della guardia di finanza per l'anno 2026",
+    "figura": "Ufficiali",
+    "ente": "Guardia di Finanza - Centro di Reclutamento Roma",
+    "posti": 12,
+    "scade": "2027-01-27",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=91c29b7d013b4633b0308fe037617ca0"
+   },
    {
     "id": "7497f2a9f39c49a0823b19671e443168",
     "profilo": null,
@@ -11,7 +21,7 @@
     "figura": "Operai",
     "ente": "Comune di Roccaraso",
     "posti": 2,
-    "scade": "2027-01-23",
+    "scade": "2027-01-26",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7497f2a9f39c49a0823b19671e443168"
    },
    {
@@ -43,16 +53,6 @@
     "posti": 1,
     "scade": "2027-01-22",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ffeb007affd94d0d8c70db98ec12b93f"
-   },
-   {
-    "id": "bba3d6422551470c9f05d146ce2f3c64",
-    "profilo": null,
-    "titolo": "Concorso pubblico, per titoli ed esami, riservato esclusivamente ai soggetti appartenenti alle categorie di cui all’art. 1 della legge 68/99, Collaboratore Tecnico Enti di Ricerca VI liv. a tempo indeterminato per Biblioteche e Archivi Cod: 2026INAFCTER-OAA-Legge68-010",
-    "figura": "CTER VI livello",
-    "ente": "Istituto Nazionale di Astrofisica - INAF",
-    "posti": 1,
-    "scade": "2027-01-22",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bba3d6422551470c9f05d146ce2f3c64"
    }
   ]
  },
@@ -85,9 +85,29 @@
  },
  {
   "gruppo": "ricercatore / borsista / incarichi di ricerca",
-  "bandi": 31,
-  "posti": 58,
+  "bandi": 33,
+  "posti": 86,
   "esempi": [
+   {
+    "id": "0b41457d18cc4460972a0bb3899b369e",
+    "profilo": null,
+    "titolo": "Bando per 27 Ricercatori, Terzo Livello Professionale, per le esigenze di tutte le macroaree tematiche",
+    "figura": "Ricercatore III livello professionale",
+    "ente": "Istituto Nazionale di Astrofisica - INAF",
+    "posti": 27,
+    "scade": "2027-01-27",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0b41457d18cc4460972a0bb3899b369e"
+   },
+   {
+    "id": "68f839dfd689401fb0c4b8a8d5deba09",
+    "profilo": null,
+    "titolo": "un concorso pubblico, per titoli ed esami, ai fini della copertura Bando di concorso per posto di \"Primo Tecnologo\", Secondo Livello Professionale, con rapporto di lavoro a tempo indeterminato",
+    "figura": "Primo Tecnologo II livello Professionale",
+    "ente": "Istituto Nazionale di Astrofisica - INAF",
+    "posti": 1,
+    "scade": "2027-01-27",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=68f839dfd689401fb0c4b8a8d5deba09"
+   },
    {
     "id": "3e5ff13adc404dfabf1d9ba71183df25",
     "profilo": null,
@@ -117,33 +137,13 @@
     "posti": 1,
     "scade": "2027-01-22",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0fce88265f18407d86cdf99537f87cf8"
-   },
-   {
-    "id": "bfaa70a678504a608febcd4c7800cb50",
-    "profilo": null,
-    "titolo": "BANDO CNR N. 367.656 RIC IPCF",
-    "figura": "Ricercatore III livello professionale",
-    "ente": "Consiglio Nazionale delle Ricerche - CNR",
-    "posti": 1,
-    "scade": "2027-01-22",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bfaa70a678504a608febcd4c7800cb50"
-   },
-   {
-    "id": "c23c540a741240e281e24433d93f86d7",
-    "profilo": null,
-    "titolo": "BANDO CNR N. 367.657 RIC ICCOM",
-    "figura": "Ricercatore III livello professionale",
-    "ente": "Consiglio Nazionale delle Ricerche - CNR",
-    "posti": 2,
-    "scade": "2027-01-22",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c23c540a741240e281e24433d93f86d7"
    }
   ]
  },
  {
   "gruppo": "dirigente sanitario / psicologo / altre professioni sanitarie dirigenziali",
-  "bandi": 7,
-  "posti": 16,
+  "bandi": 5,
+  "posti": 11,
   "esempi": [
    {
     "id": "9f52c76a21094c998a64107cfdf1a6d5",
@@ -186,14 +186,14 @@
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=27600b98ee6f48ec8b74bd47a410de95"
    },
    {
-    "id": "42311d40cccd4addbaf0f91117302aeb",
+    "id": "03ffdcbfc3fb4db19bb691a3a9246aeb",
     "profilo": null,
-    "titolo": "AVVISO PUBBLICO DI SELEZIONE PER ESAMI PER L'ASSUNZIONE DI N. 4 UNITÀ DI PERSONALE CON CONTRATTO DI LAVORO A TEMPO PARZIALE (18 ore) E DETERMINATO (36 MESI), DA DESTINARE AL CENTRO FAMIGLIA, INQUADRATE NELL'AREA DEI FUNZIONARI DEL CCNL COMPARTO FUNZIONI LOCALI.",
-    "figura": "FUNZIONARIO PSICOLOGO - FUNZIONARIO EDUCATORE PROFESSIONALE - FUNZIONARIO MEDIATORE FAMILIARE",
-    "ente": "AZIENDA SPECIALE SELE INCLUSIONE - AZIENDA TERRITORIALE PER I SERVIZI ALLA PERSONA",
-    "posti": 4,
-    "scade": "2026-12-27",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=42311d40cccd4addbaf0f91117302aeb"
+    "titolo": "Revoca concorso pubblico per n. 6 posti di Dirigente Psicologo",
+    "figura": "Dirigente Psicologo",
+    "ente": "Azienda Sanitaria Provinciale Ragusa",
+    "posti": 6,
+    "scade": "2027-08-05",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=03ffdcbfc3fb4db19bb691a3a9246aeb"
    }
   ]
  },
@@ -370,8 +370,8 @@
  },
  {
   "gruppo": "docente universitario/AFAM",
-  "bandi": 8,
-  "posti": 8,
+  "bandi": 7,
+  "posti": 7,
   "esempi": [
    {
     "id": "712624c76000469e9024c8f6e1bcbcc5",
