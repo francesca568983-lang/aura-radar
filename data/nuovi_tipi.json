@@ -1,9 +1,29 @@
 [
  {
   "gruppo": "ALTRO",
-  "bandi": 27,
-  "posti": 416,
+  "bandi": 28,
+  "posti": 339,
   "esempi": [
+   {
+    "id": "78f0dd4aadc64abaa62939effc5cf07e",
+    "profilo": null,
+    "titolo": "COMUNE DI LODI - CONCORSO PUBBLICO, PER ESAMI, PER L’ASSUNZIONE A TEMPO PARZIALE (18 ORE) E INDETERMINATO DI N. 2 UNITA’ NEL PROFILO DI OPERATORE ESPERTO AUSILIARIO DEL TRAFFICO – AREA DEGLI OPERATORI ESPERTI – con riserva di 1 posto a favore dei volontari delle FFAA",
+    "figura": "AUSILIARI DEL TRAFFICO",
+    "ente": "Comune di Lodi",
+    "posti": 2,
+    "scade": "2027-01-28",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=78f0dd4aadc64abaa62939effc5cf07e"
+   },
+   {
+    "id": "e2f2b8fc94694a47995e7d40fe3fd19f",
+    "profilo": null,
+    "titolo": "Procedura selettiva pubblica, per esami, per la copertura a tempo pieno e indeterminato di un posto di categoria giuridica AREA DEGLI OPERATORI ESPERTI (ex cat.B3) da destinare all’AREA TECNICA.",
+    "figura": "AREA DEGLI OPERATORI ESPERTI (ex cat.B3)",
+    "ente": "Comune di Corropoli",
+    "posti": 1,
+    "scade": "2027-01-29",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e2f2b8fc94694a47995e7d40fe3fd19f"
+   },
    {
     "id": "8dbd932dbae844388779585069a25d90",
     "profilo": null,
@@ -33,26 +53,6 @@
     "posti": 1,
     "scade": "2027-01-18",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=031290cb93df4f0e905131b52240031b"
-   },
-   {
-    "id": "91c29b7d013b4633b0308fe037617ca0",
-    "profilo": null,
-    "titolo": "Guardia di Finanza. Concorso, per titoli ed esami, per il reclutamento di n. 12 tenenti in servizio permanente effettivo del ruolo tecnico-logistico-amministrativo del Corpo della guardia di finanza per l'anno 2026",
-    "figura": "Ufficiali",
-    "ente": "Guardia di Finanza - Centro di Reclutamento Roma",
-    "posti": 12,
-    "scade": "2027-01-27",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=91c29b7d013b4633b0308fe037617ca0"
-   },
-   {
-    "id": "7497f2a9f39c49a0823b19671e443168",
-    "profilo": null,
-    "titolo": "Bando di concorso pubblico per esami per la copertura di n. 2 posti a tempo pieno ed indeterminato nel profilo professionale di “Operaio” – Area degli Operatori Esperti, presso il Comune di Roccaraso (AQ)",
-    "figura": "Operai",
-    "ente": "Comune di Roccaraso",
-    "posti": 2,
-    "scade": "2027-01-26",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7497f2a9f39c49a0823b19671e443168"
    }
   ]
  },
@@ -88,6 +88,16 @@
   "bandi": 33,
   "posti": 86,
   "esempi": [
+   {
+    "id": "d99556372b4e47308a783f6fdb2ff974",
+    "profilo": null,
+    "titolo": "COMUNE DI CABIATE - CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA, A TEMPO PIENO ED INDETERMINATO DI N. 1 POSTO DI \" ISTRUTTORE DIRETTIVO TECNICO” – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX CAT. D) DA ASSEGNARE ALL’AREA TECNICA - TERRITORIO, CITTÀ E AMBIENTE",
+    "figura": "ISTRUTTORE TECNICO – AREA DEI FUNZIONARI E DELLE E.Q. - DA ASSEGNARE ALL’AREA TECNICA – TERRITORIO, CITTA’ E AMBIENTE.",
+    "ente": "Comune di Cabiate",
+    "posti": 1,
+    "scade": "2027-01-29",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d99556372b4e47308a783f6fdb2ff974"
+   },
    {
     "id": "8a3a28575ea64eca93172c9710c02d51",
     "profilo": null,
@@ -127,16 +137,63 @@
     "posti": 1,
     "scade": "2027-01-22",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3e5ff13adc404dfabf1d9ba71183df25"
+   }
+  ]
+ },
+ {
+  "gruppo": "dirigente tecnico / altri dirigenti",
+  "bandi": 12,
+  "posti": 15,
+  "esempi": [
+   {
+    "id": "6dc02042cbbf4038ac32a849412ea3d0",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO PER TITOLI ED ESAMI A N. 1 POSTO DI QUALIFICA DIRIGENZIALE A TEMPO INDETERMINATO NELL’AMBITO DELL’AREA “IMPATTO E PARTNERSHIP\"",
+    "figura": "DIRIGENTE",
+    "ente": "Istituto Ricerche Economico Sociali del Piemonte",
+    "posti": 1,
+    "scade": "2027-02-01",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6dc02042cbbf4038ac32a849412ea3d0"
    },
    {
-    "id": "e1ec07fef3c5475694d1db5d2a05835d",
+    "id": "c7f561c1d4ef4ee5be20c9a1d0f68661",
     "profilo": null,
-    "titolo": "BANDO CNR N. 367.654 RIC ICB",
-    "figura": "Ricercatore III livello professionale",
-    "ente": "Consiglio Nazionale delle Ricerche - CNR",
+    "titolo": "CONCORSO PUBBLICO PER TITOLI ED ESAMI PER LA COPERTURA DI N. 1 UNITA' DI PERSONALE CON QUALIFICA DIRIGENZIALE A TEMPO PIENO E INDETERMINATO DA DESTINARE AD UN'AREA DI RICERCA",
+    "figura": "DIRIGENTE",
+    "ente": "Istituto Ricerche Economico Sociali del Piemonte",
     "posti": 1,
-    "scade": "2027-01-22",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e1ec07fef3c5475694d1db5d2a05835d"
+    "scade": "2027-02-01",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c7f561c1d4ef4ee5be20c9a1d0f68661"
+   },
+   {
+    "id": "595f3ca1698641e294d1c492c22080e9",
+    "profilo": null,
+    "titolo": "Agenzia Piemonte Lavoro - Concorso pubblico per esami per il reclutamento di n. 4 Dirigenti Esperti in Politiche per il Lavoro",
+    "figura": "Dirigente Esperto in Politiche per il Lavoro",
+    "ente": "Agenzia Piemonte Lavoro",
+    "posti": 4,
+    "scade": "2027-01-28",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=595f3ca1698641e294d1c492c22080e9"
+   },
+   {
+    "id": "ce720c31dd0a4787b67e63802e2fd2b9",
+    "profilo": null,
+    "titolo": "COMUNE DI SAN GIOVANNI IN PERSICETO - CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE A TEMPO PIENO E INDETERMINATO PRESSO IL COMUNE DI SAN GIOVANNI IN PERSICETO – AREA SERVIZI ALLA PERSONA.",
+    "figura": "DIRIGENTE",
+    "ente": "Comune di San Giovanni In Persiceto",
+    "posti": 1,
+    "scade": "2027-01-19",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ce720c31dd0a4787b67e63802e2fd2b9"
+   },
+   {
+    "id": "6a645abe094b4656af4ef5cfb7a6df7a",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER IL RECLUTAMENTO DI N. 1 DIRIGENTE A TEMPO INDETERMINATO E A TEMPO PIENO, DI SECONDA FASCIA, PER LE ESIGENZE DELL’AREA RICERCA, DOTTORATO, TERZA MISSIONE E CULTURA DELL’UNIVERSITÀ DEGLI STUDI DI MODENA E REGGIO EMILIA.",
+    "figura": "Dirigente",
+    "ente": "Universita' degli Studi di Modena e Reggio Emilia",
+    "posti": 1,
+    "scade": "2027-01-29",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6a645abe094b4656af4ef5cfb7a6df7a"
    }
   ]
  },
@@ -308,63 +365,6 @@
     "posti": 3,
     "scade": "2027-01-04",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=421db7f29dee4722854d3c5b54ce7a7f"
-   }
-  ]
- },
- {
-  "gruppo": "dirigente tecnico / altri dirigenti",
-  "bandi": 9,
-  "posti": 9,
-  "esempi": [
-   {
-    "id": "ce720c31dd0a4787b67e63802e2fd2b9",
-    "profilo": null,
-    "titolo": "COMUNE DI SAN GIOVANNI IN PERSICETO - CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE A TEMPO PIENO E INDETERMINATO PRESSO IL COMUNE DI SAN GIOVANNI IN PERSICETO – AREA SERVIZI ALLA PERSONA.",
-    "figura": "DIRIGENTE",
-    "ente": "Comune di San Giovanni In Persiceto",
-    "posti": 1,
-    "scade": "2027-01-19",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ce720c31dd0a4787b67e63802e2fd2b9"
-   },
-   {
-    "id": "6a645abe094b4656af4ef5cfb7a6df7a",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER IL RECLUTAMENTO DI N. 1 DIRIGENTE A TEMPO INDETERMINATO E A TEMPO PIENO, DI SECONDA FASCIA, PER LE ESIGENZE DELL’AREA RICERCA, DOTTORATO, TERZA MISSIONE E CULTURA DELL’UNIVERSITÀ DEGLI STUDI DI MODENA E REGGIO EMILIA.",
-    "figura": "Dirigente",
-    "ente": "Universita' degli Studi di Modena e Reggio Emilia",
-    "posti": 1,
-    "scade": "2027-01-29",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6a645abe094b4656af4ef5cfb7a6df7a"
-   },
-   {
-    "id": "60adb5af48994723a29bbb34ee88860c",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER IL RECLUTAMENTO DI N. 1 DIRIGENTE A TEMPO INDETERMINATO E A TEMPO PIENO, DI SECONDA FASCIA, PER LE ESIGENZE DELLA DIREZIONE DIDATTICA DELL’UNIVERSITÀ DEGLI STUDI DI MODENA E REGGIO EMILIA.",
-    "figura": "Dirigente",
-    "ente": "Universita' degli Studi di Modena e Reggio Emilia",
-    "posti": 1,
-    "scade": "2027-01-29",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=60adb5af48994723a29bbb34ee88860c"
-   },
-   {
-    "id": "d64a0eab70384305b6a6cf6cd3136523",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA, A TEMPO PIENO ED INDETERMINATO, DEL POSTO DI DIRIGENTE DEL SETTORE AFFARI GENERALI E SERVIZI SOCIO-CULTURALI",
-    "figura": "DIRIGENTE",
-    "ente": "Comune di Vittorio Veneto",
-    "posti": 1,
-    "scade": "2027-01-20",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d64a0eab70384305b6a6cf6cd3136523"
-   },
-   {
-    "id": "8dfa198039e4482f8d3cd4aa75392e04",
-    "profilo": null,
-    "titolo": "Concorso pubblico per l’assunzione in prova di 6 unità di personale nella carriera dei dirigenti di ruolo di ARERA",
-    "figura": "Dirigente",
-    "ente": "Autorita' di Regolazione per Energia Reti e Ambiente",
-    "posti": 1,
-    "scade": "2027-01-20",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8dfa198039e4482f8d3cd4aa75392e04"
    }
   ]
  },
