@@ -5,6 +5,16 @@
   "posti": 339,
   "esempi": [
    {
+    "id": "e70ab344b4614683bcc180b03637bf94",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER IL CONFERIMENTO A TEMPO INDETERMINATO DI UN POSTO PER L’ACCESSO AL PROFILO PROFESSIONALE DI DIRIGENTE AREA STUDENTI",
+    "figura": "Dirigenti",
+    "ente": "A.Di.S.U.R.C. Azienda per Il Diritto allo Studio Universitario della Regione Campania",
+    "posti": 1,
+    "scade": "2027-01-29",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e70ab344b4614683bcc180b03637bf94"
+   },
+   {
     "id": "78f0dd4aadc64abaa62939effc5cf07e",
     "profilo": null,
     "titolo": "COMUNE DI LODI - CONCORSO PUBBLICO, PER ESAMI, PER L’ASSUNZIONE A TEMPO PARZIALE (18 ORE) E INDETERMINATO DI N. 2 UNITA’ NEL PROFILO DI OPERATORE ESPERTO AUSILIARIO DEL TRAFFICO – AREA DEGLI OPERATORI ESPERTI – con riserva di 1 posto a favore dei volontari delle FFAA",
@@ -43,16 +53,6 @@
     "posti": 2,
     "scade": "2027-01-28",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=95da6bd98e3b466ab4e5c41b66964333"
-   },
-   {
-    "id": "031290cb93df4f0e905131b52240031b",
-    "profilo": null,
-    "titolo": "BANDO DI CONCORSO per titoli ed esami per l'assunzione di un'unità di personale dipendente a tempo indeterminato e parziale da impiegare presso l'Ordine delle Professioni Infermieristiche di Asti appartenente all'Area Professionale degli Operatori - CCNL Comparto Funzioni Centrali 2025-2027",
-    "figura": "Area Professionale degli Operatori-CCNL Comparto Funzioni Centrali 2025-2027",
-    "ente": "Ordine delle Professioni Infermieristiche di Asti",
-    "posti": 1,
-    "scade": "2027-01-18",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=031290cb93df4f0e905131b52240031b"
    }
   ]
  },
@@ -85,9 +85,19 @@
  },
  {
   "gruppo": "ricercatore / borsista / incarichi di ricerca",
-  "bandi": 33,
-  "posti": 86,
+  "bandi": 27,
+  "posti": 54,
   "esempi": [
+   {
+    "id": "dc815024b9d54e16afe695c403905782",
+    "profilo": null,
+    "titolo": "Comune di Cecina - Selezione pubblica per esami per l’assunzione a tempo indeterminato e pieno di n. 1 unità nel profilo professionale di “Istruttore tecnico”, Area degli Istruttori, da destinare al Settore II “Lavori pubblici e decoro urbano” – Ufficio Manutenzioni",
+    "figura": "istruttore tecnico assegnato all'Ufficio Manutenzioni del Settore II Lavori Pubblici e decoro urbano",
+    "ente": "Comune di Cecina",
+    "posti": 1,
+    "scade": "2027-01-29",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=dc815024b9d54e16afe695c403905782"
+   },
    {
     "id": "d99556372b4e47308a783f6fdb2ff974",
     "profilo": null,
@@ -127,24 +137,44 @@
     "posti": 1,
     "scade": "2027-01-27",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=68f839dfd689401fb0c4b8a8d5deba09"
-   },
-   {
-    "id": "3e5ff13adc404dfabf1d9ba71183df25",
-    "profilo": null,
-    "titolo": "BANDO CNR N. 367.653 RIC ICB",
-    "figura": "Ricercatore III livello professionale",
-    "ente": "Consiglio Nazionale delle Ricerche - CNR",
-    "posti": 1,
-    "scade": "2027-01-22",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3e5ff13adc404dfabf1d9ba71183df25"
    }
   ]
  },
  {
   "gruppo": "dirigente tecnico / altri dirigenti",
-  "bandi": 12,
-  "posti": 15,
+  "bandi": 15,
+  "posti": 19,
   "esempi": [
+   {
+    "id": "3bb152e5dcdb4382ab6b55a74d766f20",
+    "profilo": null,
+    "titolo": "Concorso pubblico per 2 posti di Dirigente",
+    "figura": "Dirigente",
+    "ente": "Comune di Formia",
+    "posti": 2,
+    "scade": "2027-01-20",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3bb152e5dcdb4382ab6b55a74d766f20"
+   },
+   {
+    "id": "a088aeaa9c4540f0bd9f49e811040647",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER IL CONFERIMENTO A TEMPO INDETERMINATO DI UN POSTO PER L’ACCESSO AL PROFILO PROFESSIONALE DI DIRIGENTE TECNICO – AREA INFRASTRUTTURE",
+    "figura": "Dirigente",
+    "ente": "A.Di.S.U.R.C. Azienda per Il Diritto allo Studio Universitario della Regione Campania",
+    "posti": 1,
+    "scade": "2027-01-29",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a088aeaa9c4540f0bd9f49e811040647"
+   },
+   {
+    "id": "6250e8e5736a49239b01bf1147c20ca8",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI \"DIRIGENTE\" DI AREA AMMINISTRATIVA DA ASSEGNARE AL SETTORE SOCIALE - CULTURA - TURISMO DEL COMUNE DI GUBBIO",
+    "figura": "DIRIGENTE",
+    "ente": "Comune di Gubbio",
+    "posti": 1,
+    "scade": "2027-01-29",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6250e8e5736a49239b01bf1147c20ca8"
+   },
    {
     "id": "6dc02042cbbf4038ac32a849412ea3d0",
     "profilo": null,
@@ -152,7 +182,7 @@
     "figura": "DIRIGENTE",
     "ente": "Istituto Ricerche Economico Sociali del Piemonte",
     "posti": 1,
-    "scade": "2027-02-01",
+    "scade": "2027-01-29",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6dc02042cbbf4038ac32a849412ea3d0"
    },
    {
@@ -162,38 +192,65 @@
     "figura": "DIRIGENTE",
     "ente": "Istituto Ricerche Economico Sociali del Piemonte",
     "posti": 1,
-    "scade": "2027-02-01",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c7f561c1d4ef4ee5be20c9a1d0f68661"
-   },
-   {
-    "id": "595f3ca1698641e294d1c492c22080e9",
-    "profilo": null,
-    "titolo": "Agenzia Piemonte Lavoro - Concorso pubblico per esami per il reclutamento di n. 4 Dirigenti Esperti in Politiche per il Lavoro",
-    "figura": "Dirigente Esperto in Politiche per il Lavoro",
-    "ente": "Agenzia Piemonte Lavoro",
-    "posti": 4,
-    "scade": "2027-01-28",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=595f3ca1698641e294d1c492c22080e9"
-   },
-   {
-    "id": "ce720c31dd0a4787b67e63802e2fd2b9",
-    "profilo": null,
-    "titolo": "COMUNE DI SAN GIOVANNI IN PERSICETO - CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE A TEMPO PIENO E INDETERMINATO PRESSO IL COMUNE DI SAN GIOVANNI IN PERSICETO – AREA SERVIZI ALLA PERSONA.",
-    "figura": "DIRIGENTE",
-    "ente": "Comune di San Giovanni In Persiceto",
-    "posti": 1,
-    "scade": "2027-01-19",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ce720c31dd0a4787b67e63802e2fd2b9"
-   },
-   {
-    "id": "6a645abe094b4656af4ef5cfb7a6df7a",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER IL RECLUTAMENTO DI N. 1 DIRIGENTE A TEMPO INDETERMINATO E A TEMPO PIENO, DI SECONDA FASCIA, PER LE ESIGENZE DELL’AREA RICERCA, DOTTORATO, TERZA MISSIONE E CULTURA DELL’UNIVERSITÀ DEGLI STUDI DI MODENA E REGGIO EMILIA.",
-    "figura": "Dirigente",
-    "ente": "Universita' degli Studi di Modena e Reggio Emilia",
-    "posti": 1,
     "scade": "2027-01-29",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6a645abe094b4656af4ef5cfb7a6df7a"
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c7f561c1d4ef4ee5be20c9a1d0f68661"
+   }
+  ]
+ },
+ {
+  "gruppo": "cuoco / conducente / animatore",
+  "bandi": 6,
+  "posti": 15,
+  "esempi": [
+   {
+    "id": "275d48509ad941708aa7b7bdbfde8d89",
+    "profilo": null,
+    "titolo": "SELEZIONE PUBBLICA, PER SOLI ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO, SIA A TEMPO PIENO CHE A TEMPO PARZIALE DI COMPLESSIVI 6 POSTI DI ANIMATORE – AREA DEGLI ISTRUTTORI CCNL FUNZIONI LOCALI, CON RISERVA DI N. 2 POSTI A FAVORE DEI VOLONTARI DELLE FF.AA. E DI N. 1 POSTO A FAVORE DEGLI OPERATORI ",
+    "figura": "Animatore",
+    "ente": "ASP Citta' di Bologna",
+    "posti": 6,
+    "scade": "2027-01-29",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=275d48509ad941708aa7b7bdbfde8d89"
+   },
+   {
+    "id": "fbf1862e5c5c4c359e0da555487143f1",
+    "profilo": null,
+    "titolo": "COMUNE DI CERTALDO (FI) - CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE DI N.1 DIPENDENTE A TEMPO INDETERMINATO - TEMPO PIENO - NEL PROFILO PROFESSIONALE DI “OPERATORE ESPERTO CUOCO E AIUTO CUOCO/AUSILIARIO ASILO NIDO” – AREA OPERATORI ESPERTI",
+    "figura": "Operatore Esperto Cuoco e Aiuto Cuoco / Ausiliario Asilo Nido",
+    "ente": "Comune di Certaldo",
+    "posti": 1,
+    "scade": "2027-01-13",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fbf1862e5c5c4c359e0da555487143f1"
+   },
+   {
+    "id": "d797e81282414357a7fc1da2e48697e5",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI “CUOCO” (CATEGORIA B - POSIZIONE ECONOMICA B1) NELLE CUCINE DEI NIDI E DELLE SCUOLE DELL’INFANZIA del Comune di Pordenone",
+    "figura": "cuoco",
+    "ente": "Comune di Pordenone",
+    "posti": 1,
+    "scade": "2027-01-13",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d797e81282414357a7fc1da2e48697e5"
+   },
+   {
+    "id": "e2fc2345c5bb45ba827bbc29ddb3cb96",
+    "profilo": null,
+    "titolo": "COMUNE DI ATRI",
+    "figura": "OPERATORE ESPERTO profilo professionale Cuoco",
+    "ente": "Comune di Atri",
+    "posti": 2,
+    "scade": "2027-01-09",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e2fc2345c5bb45ba827bbc29ddb3cb96"
+   },
+   {
+    "id": "28a4f76f8bfc49209b31302e7666aad8",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 2 POSTI DI “ANIMATORE” (AREA DEGLI ISTRUTTORI CCNL FUNZIONI LOCALI)",
+    "figura": "ANIMATORE",
+    "ente": "Asp Reggio Emilia Citta' delle Persone",
+    "posti": 2,
+    "scade": "2027-01-07",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=28a4f76f8bfc49209b31302e7666aad8"
    }
   ]
  },
@@ -229,7 +286,7 @@
     "figura": "Funzionario Tecnico Veterinario, categoria D",
     "ente": "Agenzia per lo sviluppo e la valorizzazione ippica -  ASVI Sardegna ",
     "posti": 1,
-    "scade": "2026-12-31",
+    "scade": "2027-01-07",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d81956f2692e4d639af9e1740614f954"
    },
    {
@@ -312,66 +369,9 @@
   ]
  },
  {
-  "gruppo": "cuoco / conducente / animatore",
-  "bandi": 5,
-  "posti": 9,
-  "esempi": [
-   {
-    "id": "fbf1862e5c5c4c359e0da555487143f1",
-    "profilo": null,
-    "titolo": "COMUNE DI CERTALDO (FI) - CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE DI N.1 DIPENDENTE A TEMPO INDETERMINATO - TEMPO PIENO - NEL PROFILO PROFESSIONALE DI “OPERATORE ESPERTO CUOCO E AIUTO CUOCO/AUSILIARIO ASILO NIDO” – AREA OPERATORI ESPERTI",
-    "figura": "Operatore Esperto Cuoco e Aiuto Cuoco / Ausiliario Asilo Nido",
-    "ente": "Comune di Certaldo",
-    "posti": 1,
-    "scade": "2027-01-13",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fbf1862e5c5c4c359e0da555487143f1"
-   },
-   {
-    "id": "d797e81282414357a7fc1da2e48697e5",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI “CUOCO” (CATEGORIA B - POSIZIONE ECONOMICA B1) NELLE CUCINE DEI NIDI E DELLE SCUOLE DELL’INFANZIA del Comune di Pordenone",
-    "figura": "cuoco",
-    "ente": "Comune di Pordenone",
-    "posti": 1,
-    "scade": "2027-01-13",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d797e81282414357a7fc1da2e48697e5"
-   },
-   {
-    "id": "e2fc2345c5bb45ba827bbc29ddb3cb96",
-    "profilo": null,
-    "titolo": "COMUNE DI ATRI",
-    "figura": "OPERATORE ESPERTO profilo professionale Cuoco",
-    "ente": "Comune di Atri",
-    "posti": 2,
-    "scade": "2027-01-09",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e2fc2345c5bb45ba827bbc29ddb3cb96"
-   },
-   {
-    "id": "28a4f76f8bfc49209b31302e7666aad8",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 2 POSTI DI “ANIMATORE” (AREA DEGLI ISTRUTTORI CCNL FUNZIONI LOCALI)",
-    "figura": "ANIMATORE",
-    "ente": "Asp Reggio Emilia Citta' delle Persone",
-    "posti": 2,
-    "scade": "2027-01-07",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=28a4f76f8bfc49209b31302e7666aad8"
-   },
-   {
-    "id": "421db7f29dee4722854d3c5b54ce7a7f",
-    "profilo": null,
-    "titolo": "BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 3 CUOCHI - AREA DEGLI OPERATORI ESPERTI",
-    "figura": "CUOCO - AREA OPERATORI ESPERTI",
-    "ente": "EnEA - Ente Educazione Assistenza",
-    "posti": 3,
-    "scade": "2027-01-04",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=421db7f29dee4722854d3c5b54ce7a7f"
-   }
-  ]
- },
- {
   "gruppo": "docente universitario/AFAM",
-  "bandi": 7,
-  "posti": 7,
+  "bandi": 6,
+  "posti": 6,
   "esempi": [
    {
     "id": "712624c76000469e9024c8f6e1bcbcc5",
