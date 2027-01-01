@@ -1,8 +1,8 @@
 [
  {
   "gruppo": "ALTRO",
-  "bandi": 28,
-  "posti": 339,
+  "bandi": 27,
+  "posti": 338,
   "esempi": [
    {
     "id": "e70ab344b4614683bcc180b03637bf94",
@@ -142,9 +142,29 @@
  },
  {
   "gruppo": "dirigente tecnico / altri dirigenti",
-  "bandi": 15,
-  "posti": 19,
+  "bandi": 16,
+  "posti": 20,
   "esempi": [
+   {
+    "id": "67a7b02d230b42cc849f78b3b99a0b4e",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO NEL PROFILO PROFESSIONALE DI DIRIGENTE COMANDANTE AREA POLIZIA LOCALE, CON CONTRATTO A TEMPO PIENO ED INDETERMINATO",
+    "figura": "DIRIGENTE",
+    "ente": "Comune di Ardea",
+    "posti": 1,
+    "scade": "2027-01-30",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=67a7b02d230b42cc849f78b3b99a0b4e"
+   },
+   {
+    "id": "7ee037f36e614b23a304118b0aae5bb1",
+    "profilo": null,
+    "titolo": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO NEL PROFILO PROFESSIONALE DI DIRIGENTE AREA TECNICA, CON CONTRATTO A TEMPO PIENO ED INDETERMINATO, DA ASSEGNARE ALLE AREE 3 \"ASSETTO DEL TERRITORIO-ATTIIVTA' PRODUTTIVE\" E 4 \"LAVORI PUBBLICI-AMBIENTE-PNRR\".",
+    "figura": "DIRIGENTE",
+    "ente": "Comune di Ardea",
+    "posti": 1,
+    "scade": "2027-01-30",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7ee037f36e614b23a304118b0aae5bb1"
+   },
    {
     "id": "3bb152e5dcdb4382ab6b55a74d766f20",
     "profilo": null,
@@ -174,26 +194,6 @@
     "posti": 1,
     "scade": "2027-01-29",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6250e8e5736a49239b01bf1147c20ca8"
-   },
-   {
-    "id": "6dc02042cbbf4038ac32a849412ea3d0",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO PER TITOLI ED ESAMI A N. 1 POSTO DI QUALIFICA DIRIGENZIALE A TEMPO INDETERMINATO NELL’AMBITO DELL’AREA “IMPATTO E PARTNERSHIP\"",
-    "figura": "DIRIGENTE",
-    "ente": "Istituto Ricerche Economico Sociali del Piemonte",
-    "posti": 1,
-    "scade": "2027-01-29",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6dc02042cbbf4038ac32a849412ea3d0"
-   },
-   {
-    "id": "c7f561c1d4ef4ee5be20c9a1d0f68661",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO PER TITOLI ED ESAMI PER LA COPERTURA DI N. 1 UNITA' DI PERSONALE CON QUALIFICA DIRIGENZIALE A TEMPO PIENO E INDETERMINATO DA DESTINARE AD UN'AREA DI RICERCA",
-    "figura": "DIRIGENTE",
-    "ente": "Istituto Ricerche Economico Sociali del Piemonte",
-    "posti": 1,
-    "scade": "2027-01-29",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c7f561c1d4ef4ee5be20c9a1d0f68661"
    }
   ]
  },
@@ -255,63 +255,6 @@
   ]
  },
  {
-  "gruppo": "dirigente sanitario / psicologo / altre professioni sanitarie dirigenziali",
-  "bandi": 5,
-  "posti": 11,
-  "esempi": [
-   {
-    "id": "9f52c76a21094c998a64107cfdf1a6d5",
-    "profilo": null,
-    "titolo": "Concorso pubblico, per titoli ed esami, per la copertura di n. 1 posto Area dei Funzionari, Settore scientifico-tecnologico, profilo Psicologo, con contratto di lavoro a tempo indeterminato e pieno presso l'Università degli Studi di Siena, per le esigenze della Divisione Orientamento, sostegno allo ",
-    "figura": "1 Funzionario psicologo",
-    "ente": "Universita' degli Studi di Siena",
-    "posti": 1,
-    "scade": "2027-01-12",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f52c76a21094c998a64107cfdf1a6d5"
-   },
-   {
-    "id": "0f76ac0728f643439ae8b0cce529ab93",
-    "profilo": null,
-    "titolo": "Università Politecnica delle Marche - Selezione pubblica",
-    "figura": "• preparazione dei campioni biologici per le analisi di laboratorio; • esecuzione di procedure tecniche di laboratorio secondo protocolli standardizzati; • utilizzo, controllo e manutenzione ordinaria della strumentazione scientifica in dotazione al laboratorio; • gestione, preparazione e conservazione di reagenti, materiali di consumo e campioni biologici; • supporto tecnico alle attività diagnostiche e di ricerca nel settore delle malattie metaboliche ereditarie e dello screening neonatale; • registrazione, archiviazione e gestione informatizzata dei dati di laboratorio; • collaborazione alla gestione del sistema qualità del laboratorio, alla tracciabilità dei campioni e alla predisposizione della documentazione tecnica; • applicazione delle procedure di biosicurezza, sicurezza sul lavoro e smaltimento dei rifiuti biologici; • collaborazione con il personale medico, biologo e tecnico del laboratorio nello svolgimento delle attività istituzionali della Struttura; • supporto tecnico alle attività di biologia molecolare e genetica, comprese l'estrazione degli acidi nucleici, l'allestimento di metodiche di PCR/Real-Time PCR e la gestione dei campioni destinati ad analisi genetiche, secondo procedure operative standard.",
-    "ente": "Universita' Politecnica delle Marche",
-    "posti": 1,
-    "scade": "2027-01-21",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0f76ac0728f643439ae8b0cce529ab93"
-   },
-   {
-    "id": "d81956f2692e4d639af9e1740614f954",
-    "profilo": null,
-    "titolo": "ASVI SARDEGNA: Concorso pubblico per titoli ed esami per l’assunzione a tempo pieno e determinato di n. 1 unità di personale con profilo di Funzionario Tecnico Veterinario, categoria D. Progetto SarciGen L.R. 7/2007",
-    "figura": "Funzionario Tecnico Veterinario, categoria D",
-    "ente": "Agenzia per lo sviluppo e la valorizzazione ippica -  ASVI Sardegna ",
-    "posti": 1,
-    "scade": "2027-01-07",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d81956f2692e4d639af9e1740614f954"
-   },
-   {
-    "id": "27600b98ee6f48ec8b74bd47a410de95",
-    "profilo": null,
-    "titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 2 POSTI DI DIRIGENTE BIOLOGO SPECIALIZZATO, CON CONTRATTO DI LAVORO A TEMPO PIENO E INDETERMINATO, DA ASSEGNARE ALLA S.C. OSTETRICIA E GINECOLOGIA P.O. MELLONI PER IL CENTRO DI PROCREAZIONE MEDICALMENTE ASSISTITA.",
-    "figura": "DIRIGENTE BIOLOGO SPECIALIZZATO",
-    "ente": "Asst Fatebenefratelli Sacco",
-    "posti": 2,
-    "scade": "2026-12-31",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=27600b98ee6f48ec8b74bd47a410de95"
-   },
-   {
-    "id": "03ffdcbfc3fb4db19bb691a3a9246aeb",
-    "profilo": null,
-    "titolo": "Revoca concorso pubblico per n. 6 posti di Dirigente Psicologo",
-    "figura": "Dirigente Psicologo",
-    "ente": "Azienda Sanitaria Provinciale Ragusa",
-    "posti": 6,
-    "scade": "2027-08-05",
-    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=03ffdcbfc3fb4db19bb691a3a9246aeb"
-   }
-  ]
- },
- {
   "gruppo": "tecnologo universitario / progetto di ricerca",
   "bandi": 7,
   "posti": 9,
@@ -365,6 +308,53 @@
     "posti": 1,
     "scade": "2027-01-18",
     "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1be63f5168c642f4a584456db039b8f6"
+   }
+  ]
+ },
+ {
+  "gruppo": "dirigente sanitario / psicologo / altre professioni sanitarie dirigenziali",
+  "bandi": 4,
+  "posti": 9,
+  "esempi": [
+   {
+    "id": "9f52c76a21094c998a64107cfdf1a6d5",
+    "profilo": null,
+    "titolo": "Concorso pubblico, per titoli ed esami, per la copertura di n. 1 posto Area dei Funzionari, Settore scientifico-tecnologico, profilo Psicologo, con contratto di lavoro a tempo indeterminato e pieno presso l'Università degli Studi di Siena, per le esigenze della Divisione Orientamento, sostegno allo ",
+    "figura": "1 Funzionario psicologo",
+    "ente": "Universita' degli Studi di Siena",
+    "posti": 1,
+    "scade": "2027-01-12",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f52c76a21094c998a64107cfdf1a6d5"
+   },
+   {
+    "id": "0f76ac0728f643439ae8b0cce529ab93",
+    "profilo": null,
+    "titolo": "Università Politecnica delle Marche - Selezione pubblica",
+    "figura": "• preparazione dei campioni biologici per le analisi di laboratorio; • esecuzione di procedure tecniche di laboratorio secondo protocolli standardizzati; • utilizzo, controllo e manutenzione ordinaria della strumentazione scientifica in dotazione al laboratorio; • gestione, preparazione e conservazione di reagenti, materiali di consumo e campioni biologici; • supporto tecnico alle attività diagnostiche e di ricerca nel settore delle malattie metaboliche ereditarie e dello screening neonatale; • registrazione, archiviazione e gestione informatizzata dei dati di laboratorio; • collaborazione alla gestione del sistema qualità del laboratorio, alla tracciabilità dei campioni e alla predisposizione della documentazione tecnica; • applicazione delle procedure di biosicurezza, sicurezza sul lavoro e smaltimento dei rifiuti biologici; • collaborazione con il personale medico, biologo e tecnico del laboratorio nello svolgimento delle attività istituzionali della Struttura; • supporto tecnico alle attività di biologia molecolare e genetica, comprese l'estrazione degli acidi nucleici, l'allestimento di metodiche di PCR/Real-Time PCR e la gestione dei campioni destinati ad analisi genetiche, secondo procedure operative standard.",
+    "ente": "Universita' Politecnica delle Marche",
+    "posti": 1,
+    "scade": "2027-01-21",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0f76ac0728f643439ae8b0cce529ab93"
+   },
+   {
+    "id": "d81956f2692e4d639af9e1740614f954",
+    "profilo": null,
+    "titolo": "ASVI SARDEGNA: Concorso pubblico per titoli ed esami per l’assunzione a tempo pieno e determinato di n. 1 unità di personale con profilo di Funzionario Tecnico Veterinario, categoria D. Progetto SarciGen L.R. 7/2007",
+    "figura": "Funzionario Tecnico Veterinario, categoria D",
+    "ente": "Agenzia per lo sviluppo e la valorizzazione ippica -  ASVI Sardegna ",
+    "posti": 1,
+    "scade": "2027-01-07",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d81956f2692e4d639af9e1740614f954"
+   },
+   {
+    "id": "03ffdcbfc3fb4db19bb691a3a9246aeb",
+    "profilo": null,
+    "titolo": "Revoca concorso pubblico per n. 6 posti di Dirigente Psicologo",
+    "figura": "Dirigente Psicologo",
+    "ente": "Azienda Sanitaria Provinciale Ragusa",
+    "posti": 6,
+    "scade": "2027-08-05",
+    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=03ffdcbfc3fb4db19bb691a3a9246aeb"
    }
   ]
  },
