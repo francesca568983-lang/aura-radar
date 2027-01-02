@@ -1,21 +1,5 @@
 [
 {
-"id": "9878f3d77aec4c2791109226bbd5cdb1",
-"profilo": "allievi-finanzieri-guardia-di-finanza",
-"titolo": "Guardia di Finanza. Concorso, per titoli ed esami, per il reclutamento di n. 1.640 allievi finanzieri – anno 2026.",
-"figura": "Finanzieri",
-"ente": "Guardia di Finanza - Centro di Reclutamento Roma",
-"posti": 1640,
-"scade": "2027-01-02",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9878f3d77aec4c2791109226bbd5cdb1",
-"struttura_letta": {
-"quesiti": {
-"valore": 90,
-"frase": "90 domande a risposta multipla di cui: a) n"
-}
-}
-},
-{
 "id": "da26ecf558a64b9fae7667c3e5e6368b",
 "profilo": "docenti-infanzia-e-primaria",
 "titolo": "D.D.G. 2938/2025 -Concorso infanzia/primaria – Posti comuni nella scuola primaria EEEE",
@@ -789,6 +773,17 @@
 "posti": 20,
 "scade": "2028-09-20",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c7d0d16ddd5540c3a76c0652d33e531d",
+"struttura_letta": {}
+},
+{
+"id": "c17deca0b0a14134bb72c438a6f8e621",
+"profilo": "tecnico-sanitario-di-radiologia-medica",
+"titolo": "CONCORSO TSRM",
+"figura": "TECNICO SANITARIO DI RADIOLOGIA MEDICA",
+"ente": "Azienda Ospedaliera di Perugia",
+"posti": 18,
+"scade": "2028-01-01",
+"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c17deca0b0a14134bb72c438a6f8e621",
 "struttura_letta": {}
 },
 {
@@ -3528,17 +3523,6 @@
 "struttura_letta": {}
 },
 {
-"id": "db707b860d204df1b4b5af5b0767fcb2",
-"profilo": "istruttore-amministrativo",
-"titolo": "Avviso pubblico per l'assunzione a tempo indeterminato e parziale (18 ore settimanali) di n°2 unità di personale con profilo di istruttore amministrativo ex cat. C da inquadrare nell' Area degli istruttori presso il Comune di Marzano di Nola",
-"figura": "Istruttore Amministrativo",
-"ente": "Comune di Marzano di Nola",
-"posti": 2,
-"scade": "2027-01-02",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=db707b860d204df1b4b5af5b0767fcb2",
-"struttura_letta": {}
-},
-{
 "id": "66f1244da0a14c1ea6dcd8a3cba1fd0a",
 "profilo": "infermiere",
 "titolo": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 2 POSTI DI INFERMIERE– AREA FUNZIONARI (CCNL FUNZIONI LOCALI 2025-2027)",
@@ -3611,11 +3595,11 @@
 {
 "id": "cc3802720a5e4f49b5c43ba387e91c25",
 "profilo": "funzionario-amministrativo",
-"titolo": "BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 1 POSTO IN PROVA A TEMPO INDETERMINATO E PIENO DELL'AREA FUNZIONARI ED ELEVATA QUALIFICAZIONE, PROFILO PROFESSIONALE “FUNZIONARIO PROCESSI ORGANIZZATIVI DI SUPPORTO”",
+"titolo": "bando",
 "figura": "FUNZIONARIO ED ELEVATA QUALIFICAZIONE - CCNL FUNZIONI LOCALI",
 "ente": "Camera di Commercio Industria Artigianato e Agricoltura Venezia Giulia",
 "posti": 1,
-"scade": "2027-01-30",
+"scade": "2027-01-10",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=cc3802720a5e4f49b5c43ba387e91c25",
 "struttura_letta": {}
 },
@@ -3853,17 +3837,6 @@
 "frase": "È ammesso alla prova orale il candidato che abbia riportato nella prova scritta una votazione di almeno 21/30"
 }
 }
-},
-{
-"id": "3e6edd012de641ea85eec602bb02eddb",
-"profilo": "istruttore-amministrativo",
-"titolo": "Bando di concorso pubblico, per titoli ed esami riservato a studentesse e studenti con meno di 24 anni",
-"figura": "specialista sistema informativo territoriale",
-"ente": "Comune di Pescara",
-"posti": 1,
-"scade": "2027-03-01",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3e6edd012de641ea85eec602bb02eddb",
-"struttura_letta": {}
 },
 {
 "id": "d67d86371aa940779f34f2fb3cbd44ce",
@@ -4580,7 +4553,7 @@
 "figura": "FUNZIONARIO GIURIDICO-AMMINISTRATIVO",
 "ente": "Comune di San Marco In Lamis",
 "posti": 1,
-"scade": "2027-01-30",
+"scade": "2027-01-11",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9ca8bcaa44994ac9b1ffc2dd70bc9538",
 "struttura_letta": {}
 },
@@ -8038,22 +8011,6 @@
 "struttura_letta": {}
 },
 {
-"id": "63edefc3212e4e888aa7717dff583860",
-"profilo": "funzionario-amministrativo",
-"titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N° 1 POSTO A PART TIME ORIZZONTALE 50% E A TEMPO INDETERMINATO DI “FUNZIONARIO AMMINISTRATIVO” – AREA “FUNZIONARI ED E.Q.” C.C.N.L. FUNZIONI LOCALI.",
-"figura": "FUNZIONARIO AMMINISTRATIVO",
-"ente": "Opera Pia Raggio di Sole",
-"posti": 1,
-"scade": "2027-01-02",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=63edefc3212e4e888aa7717dff583860",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "pratica  30 punti per la prova orale Saranno ammessi alla prova teorico pratica i candidati che avranno riportato nella prova scritta una votazione di almeno 21/30"
-}
-}
-},
-{
 "id": "96791e7bf3eb4a64bf54d8a6cf628414",
 "profilo": "funzionario-tecnico",
 "titolo": "COMUNE DI QUARTUCCIU - CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO DI FUNZIONARIO TECNICO A TEMPO PIENO E INDETERMINATO (riservato in via prioritaria agli operatori volontari che abbiano concluso il servizio civile universale senza demerito di cui all'art. 1, comma 9-bis del D.L. n. 4",
@@ -9163,22 +9120,6 @@
 "scade": "2027-12-11",
 "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=51969f69be47478bb33e62111010bf41",
 "struttura_letta": {}
-},
-{
-"id": "e77a483a5904497f80b13ec6d89de24a",
-"profilo": "assistente-sociale-enti-locali",
-"titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 1 POSTO DI “ASSISTENTE SOCIALE” – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE.",
-"figura": "Assistente Sociale",
-"ente": "Comune di Chiavari",
-"posti": 1,
-"scade": "2027-01-02",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e77a483a5904497f80b13ec6d89de24a",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "La prova si intende superata se il candidato consegue una votazione di almeno 21/30"
-}
-}
 },
 {
 "id": "ab99cc22ad004823aad29ec5a586c9b7",
@@ -10357,22 +10298,6 @@
 }
 },
 {
-"id": "edc5182e7d5a4864bbfe44c9adac4674",
-"profilo": "funzionario-amministrativo",
-"titolo": "CONCORSO PUBBLICO, PER ESAMI, RISERVATO ESCLUSIVAMENTE ALLE PERSONE CON DISABILITA’ DI CUI ALL’ART. 1 DELLA LEGGE N. 68 DEL 12/03/99, ISCRITTE NELL’ ELENCO DI CUI ALL'ART. 8 DELLA SUDDETTA LEGGE, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 1 UNITA’ NEL PROFILO PROFESSIONALE DI OPERATORE ESP",
-"figura": "N.1 OPERATORE ESPERTO AMMINISTRATIVO - AREA DEGLI OPERATORI ESPERTI",
-"ente": "Comune di Piacenza",
-"posti": 1,
-"scade": "2027-01-01",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=edc5182e7d5a4864bbfe44c9adac4674",
-"struttura_letta": {
-"soglia30": {
-"valore": 21,
-"frase": "MA PROVA SCRITTA PUNTEGGIO MINIMO PER IL SUPERAMENTO DELLA PROVA SCRITTA La prova scritta a • Cenni di ordinamento istituzionale, finanziario e contabile degli 21/30 con"
-}
-}
-},
-{
 "id": "d285ecada64c40f5978c9cd2ff39fc45",
 "profilo": "operaio-specializzato-operatore-tecnico",
 "titolo": "Concorso pubblico per titoli ed esami per la copertura a tempo indeterminato e a tempo pieno di n. 1 posto di operatore tecnico specializzato - area degli operatori - per l'attività di idraulico da assegnare alla S.C. Gestione Tecnico Patrimoniale.",
@@ -10482,26 +10407,6 @@
 "soglia30": {
 "valore": 21,
 "frase": "La prova scritta si intende superata, con inserimento nell’elenco degli idonei e senza alcun ordine di merito, al conseguimento del punteggio minimo di 21/30"
-}
-}
-},
-{
-"id": "81e5b56e1b9c475080a951ef2608cca4",
-"profilo": "dirigente-tecnico-enti-locali",
-"titolo": "BANDO CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 1 POSTO, A TEMPO INDETERMINATO E PIENO, DI DIRIGENTE AREA TECNICA PRESSO IL SETTORE URBANISTICA DEL COMUNE DI VIBO VALENTIA.",
-"figura": "DIRIGENTE AREA TECNICA",
-"ente": "Comune di Vibo Valentia",
-"posti": 1,
-"scade": "2027-01-01",
-"link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=81e5b56e1b9c475080a951ef2608cca4",
-"struttura_letta": {
-"quesiti": {
-"valore": 30,
-"frase": "30 quesiti"
-},
-"soglia30": {
-"valore": 21,
-"frase": "Il punteggio è così ripartito: 1^ Prova scritta max 30 punti 2^ Prova scritta max 30 punti (con votazione minima in entrambe le prove di almeno 21/30) Prova orale: max 30 punti"
 }
 }
 },
